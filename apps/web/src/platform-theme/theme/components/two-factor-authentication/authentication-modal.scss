@@ -1,0 +1,240 @@
+/* From theme-manager ufogame components/two-factor-authentication/authentication-modal.scss, brand-neutral. Generated: do not edit. */
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+/**
+ * Breakpoints
+ */
+.authentication-modal {
+  text-transform: none;
+  color: var(--base-color-text-primary);
+  background: rgb(from #000 r g b/0.67);
+  overflow: hidden;
+  position: fixed !important;
+  bottom: 0;
+  right: 0;
+  height: auto !important;
+}
+.authentication-modal,
+.authentication-modal .authentication-modal-container,
+.authentication-modal .authentication-modal-content {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+.authentication-modal::-webkit-scrollbar,
+.authentication-modal .authentication-modal-container::-webkit-scrollbar,
+.authentication-modal .authentication-modal-content::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+.authentication-modal .authentication-modal-container {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--base-border-radius);
+  height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  animation: var(--base-animation-scale-fade-in) var(--base-animation-duration-fast) var(--base-animation-ease-out);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header {
+  margin-bottom: var(--base-card-padding);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-logo {
+  visibility: hidden;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-title {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button {
+  background-color: rgb(from #fff r g b/0.05);
+  width: var(--base-button-height);
+  font-size: var(--base-font-size-md) !important;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button i {
+  color: var(--base-color-icon);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-banner {
+  background: none top right no-repeat, var(--base-color-background-surface);
+  background-size: cover, auto;
+  background-blend-mode: color-dodge, normal;
+  height: auto !important;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-header {
+  padding: var(--base-card-padding);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 30vh;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-banner-caption {
+  display: none;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content {
+  padding: var(--base-card-padding);
+  background-color: var(--base-color-background-page);
+  overflow: hidden;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-header .authentication-modal-header-close-button {
+  transition: all 0.2s ease-out;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-header .authentication-modal-header-close-button:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form {
+  display: flex;
+  flex-direction: column;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-submit {
+  transition: all 0.3s ease-out;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-input .base-input-wrapper button .base-input-show-password {
+  transition: all 0.1s linear;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-input .base-input-wrapper button .base-input-show-password:hover {
+  filter: brightness(0.7);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-checkbox .base-checkbox-icon {
+  transition: all 0.1s linear;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-checkbox .base-checkbox-icon:hover {
+  border-color: #fff !important;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-toggle {
+  transition: all 0.2s ease;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-toggle:hover {
+  color: var(--base-color-text-primary);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-toggle:active {
+  color: var(--base-color-text-secondary);
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-label button {
+  position: relative;
+  transition: all 0.2s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding-bottom: 1px;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-label button::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: currentColor;
+  transition: width 0.3s ease;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-label button:hover::before {
+  width: 100%;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-sso .authentication-sso-provider-button {
+  transition: all 0.1s linear;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-sso .authentication-sso-provider-button:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+.authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-header .authentication-modal-header-close-button {
+  visibility: hidden;
+}
+.light-theme .authentication-modal {
+  background: var(--base-color-modal-overlay);
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button {
+  background-color: rgba(221, 221, 221, 0.5019607843) !important;
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button i {
+  filter: brightness(0.5);
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-header .authentication-modal-header-close-button:hover {
+  background-color: #cccccc !important;
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-input .base-input-wrapper {
+  border-color: var(--base-color-border) !important;
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-input .base-input-wrapper:has(.base-input-field > input:focus) {
+  border-color: rgb(from var(--base-color-primary) r g b/0.75) !important;
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-label .authentication-form-switch-label-link {
+  filter: brightness(85%);
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-form .authentication-form-checkbox .base-checkbox-icon {
+  border-color: var(--base-color-border) !important;
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-sso .authentication-sso-providers .authentication-sso-provider-button {
+  border-color: var(--base-color-border);
+  transition: all 0.2s ease-in-out;
+}
+.light-theme .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form .authentication-sso .authentication-sso-providers .authentication-sso-provider-button:hover {
+  background-color: #dddddd !important;
+}
+@media (min-width: 768px) {
+  .authentication-modal {
+    justify-content: center;
+    align-items: center;
+  }
+  .authentication-modal .authentication-modal-container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-shadow: var(--base-shadow);
+    max-width: 800px;
+    max-height: 640px;
+    margin: 0 20px;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-banner {
+    flex: 0 1 50%;
+    height: 100% !important;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-header .authentication-modal-header-close-button {
+    visibility: hidden;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-banner-img {
+    max-height: none;
+    object-fit: cover;
+    object-position: top;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-banner-caption {
+    display: block;
+    text-align: center;
+    padding: var(--base-card-padding);
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-banner-caption h3 {
+    font-size: var(--base-font-size-xl);
+    font-weight: var(--base-font-weight-bolder);
+    color: var(--base-color-text-primary);
+    margin-bottom: 0.5em;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-banner .authentication-modal-banner-caption p {
+    font-size: var(--base-font-size-md);
+    color: var(--base-color-text-secondary);
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 50%;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-form {
+    height: 100% !important;
+  }
+  .authentication-modal .authentication-modal-container .authentication-modal-content .authentication-modal-header .authentication-modal-header-close-button {
+    visibility: visible;
+  }
+}

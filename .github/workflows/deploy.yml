@@ -1,0 +1,97 @@
+name: Development Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: Published image tag (dev or sha-<commit>)
+        type: string
+        required: true
+        default: dev
+
+concurrency:
+  group: development-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: development
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - name: Validate branch and image tag
+        shell: bash
+        env:
+          IMAGE_TAG: ${{ inputs.image_tag }}
+        run: |
+          if [[ "$GITHUB_REF" != "refs/heads/development" ]]; then
+            echo "::error::Run this workflow from the development branch."
+            exit 1
+          fi
+          if [[ ! "$IMAGE_TAG" =~ ^(dev|sha-[0-9a-f]{40})$ ]]; then
+            echo "::error::Image tag must be 'dev' or 'sha-' followed by a full commit SHA."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - name: Configure SSH
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          test -n "$DEPLOY_KNOWN_HOSTS"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+      - name: Copy Compose file
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          ssh -i ~/.ssh/deploy_key -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$DEPLOY_PATH'"
+          scp -i ~/.ssh/deploy_key -P "$DEPLOY_PORT" deploy/compose.yml "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH/compose.yml"
+      - name: Pull and restart services
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          IMAGE_TAG: ${{ inputs.image_tag }}
+          GHCR_USER: ${{ github.actor }}
+          GHCR_TOKEN: ${{ github.token }}
+        run: |
+          # The remote script travels as the ssh command (it holds no secrets). Its
+          # variables are exported in the same remote shell that runs it. The
+          # short-lived token goes only over stdin, so it never appears in argv/ps.
+          remote_vars="export IMAGE_TAG='$IMAGE_TAG' GHCR_USER='$GHCR_USER' DEPLOY_PATH='$DEPLOY_PATH'"
+          remote_body=$(cat <<'EOF'
+          cd "$DEPLOY_PATH"
+          IFS= read -r ghcr_token
+          # Temporary Docker config used only for the GHCR login and pull; removed on any exit.
+          ghcr_config=$(mktemp -d)
+          trap 'rm -rf "$ghcr_config"' EXIT
+          trap 'exit 1' HUP INT TERM
+          plugins="${DOCKER_CONFIG:-$HOME/.docker}/cli-plugins"
+          if [ -d "$plugins" ]; then
+            ln -s "$plugins" "$ghcr_config/cli-plugins"
+          fi
+          printf '%s\n' "$ghcr_token" | DOCKER_CONFIG="$ghcr_config" docker login ghcr.io -u "$GHCR_USER" --password-stdin
+          unset ghcr_token
+          DOCKER_CONFIG="$ghcr_config" docker compose --env-file .env -f compose.yml pull
+          rm -rf "$ghcr_config"
+          # Everything else uses the server's normal Docker config.
+          docker compose --env-file .env -f compose.yml up -d --remove-orphans
+          EOF
+          )
+          remote_script=$(printf 'set -eu\n%s\n%s\n' "$remote_vars" "$remote_body")
+          printf '%s\n' "$GHCR_TOKEN" | ssh -i ~/.ssh/deploy_key -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" "$remote_script"

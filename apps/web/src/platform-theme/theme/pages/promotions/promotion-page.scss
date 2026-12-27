@@ -1,0 +1,305 @@
+/* From theme-manager ufogame pages/promotions/promotion-page.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn, .promotion-page-wrapper .promotion-cta-wrapper body.light-theme .promotion-cta-btn {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.promotion-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  font-family: var(--base-font-family);
+  margin-bottom: 60px;
+}
+.promotion-page-wrapper .promotion-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 16px;
+  padding: 14px 0;
+  max-width: var(--main-content-width);
+  margin: 0 auto;
+  width: 100%;
+}
+.promotion-page-wrapper .promotion-page-back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--base-color-background-chip);
+  border: none;
+  border-radius: var(--base-border-radius);
+  cursor: pointer;
+  transition: var(--base-transition);
+}
+.promotion-page-wrapper .promotion-page-back-btn:hover {
+  filter: brightness(1.15);
+}
+.light-theme .promotion-page-wrapper .promotion-page-back-btn {
+  filter: brightness(0.95);
+}
+.light-theme .promotion-page-wrapper .promotion-page-back-btn:hover {
+  filter: brightness(0.85);
+}
+.promotion-page-wrapper .promotion-page-title {
+  margin: 0;
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0.25px;
+  line-height: 1.2;
+}
+.promotion-page-wrapper .promotion-page-body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: var(--main-content-width);
+  margin: 0 auto;
+}
+.promotion-page-wrapper .promotion-page-banner {
+  width: 100%;
+  height: 240px;
+  border-radius: var(--base-card-border-radius) var(--base-card-border-radius) 0 0;
+  background: var(--base-color-promotion-card);
+  position: relative;
+  overflow: hidden;
+}
+.promotion-page-wrapper .promotion-page-banner::before {
+  content: " ";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 50% center;
+}
+.promotion-page-wrapper .promotion-page-banner.welcome-bonus-casino-banner::before {
+  background-image: none;
+}
+.promotion-page-wrapper .promotion-page-banner.welcome-bonus-sports-banner::before {
+  background-image: none;
+}
+.promotion-page-wrapper .promotion-page-banner.recharge-banner::before {
+  background-image: none;
+}
+.promotion-page-wrapper .promotion-page-banner.sign-up-bonus-banner::before {
+  background-image: none;
+}
+.promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 32px 16px;
+}
+.promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content h3 {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  line-height: 1.2;
+  margin: 0;
+  width: 200px;
+}
+.light-theme .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content h3 {
+  color: var(--base-color-text-primary-inverse);
+}
+.promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content p {
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  line-height: 21px;
+  text-transform: uppercase;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  margin: 0;
+  width: 180px;
+}
+.light-theme .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content p {
+  color: var(--base-color-text-primary-inverse);
+}
+.promotion-page-wrapper .promotion-page-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px var(--main-content-padding-lg);
+  background-color: var(--base-color-background-layout);
+  border-radius: 0 0 var(--base-card-border-radius) var(--base-card-border-radius);
+}
+.promotion-page-wrapper .promotion-page-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.promotion-page-wrapper .promotion-page-info-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+  margin: 4px 0;
+}
+.promotion-page-wrapper .promotion-page-info-group table thead tr {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  border: none;
+}
+.promotion-page-wrapper .promotion-page-info-group table thead tr th {
+  padding: 8px 12px;
+}
+.promotion-page-wrapper .promotion-page-info-group table tbody tr:nth-child(even) {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  border: none;
+}
+.promotion-page-wrapper .promotion-page-info-group table tbody tr td {
+  padding: 8px 12px;
+}
+.promotion-page-wrapper .promotion-page-info-group ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--base-color-background-chip);
+}
+.promotion-page-wrapper .promotion-page-info-row {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 4px;
+  margin: 0;
+  line-height: 24px;
+}
+.promotion-page-wrapper .promotion-page-info-label {
+  display: block;
+  margin: 0;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0.25px;
+  line-height: 24px;
+}
+.promotion-page-wrapper .promotion-page-info-text {
+  display: block;
+  margin: 0;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight);
+  color: var(--base-color-text-secondary);
+  letter-spacing: 0.25px;
+  line-height: 24px;
+}
+.promotion-page-wrapper .promotion-page-info-text.promotion-page-info-text-indented {
+  padding-left: 1.5rem;
+}
+.promotion-page-wrapper .promotion-cta-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logged-in .promotion-page-wrapper .promotion-cta-wrapper .non-logged-in {
+  display: none;
+}
+.logged-in .promotion-page-wrapper .promotion-cta-wrapper .logged-in {
+  display: flex;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .non-logged-in {
+  display: flex;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .logged-in {
+  display: none;
+}
+.promotion-page-wrapper .promotion-cta-wrapper .promotion-cta-btn {
+  width: 100%;
+  max-width: 288px;
+  height: 41px;
+  color: #000;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  letter-spacing: 0.25px;
+  text-decoration: none;
+}
+@media (min-width: 420px) {
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content h3 {
+    width: 250px;
+  }
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content p {
+    width: 220px;
+  }
+}
+@media (min-width: 768px) {
+  .promotion-page-wrapper .promotion-page-banner {
+    height: 280px;
+  }
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content {
+    padding: 32px 24px;
+  }
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content h3 {
+    font-size: 26px;
+    line-height: 30px;
+  }
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content p {
+    font-size: var(--base-font-size);
+    width: 100%;
+  }
+  .promotion-page-wrapper .promotion-page-details {
+    padding: 32px;
+  }
+}
+@media (min-width: 1024px) {
+  .promotion-page-wrapper .promotion-page-banner {
+    height: 320px;
+  }
+  .promotion-page-wrapper .promotion-page-banner::before {
+    background-position: right center;
+  }
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content {
+    padding: 40px 32px;
+  }
+  .promotion-page-wrapper .promotion-page-banner .promotion-page-banner-content h3 {
+    font-size: 32px;
+    line-height: 32px;
+    width: 350px;
+  }
+}
+@media (min-width: 1200px) {
+  .promotion-page-wrapper .promotion-page-banner {
+    height: 380px;
+  }
+}

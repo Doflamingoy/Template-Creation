@@ -1,0 +1,99 @@
+/* From theme-manager ufogame components/global-settings/global-settings-edit-profile.scss, brand-neutral. Generated: do not edit. */
+.global-settings-edit-profile-container .avatar-wrapper i, .global-settings-edit-profile-container .edit-avatar-btn, .global-settings-edit-profile-container .save-profile-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-edit-profile-container .nickname-input input {
+  height: var(--base-input-height);
+  padding: var(--base-input-padding);
+  border-radius: var(--base-input-border-radius);
+  color: var(--base-input-font-color);
+  font-size: var(--base-input-font-size);
+}
+.global-settings-edit-profile-container .edit-avatar-btn, .global-settings-edit-profile-container .save-profile-btn {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-edit-profile-container .edit-avatar-btn:hover, .global-settings-edit-profile-container .save-profile-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-edit-profile-container .edit-avatar-btn, .global-settings-edit-profile-container .save-profile-btn {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-edit-profile-container .edit-avatar-btn, .global-settings-edit-profile-container body.light-theme .edit-avatar-btn, body.light-theme .global-settings-edit-profile-container .save-profile-btn, .global-settings-edit-profile-container body.light-theme .save-profile-btn {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-edit-profile-container .edit-avatar-btn:not(:disabled):hover, .global-settings-edit-profile-container .save-profile-btn:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-edit-profile-container .edit-avatar-btn:active, .global-settings-edit-profile-container .save-profile-btn:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-edit-profile-container .avatar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.global-settings-edit-profile-container .avatar-wrapper i {
+  width: 170px;
+  height: 170px;
+  font-size: 72px;
+  border-radius: 50%;
+  background-color: var(--base-color-background-surface);
+}
+.global-settings-edit-profile-container .avatar-wrapper img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+}
+.global-settings-edit-profile-container .edit-avatar-btn {
+  width: 128px;
+  height: 32px;
+  margin-top: -20px;
+  color: black;
+  font-weight: var(--base-font-weight-bolder);
+}
+.global-settings-edit-profile-container .save-profile-btn {
+  width: 100%;
+  height: var(--base-button-height);
+  color: black;
+  font-weight: var(--base-font-weight-bolder);
+}
+.global-settings-edit-profile-container .save-profile-btn .fa-spin {
+  font-size: var(--base-font-size-md);
+}
+.global-settings-edit-profile-container .nickname-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  gap: 5px;
+}
+.global-settings-edit-profile-container .nickname-input label {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  margin-bottom: 0;
+}
+.global-settings-edit-profile-container .nickname-input input {
+  color: var(--base-color-text-primary);
+  background-color: var(--base-color-background-layout);
+}
+.global-settings-edit-profile-container .nickname-input span {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size-sm);
+}

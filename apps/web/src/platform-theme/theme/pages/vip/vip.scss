@@ -1,0 +1,514 @@
+/* From theme-manager ufogame pages/vip/vip.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.vip-container {
+  display: none;
+}
+.logged-in .vip-container {
+  max-width: var(--main-content-width);
+  margin: 0 auto;
+  display: block;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.logged-in .vip-container .vip-hero-banner-container {
+  align-content: center;
+  background-image: none;
+  background-position: right;
+  background-size: cover;
+  border-radius: var(--base-card-border-radius);
+  height: 265px;
+  margin-bottom: 24px;
+}
+.logged-in .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  text-align: left;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+.logged-in .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper h1 {
+  font-size: var(--base-font-size-xxl) !important;
+  font-weight: 800;
+  margin-left: 15px;
+  margin-top: 15px;
+  width: 90%;
+  text-align: center;
+  text-shadow: 2px 2px 5px black;
+}
+.logged-in .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper p {
+  background: rgba(0, 0, 0, 0.4);
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  line-height: 30px;
+  padding: 10px 15px;
+  margin: 16px 0 20px;
+  width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+.logged-in .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper p .vip-details-up-to {
+  display: block;
+  font-size: 21px;
+  text-transform: uppercase;
+}
+.logged-in .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper p .vip-details-up-to .vip-details-up-to-percent {
+  color: var(--base-color-primary);
+  display: inline;
+  font-size: 21px;
+}
+.logged-in .vip-container .vip-bonus-container {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  padding: 16px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-border-radius);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container img {
+  width: 60px;
+  height: 60px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-current {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 50%;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-current .vip-bonus-exp-current-start {
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  opacity: 0.5;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-current .vip-bonus-exp-current-title {
+  color: var(--base-color-primary);
+  font-weight: var(--base-font-weight-bold);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-bar .vip-bonus-exp-bar-track {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  width: 100%;
+  height: 12px;
+  position: relative;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-bar .vip-bonus-exp-bar-track::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  transform: translate(0, -50%);
+  background-color: var(--base-color-primary);
+  border-radius: var(--base-border-radius);
+  width: 22%;
+  height: 6px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-remaining .vip-bonus-exp-remaining-target {
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier {
+  margin-top: 16px;
+  overflow: scroll;
+  scrollbar-width: none;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  width: 100%;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead {
+  border-radius: var(--base-border-radius) var(--base-border-radius) 0 0;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th {
+  padding: 10px;
+  background-color: var(--base-color-background-layout);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th:first-of-type {
+  border-top-left-radius: var(--base-border-radius);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th:last-of-type {
+  border-top-right-radius: var(--base-border-radius);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th:last-of-type {
+  padding: 10px 30px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th .vip-bonus-tier-inline {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th .vip-bonus-tier-inline img {
+  flex-shrink: 0;
+  height: 30px;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th .vip-bonus-tier-inline p {
+  white-space: nowrap;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr {
+  border-bottom: 2px solid var(--base-color-background-panel);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr:nth-of-type(even) {
+  background-color: var(--base-color-background-layout);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr td {
+  padding: 10px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr td img {
+  margin: 0 auto;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr td .vip-bonus-tier-inline {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: left;
+  gap: 8px;
+  width: 160px;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr td .vip-bonus-tier-inline img {
+  flex-shrink: 0;
+  width: 50px !important;
+  height: 50px !important;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr td .vip-bonus-tier-inline p {
+  white-space: normal;
+  font-weight: var(--base-font-weight-bold);
+}
+.logged-in .vip-container .vip-benefits-faq-container {
+  margin-top: 32px;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container {
+  margin: 32px 0;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-header {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  margin-bottom: 16px;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper {
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  padding: 12px;
+  border-top: 2px solid rgba(255, 255, 255, 0.062745098);
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  padding: 14px;
+  margin-bottom: 8px;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item:nth-of-type(odd) {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-card-border-radius);
+  border-top: 2px solid rgba(255, 255, 255, 0.062745098);
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item:last-of-type {
+  margin-bottom: 0 !important;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item.active:nth-of-type(odd) {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-card-border-radius);
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item.active .vip-faq-item-content {
+  margin-top: 8px;
+  max-height: 100%;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item.active .vip-faq-item-accordion .vip-faq-item-accordion-icon img {
+  transform: rotate(0deg);
+  transition: all 0.2s linear;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-accordion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-accordion:hover {
+  cursor: pointer;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-accordion p {
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bold);
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-accordion .vip-faq-item-accordion-icon {
+  background-color: var(--base-color-background-chip);
+  border-radius: var(--base-border-radius);
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-accordion .vip-faq-item-accordion-icon img {
+  padding: 2px 6px;
+  transform: rotate(-90deg);
+  transition: all 0.2s linear;
+}
+.logged-in .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-content {
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  overflow: hidden;
+  max-height: 0;
+}
+.logged-in .vip-container .vip-promo-banner-container {
+  max-width: var(--main-content-width);
+  margin: 30px auto;
+  padding: 32px;
+  border-radius: var(--base-card-border-radius);
+  background-image: none;
+  background-color: rgba(23, 26, 26, 0.7);
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 22.31px;
+  line-height: 32px;
+  letter-spacing: 0;
+  vertical-align: middle;
+  text-shadow: 2px 2px 5px black;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-text .text-percentage {
+  color: var(--base-color-primary);
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-text .text-label {
+  color: var(--base-color-text-primary);
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods .payment-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods .payment-logos .payment-logo {
+  height: 24px;
+  width: auto;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-crypto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.logged-in .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-crypto .crypto-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+.light-theme .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper {
+  padding-bottom: 10px;
+}
+.light-theme .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper h1,
+.light-theme .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper p {
+  color: var(--base-color-text-primary-inverse) !important;
+}
+.light-theme .vip-container .vip-bonus-container {
+  background-color: var(--base-color-background-layout);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-exp-container {
+  background-color: var(--base-color-background-surface);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-current .vip-bonus-exp-current-title {
+  color: var(--base-color-text-brand);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-bonus-exp-content .vip-bonus-exp-bar .vip-bonus-exp-bar-track {
+  background-color: var(--base-color-background-layout);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-tier table {
+  background-color: var(--base-color-background-layout);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-tier table thead tr th {
+  background-color: var(--base-color-background-surface);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr {
+  border-bottom: 2px solid var(--base-color-background-chip);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-tier table tbody tr:nth-of-type(even) {
+  background-color: var(--base-color-background-surface);
+}
+.light-theme .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper {
+  background: var(--base-color-background-layout);
+}
+.light-theme .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item:nth-of-type(odd) {
+  background: var(--base-color-background-surface);
+}
+.light-theme .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item.active:nth-of-type(odd) {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-card-border-radius);
+}
+.light-theme .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper .vip-faq-item .vip-faq-item-accordion .vip-faq-item-accordion-icon img {
+  filter: brightness(0.5);
+}
+.light-theme .vip-container .vip-promo-banner-container {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-text .text-percentage {
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods .payment-logos img {
+  filter: brightness(0.8) contrast(1.2) saturate(1.2);
+}
+.light-theme .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-crypto .crypto-icon img {
+  filter: brightness(0.9) contrast(1.2) saturate(1.2);
+}
+@media (min-width: 420px) {
+  .vip-container .vip-promo-banner-container {
+    background-position: 16%;
+  }
+}
+@media (min-width: 768px) {
+  .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper {
+    width: 300px;
+    margin-left: 25%;
+    text-align: center !important;
+    justify-content: center;
+    align-items: center;
+  }
+  .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper h1 {
+    margin-left: unset !important;
+    width: 300px !important;
+  }
+  .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper p {
+    border-radius: var(--base-card-border-radius);
+    text-align: center;
+    width: 300px !important;
+  }
+  .vip-container .vip-bonus-container .vip-bonus-tier thead tr th .vip-bonus-tier-inline img {
+    width: 35px !important;
+    height: 35px !important;
+    object-fit: contain;
+  }
+  .vip-container .vip-bonus-container .vip-bonus-tier tbody tr td .vip-bonus-tier-inline {
+    width: 200px !important;
+  }
+  .vip-container .vip-bonus-container .vip-bonus-tier tbody tr td .vip-bonus-tier-inline img {
+    width: 35px !important;
+    height: 35px !important;
+    object-fit: contain;
+  }
+  .vip-container .vip-bonus-container .vip-bonus-tier tbody tr td .vip-bonus-tier-inline p {
+    white-space: nowrap !important;
+  }
+  .vip-container .vip-promo-banner-container {
+    background-position: 8% !important;
+    margin: 32 0 64px !important;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper {
+    width: 85%;
+    margin-left: 28%;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods,
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-crypto {
+    justify-content: center;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods {
+    width: 80%;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods .payment-logos {
+    gap: 1.5rem;
+  }
+  .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper {
+    padding: 20px !important;
+  }
+}
+@media (min-width: 1024px) {
+  .vip-container .vip-promo-banner-container {
+    background-position: 2% !important;
+    padding: 32px 0px !important;
+    margin: 16px 0 32px !important;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper {
+    margin-left: 30% !important;
+  }
+  .vip-container .vip-benefits-faq-container .vip-faq-container .vip-faq-wrapper {
+    padding: 50px !important;
+  }
+}
+@media (min-width: 1200px) {
+  .vip-container .vip-hero-banner-container .vip-hero-banner-wrapper {
+    margin-left: 22% !important;
+  }
+  .vip-container .vip-bonus-container {
+    padding: 32px 0 !important;
+  }
+  .vip-container .vip-bonus-container .vip-bonus-exp-container,
+  .vip-container .vip-bonus-container .vip-bonus-tier {
+    margin: auto 60px;
+  }
+  .vip-container .vip-bonus-container .vip-bonus-tier tbody tr td .vip-bonus-tier-inline {
+    width: 170px !important;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper {
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    flex-direction: row !important;
+    min-width: 80% !important;
+    margin-left: 190px !important;
+    gap: 3% !important;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-text {
+    justify-content: center;
+    white-space: nowrap;
+    flex: 2.5 1 0;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods {
+    justify-content: center;
+    flex: 3.5 1 0;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-payment-methods .payment-logos {
+    gap: 12px;
+  }
+  .vip-container .vip-promo-banner-container .vip-promo-banner-wrapper .vip-promo-banner-crypto {
+    flex: 3.3 1 0;
+    margin-left: 10px;
+    padding-right: 70px;
+  }
+}

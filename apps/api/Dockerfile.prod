@@ -1,0 +1,52 @@
+FROM node:24-alpine AS build
+
+WORKDIR /app
+
+RUN corepack enable && corepack prepare pnpm@11.15.1 --activate
+
+COPY pnpm-workspace.yaml package.json pnpm-lock.yaml ./
+COPY apps/api/package.json ./apps/api/package.json
+COPY apps/web/package.json ./apps/web/package.json
+
+RUN pnpm install --frozen-lockfile
+
+COPY apps/api ./apps/api
+
+WORKDIR /app/apps/api
+
+RUN DATABASE_URL=postgresql://build:build@localhost:5432/build \
+    EXTERNAL_DATABASE_URL=postgresql://build:build@localhost:5432/build \
+    pnpm prisma:generate && \
+    DATABASE_URL=postgresql://build:build@localhost:5432/build \
+    EXTERNAL_DATABASE_URL=postgresql://build:build@localhost:5432/build \
+    pnpm prisma:generate:external && \
+    pnpm build
+
+FROM node:24-alpine AS runtime
+
+WORKDIR /app
+
+RUN apk add --no-cache openssl && \
+    corepack enable && \
+    corepack prepare pnpm@11.15.1 --activate
+
+COPY pnpm-workspace.yaml package.json pnpm-lock.yaml ./
+COPY apps/api/package.json ./apps/api/package.json
+COPY apps/web/package.json ./apps/web/package.json
+
+RUN PRISMA_SKIP_POSTINSTALL_GENERATE=true pnpm install --filter api --prod --frozen-lockfile
+
+COPY --from=build /app/apps/api/dist ./apps/api/dist
+COPY --from=build /app/apps/api/prisma ./apps/api/prisma
+COPY --from=build /app/apps/api/prisma.config.ts ./apps/api/prisma.config.ts
+
+WORKDIR /app/apps/api
+
+ENV NODE_ENV=production
+ENV PORT=3000
+
+USER node
+
+EXPOSE 3000
+
+CMD ["node", "dist/main.js"]

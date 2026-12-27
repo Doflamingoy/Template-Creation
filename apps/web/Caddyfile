@@ -1,0 +1,12 @@
+:80 {
+	@api path /auth /auth/*
+	handle @api {
+		reverse_proxy api:3000
+	}
+
+	handle {
+		root * /usr/share/caddy
+		try_files {path} {path}/ /index.html
+		file_server
+	}
+}

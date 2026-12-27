@@ -1,0 +1,491 @@
+/* From theme-manager ufogame pages/bonus/bonuses.scss, brand-neutral. Generated: do not edit. */
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button, .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+/**
+ * Breakpoints
+ */
+.bonus-v2-container {
+  margin-top: 10px;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.bonus-v2-container .bonus-v2-card {
+  border-radius: var(--base-border-radius);
+  background-position: -9999px 0, 40% 60%, center !important;
+}
+.bonus-v2-container .bonus-v2-card .bonus-v2-bonus-card-total {
+  margin-bottom: 28px !important;
+}
+.bonus-v2-container .bonus-v2-card .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-label {
+  font-size: var(--base-font-size-sm);
+  color: #b3bec1;
+}
+.bonus-v2-container .bonus-v2-card .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-amount {
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-lg);
+  color: white;
+}
+.bonus-v2-container .bonus-v2-card .bonus-v2-bonus-card-details .bonus-v2-bonus-card-total {
+  margin-bottom: 0 !important;
+}
+.bonus-v2-container .bonus-v2-card .bonus-v2-bonus-card-details .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-amount {
+  font-size: var(--base-font-size-lg) !important;
+}
+.bonus-v2-container .bonus-v2-title {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  color: #fff;
+}
+.bonus-v2-container .bonus-v2-dashboard {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--base-padding);
+  margin-bottom: var(--base-padding);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section {
+  padding: var(--base-card-padding);
+  background: linear-gradient(to right, rgba(34, 139, 34, 0.8) -25%, rgba(34, 139, 34, 0) 65%), #323738;
+  background-size: contain, cover, auto;
+  background-blend-mode: normal, color-dodge, normal;
+  border-radius: var(--base-card-border-radius);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section h2 {
+  position: relative;
+  padding-left: 28px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section h2::before {
+  content: url("images/ui/ball.svg");
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card {
+  position: relative;
+  margin-top: var(--base-padding);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-icon {
+  width: auto;
+  height: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: var(--base-card-padding);
+  z-index: 0;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview {
+  max-width: 100%;
+  margin-bottom: var(--base-padding);
+  position: relative;
+  z-index: 1;
+  gap: var(--base-padding);
+  background: linear-gradient(-108deg, rgba(0, 136, 22, 0.25) 0%, rgba(172, 212, 121, 0.25) 50%, rgb(from var(--base-color-primary) r g b / 0.25) 100%);
+  padding: 20px 40px;
+  border-radius: var(--base-card-border-radius);
+  text-align: center;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-total {
+  margin-bottom: var(--base-padding);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-label {
+  color: var(--base-color-text-primary) !important;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-md) !important;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-amount {
+  font-size: var(--base-font-size-xxl);
+  color: var(--base-color-primary) !important;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-details {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-details .bonus-v2-bonus-card-total {
+  margin-bottom: 0;
+  flex-basis: 100%;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-details .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-amount {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-lg);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button {
+  padding: var(--base-button-padding);
+  width: 132px;
+  color: #000000;
+  z-index: 1;
+  font-size: var(--base-font-size);
+  font-weight: 800 !important;
+  margin: 0 auto;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card {
+  position: relative;
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--base-padding);
+  margin-top: var(--base-padding);
+  background-blend-mode: overlay;
+  height: calc(100% - 38px);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-levelup-details {
+  position: absolute;
+  top: -21px;
+  right: 2px;
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-primary);
+  font-size: var(--base-font-size-sm);
+  margin-top: 23px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body {
+  position: relative;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-icon {
+  width: 140px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-icon img {
+  width: 100%;
+  height: auto;
+  display: none;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-grow: 1;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-tier {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+body.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-tier {
+  color: rgba(255, 255, 255, 0.5647058824);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp {
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+  box-shadow: var(--base-card-shadow);
+  background: var(--base-color-background-layout);
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-padding);
+  position: relative;
+}
+body.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp {
+  filter: brightness(0.95);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp::before {
+  content: none;
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  width: 80px;
+  height: 80px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-xp-values {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  margin-left: 84px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-xp-values .bonus-v2-vip-xp-current {
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  opacity: 0.5;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-xp-values .bonus-v2-vip-xp-next {
+  color: var(--base-color-primary);
+  font-weight: var(--base-font-weight-bold);
+}
+body.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-xp-values .bonus-v2-vip-xp-next {
+  color: var(--base-color-text-brand);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-progress {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  height: 12px;
+  overflow: hidden;
+  margin-left: 84px;
+}
+body.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-progress {
+  filter: brightness(0.95);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-progress .bonus-v2-vip-progress-bar {
+  background-color: var(--base-color-primary);
+  border-radius: var(--base-border-radius);
+  height: 6px;
+  width: 28% !important;
+  margin: 3px 4px;
+}
+body.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-progress .bonus-v2-vip-progress-bar {
+  background-color: var(--base-color-text-brand);
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-next-tier {
+  margin-left: 84px;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-body .bonus-v2-vip-card-details .bonus-v2-vip-xp .bonus-v2-vip-next-tier span {
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  opacity: 0.5;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-footer {
+  display: flex;
+  justify-content: space-between;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-footer .bonus-v2-card-total-label {
+  font-weight: var(--base-font-weight-bolder);
+  color: #fff;
+}
+.bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-footer .bonus-v2-card-total-amount {
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-primary);
+}
+.bonus-v2-container .bonus-v2-bonuses {
+  padding-top: var(--base-padding);
+}
+.bonus-v2-container .bonus-v2-bonuses > * {
+  animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-in-out);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-tabs button:nth-child(2) {
+  display: none;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-header .bonus-v2-list-slider button {
+  background-color: var(--base-color-background-chip) !important;
+  transition: box-shadow 0.2s ease-out;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-header .bonus-v2-list-slider button:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 10em rgba(255, 255, 255, 0.1);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 0;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card {
+  border-radius: var(--base-card-border-radius);
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card::before {
+  content: "";
+  position: absolute;
+  background: none;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--base-card-border-radius);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding-left: 5%;
+  z-index: 2;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-list-item-image {
+  width: 40%;
+  max-width: 145px;
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translate(-10px, -50%);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-card-body-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-card-body-details .bonus-v2-list-item-name {
+  font-size: var(--base-font-size-xl);
+  color: #fff;
+  font-weight: 800;
+  text-overflow: unset !important;
+  text-align: left !important;
+  margin-top: 16px;
+  margin-bottom: 12px !important;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-card-body-details .bonus-v2-list-item-date-label {
+  font-size: var(--base-font-size);
+  color: rgba(255, 255, 255, 0.5647058824);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-card-body-details .bonus-v2-list-item-date {
+  font-size: var(--base-font-size-sm);
+  opacity: 0.8;
+  width: 90%;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-card-body-details .bonus-v2-card-show-info {
+  position: unset !important;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.6901960784);
+  z-index: 3;
+  text-shadow: var(--base-text-shadow);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-body .bonus-v2-card-body-details .bonus-v2-card-show-info i {
+  font-size: 20px !important;
+  transform: translateX(-4px);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer {
+  background-color: var(--base-color-background-surface);
+  border-radius: 0 0 var(--base-card-border-radius) var(--base-card-border-radius);
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body.light-theme .bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer {
+  filter: brightness(0.95);
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer .bonus-v2-list-item-currencies {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer .bonus-v2-list-item-currencies .bonus-v2-list-item-currencies-label {
+  font-size: var(--base-font-size);
+  opacity: 0.9;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer .bonus-v2-list-item-currencies .bonus-v2-list-item-currencies-images {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer .bonus-v2-list-item-currencies .bonus-v2-list-item-currencies-images .bonus-v2-list-item-currency-icon {
+  height: 20px;
+  width: 20px;
+  border-radius: 4px;
+}
+.bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-footer .bonus-v2-list-item-currencies .bonus-v2-list-item-currencies-images .bonus-v2-list-item-currency-additional {
+  color: var(--base-color-text-secondary);
+  font-weight: 700;
+}
+.bonus-v2-tabs {
+  display: flex;
+  align-items: stretch;
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  margin-bottom: var(--base-padding);
+}
+.bonus-v2-tabs .bonus-v2-tab {
+  flex-grow: 1;
+  padding: var(--base-padding);
+  border: none;
+  cursor: pointer;
+  border-radius: var(--base-border-radius);
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+}
+.bonus-v2-tabs .bonus-v2-tab.active {
+  background: var(--base-color-background-panel);
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bolder);
+}
+.bonus-v2-tab-content {
+  width: 100%;
+}
+.bonus-v2-tab-content .bonus-v2-tab-item {
+  transition: var(--base-transition);
+  width: 100%;
+}
+.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card {
+  background-size: contain, auto 100%, cover;
+}
+.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-total {
+  margin-bottom: var(--base-padding);
+}
+.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-label,
+.light-theme .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-total .bonus-v2-bonus-card-total-amount {
+  color: #fff !important;
+}
+.light-theme .bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-header .bonus-v2-list-slider button {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme .bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-header .bonus-v2-list-slider button:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 10em rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme .bonus-v2-container .bonus-v2-bonuses .bonus-v2-list .bonus-v2-list-items .bonus-v2-list-item .bonus-v2-list-item-card .bonus-v2-card-buttons .bonus-v2-list-item-claim-btn {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.4);
+}
+@media (min-width: 420px) {
+  .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card {
+    background-position: right center !important;
+  }
+  .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview {
+    text-align: start !important;
+  }
+  .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card button {
+    margin: unset !important;
+  }
+  .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-vip-card .bonus-v2-vip-card-levelup-details {
+    top: -54px !important;
+  }
+  .bonus-v2-container .bonus-v2-card .bonus-v2-bonus-card-total {
+    margin-bottom: 4px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+@media (min-width: 768px) {
+  .bonus-v2-container .bonus-v2-bonuses .bonus-v2-tabs {
+    display: none;
+  }
+}
+@media (min-width: 1024px) {
+  .bonus-v2-container .bonus-v2-dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bonus-v2-container .bonus-v2-dashboard .bonus-v2-dashboard-section .bonus-v2-bonus-card .bonus-v2-bonus-card-overview .bonus-v2-bonus-card-details .bonus-v2-bonus-card-total {
+    flex-basis: 40%;
+  }
+}

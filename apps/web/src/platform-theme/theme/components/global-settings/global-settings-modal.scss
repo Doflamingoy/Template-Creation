@@ -1,0 +1,211 @@
+/* From theme-manager ufogame components/global-settings/global-settings-modal.scss, brand-neutral. Generated: do not edit. */
+.global-settings-content-container .global-settings-content-header .global-settings-content-header-message-wrapper, .global-settings-content-container .global-settings-form .global-settings-modal-input-button, .global-settings-content-container .global-settings-form .global-settings-content-button.resend, .global-settings-content-container .global-settings-form .global-settings-content-button.verify, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-content-container .global-settings-form .global-settings-form-input .base-input-wrapper {
+  height: var(--base-input-height);
+  padding: var(--base-input-padding);
+  border-radius: var(--base-input-border-radius);
+  color: var(--base-input-font-color);
+  font-size: var(--base-input-font-size);
+}
+.global-settings-content-container .global-settings-form .global-settings-modal-input-button, .global-settings-content-container .global-settings-form .global-settings-content-button.resend, .global-settings-content-container .global-settings-form .global-settings-content-button.verify, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-content-container .global-settings-form .global-settings-modal-input-button:hover, .global-settings-content-container .global-settings-form .global-settings-content-button.resend:hover, .global-settings-content-container .global-settings-form .global-settings-content-button.verify:hover, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.verify, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-content-container .global-settings-form .global-settings-content-button.verify, .global-settings-content-container .global-settings-form body.light-theme .global-settings-content-button.verify, body.light-theme .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes, .global-settings-content-container .global-settings-form body.light-theme .global-settings-content-button.save-changes {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.verify:not(:disabled):hover, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.verify:active, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button {
+  font-weight: 700;
+  font-family: var(--base-font-family);
+  letter-spacing: 0px;
+  font-size: var(--base-font-size);
+  color: #000000;
+  border: 1px solid rgba(228, 234, 240, 0.1019607843);
+}
+.global-settings-content-container .global-settings-form .global-settings-form-input label {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary) !important;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+/**
+ * Breakpoints
+ */
+.global-settings-content-container {
+  --modal-button-border-color: #e4eaf01a;
+}
+body.light-theme .global-settings-content-container {
+  --modal-button-border-color: #000000;
+}
+.global-settings-content-container .global-settings-content-header {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.global-settings-content-container .global-settings-content-header .global-settings-content-header-message-wrapper {
+  flex-direction: column;
+}
+.global-settings-content-container .global-settings-content-header .global-settings-content-header-message {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+  opacity: 0.5;
+}
+.global-settings-content-container .global-settings-content-header .global-settings-content-header-icon {
+  font-size: var(--base-font-size-xl);
+}
+.global-settings-content-container .global-settings-content-header .global-settings-input-value {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+}
+.global-settings-content-container .global-settings-form {
+  margin: 15px 0px 30px;
+}
+.global-settings-content-container .global-settings-form .global-settings-form-input {
+  margin-bottom: 20px;
+}
+.global-settings-content-container .global-settings-form .global-settings-form-input label {
+  margin-bottom: 5px;
+}
+.global-settings-content-container .global-settings-form .global-settings-modal-input-button {
+  position: absolute;
+  right: 7%;
+  top: auto;
+  height: 30px;
+  padding: 0px 8px;
+  margin: 5px;
+  background-color: var(--base-color-background-chip);
+}
+.global-settings-content-container .global-settings-form .global-settings-content-action-button-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button {
+  width: 100%;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.verify, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes {
+  color: #000000;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.verify:disabled, .global-settings-content-container .global-settings-form .global-settings-content-button.save-changes:disabled {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.resend {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-primary);
+  border: 1px solid var(--modal-button-border-color);
+}
+.global-settings-content-container .global-settings-form .global-settings-content-button.resend:disabled {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+.global-settings-content-container .global-settings-form .learn-more-action-wrapper {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+.global-settings-content-container .global-settings-form .learn-more-action-wrapper p {
+  opacity: 0.5;
+}
+.global-settings-content-container .global-settings-form .learn-more-action-wrapper a {
+  text-decoration: underline !important;
+}
+.global-settings-learn-more-modal .custom-modal-content p {
+  color: var(--base-color-secondary);
+}
+.global-settings-learn-more-modal .custom-modal-content p:first-of-type {
+  margin-bottom: 10px;
+}
+.global-settings-learn-more-modal .custom-modal-header .icon-container .close-icon {
+  --icon-position-y: 18px;
+}
+.global-settings-content-container.global-settings-mobile-number-verification-container .base-select-container.country-code-select button {
+  min-width: 65px !important;
+  height: 25px !important;
+  border: none;
+  border-radius: 0px !important;
+  border-right: 1px solid var(--base-color-background-surface);
+  background: transparent !important;
+}
+.global-settings-content-container.global-settings-mobile-number-verification-container .base-select-container.country-code-select button.active {
+  border: none;
+}
+.global-settings-content-container.global-settings-mobile-number-verification-container .base-select-container.country-code-select menu {
+  width: 240px !important;
+}
+.global-settings-content-container .base-select-input-wrapper {
+  --input-border-color: #e4eaf01a;
+  --input-border-color-focus: #ffffff;
+  display: flex;
+  border: 1px solid var(--input-border-color);
+  border-radius: var(--base-input-border-radius);
+}
+body.light-theme .global-settings-content-container .base-select-input-wrapper {
+  --input-border-color: #000000;
+  --input-border-color-focus: #000000;
+}
+.global-settings-content-container .base-select-input-wrapper:has(input.mobile-number-input:focus-visible), .global-settings-content-container .base-select-input-wrapper:has(.country-code-select button.active) {
+  border: 2px solid var(--input-border-color-focus);
+}
+.global-settings-content-container .base-select-input-wrapper input {
+  flex-grow: 1;
+  padding: var(--base-input-padding);
+  border: 1px solid transparent !important;
+}
+.global-settings-content-container .base-select-input-wrapper input.mobile-number-input:focus-visible {
+  outline: none;
+}
+.global-settings-preferences .change-language-modal.custom-modal-container.system-modal .custom-modal-body {
+  min-height: 220px;
+}
+.global-settings-preferences .view-in-currency-modal .custom-modal-header .global-settings-modal-header,
+.global-settings-preferences .change-language-modal .custom-modal-header .global-settings-modal-header {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bolder);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+@media (min-width: 768px) {
+  .global-settings-learn-more-modal.custom-modal-container.system-modal .custom-modal-body {
+    width: 330px !important;
+    min-height: 200px;
+  }
+}

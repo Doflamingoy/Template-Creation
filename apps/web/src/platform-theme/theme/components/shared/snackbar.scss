@@ -1,0 +1,55 @@
+/* From theme-manager ufogame components/shared/snackbar.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.snackbar {
+  color: black !important;
+  font-family: var(--base-font-family);
+  padding: var(--base-padding) !important;
+  width: auto;
+  max-width: calc(100% - 32px);
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 8px;
+  padding: 10px 16px !important;
+}
+.snackbar.danger {
+  background: var(--base-color-error);
+}
+.snackbar.ok {
+  background: var(--base-color-success);
+}
+.snackbar.info {
+  background: var(--base-color-primary);
+}
+.snackbar.bottom {
+  bottom: calc(72px + env(safe-area-inset-bottom));
+}
+.snackbar .snackbar__action {
+  font-weight: var(--base-font-weight-bold) !important;
+  color: black !important;
+}
+@media (min-width: 1200px) {
+  .snackbar {
+    left: 0;
+    border: var(--base-border-radius) !important;
+    width: auto;
+    max-width: calc(100% - 32px);
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 8px;
+    padding: 10px 16px !important;
+  }
+  .snackbar.bottom {
+    bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+  .snackbar .snackbar__text .snackbar-notify-text {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 1200px) {
+  .snackbar {
+    left: 0;
+    border: var(--base-border-radius) !important;
+  }
+}

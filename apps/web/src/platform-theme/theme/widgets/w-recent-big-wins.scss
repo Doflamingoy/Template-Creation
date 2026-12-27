@@ -1,0 +1,132 @@
+/* From theme-manager ufogame widgets/w-recent-big-wins.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.w-recent-big-wins-container {
+  padding: var(--main-content-padding) 0;
+}
+.w-recent-big-wins-container .w-recent-big-wins-header {
+  gap: 12px;
+}
+.w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-title {
+  font-size: var(--base-font-size-xs) !important;
+}
+.w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters {
+  font-size: var(--base-font-size-xxs);
+  gap: 8px;
+}
+.w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters button {
+  padding-bottom: 2px;
+  padding-top: 2px;
+}
+.w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters button.active {
+  border-bottom: 2px solid var(--base-color-primary);
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container {
+  padding: 18px 0px 0px;
+  scrollbar-width: none;
+  margin-bottom: unset !important;
+  padding-bottom: unset !important;
+  height: auto !important;
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-cards-content {
+  gap: 16px;
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-card-content-container {
+  width: 60px;
+  gap: 0px !important;
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-card-content-container .w-recent-big-wins-card-content-image {
+  width: 56px;
+  height: 74.47px;
+  margin-bottom: 2px;
+  border-radius: var(--base-border-radius);
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-card-content-container .w-recent-big-wins-card-label-user-container {
+  padding: 0px 2px;
+  width: 100%;
+  gap: 3px;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--base-font-size-xs);
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-card-content-container .w-recent-big-wins-card-label-user-container .w-recent-big-wins-card-label-user {
+  width: 50% !important;
+  text-align: left !important;
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-card-content-container .w-recent-big-wins-card-label-amount {
+  font-size: var(--base-font-size-xs);
+  white-space: nowrap;
+  overflow: visible;
+}
+.w-recent-big-wins-container .w-recent-big-wins-cards-container .w-recent-big-wins-card-content-container .w-recent-big-wins-status-container p {
+  padding-bottom: 10px;
+}
+.light-theme .w-recent-big-wins-container {
+  border-radius: 0 0 var(--base-border-radius) var(--base-border-radius);
+}
+.light-theme .w-recent-big-wins-container .w-recent-big-wins-header {
+  background-color: transparent !important;
+}
+@media (min-width: 320px) {
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters {
+    font-size: var(--base-font-size-xs);
+  }
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-title {
+    font-size: var(--base-font-size-sm) !important;
+  }
+}
+@media (min-width: 420px) {
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters {
+    font-size: var(--base-font-size-sm);
+  }
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-title {
+    font-size: var(--base-font-size-md) !important;
+  }
+}
+@media (min-width: 768px) {
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters {
+    font-size: var(--base-font-size);
+  }
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-filters button {
+    padding-top: 6px;
+    padding-bottom: 3px;
+  }
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-title {
+    font-size: var(--base-font-size-lg) !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 2px;
+  }
+  .w-recent-big-wins-container .w-recent-big-wins-header .w-recent-big-wins-header-title::before {
+    content: "";
+    display: block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 12px;
+    margin-left: 12px;
+    opacity: 0.8;
+    background: var(--base-color-primary);
+    animation: ping 1.5s ease-out infinite;
+  }
+  .w-recent-big-wins-container .w-recent-big-wins-cards-container {
+    border-radius: var(--base-border-radius);
+    background-color: var(--base-color-background-layout);
+  }
+}
+@keyframes ping {
+  0% {
+    box-shadow: 0 0 0 0 var(--base-color-primary);
+    opacity: 1;
+  }
+  70% {
+    box-shadow: 0 0 0 4px transparent;
+    opacity: 1;
+  }
+  100% {
+    box-shadow: 0 0 0 8px transparent;
+    opacity: 1;
+  }
+}

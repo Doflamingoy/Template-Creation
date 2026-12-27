@@ -1,0 +1,139 @@
+/* From theme-manager ufogame layout/base.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+body {
+  font-family: var(--base-font-family) !important;
+  background-color: var(--base-color-background-page);
+  color: var(--base-color-text-primary) !important;
+}
+body.logged-in .main-header-container .auth-wrapper {
+  display: none !important;
+}
+body .fadeIn:has(.casino-lobby-search-group) {
+  -webkit-animation-name: none !important;
+  animation-name: none !important;
+}
+span,
+label,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+  font-family: var(--base-font-family);
+  text-decoration: none !important;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper {
+  background-color: transparent !important;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content {
+  margin: var(--main-header-height) 0;
+  padding: var(--main-content-padding) !important;
+  height: 100% !important;
+  width: 100% !important;
+  position: relative;
+  overflow: unset;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: center 40px;
+  height: 110%;
+  width: 110%;
+  background-size: cover;
+  z-index: -1;
+  filter: opacity(0.35);
+}
+body.light-theme #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: center 40px;
+  height: 110%;
+  width: 110%;
+  background-size: cover;
+  z-index: -1;
+  filter: opacity(0.35);
+}
+body.modal-open #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content {
+  height: 20vh !important;
+  overflow: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none !important;
+}
+body.modal-open #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content > section > .body-wrapper {
+  max-width: var(--main-content-width);
+  margin: 0 auto 16px;
+  animation: var(--base-animation) var(--base-animation-duration-fast);
+}
+body.modal-open #modernSkin.main-wrapper .layout-wrapper #app_mobile_navigation {
+  display: none;
+}
+.app-root .app-root-main {
+  position: relative;
+}
+.app-root #switch-input .slider {
+  background-color: var(--base-color-background-chip) !important;
+}
+body.light-theme .app-root #switch-input .slider {
+  background-color: #a1afb2 !important;
+}
+.app-root #switch-input .slider:before {
+  background-color: var(--base-color-secondary) !important;
+}
+body.light-theme .app-root #switch-input .slider:before {
+  background-color: #606869 !important;
+}
+.app-root #switch-input input:checked + .slider:before {
+  background-color: var(--base-color-primary) !important;
+}
+body:has(.custom-modal-container.wallet-how-to-modal, .custom-modal-container.system-modal) {
+  overflow: hidden !important;
+}
+body:has(.custom-modal-container.wallet-how-to-modal, .custom-modal-container.system-modal) #main-scroll-container {
+  overflow: hidden !important;
+}
+@media (min-width: 420px) {
+  #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content {
+    padding: var(--main-content-padding-lg) !important;
+  }
+}
+#comm100-button-8c95e683-de26-4582-9cfb-2e400aac6be0 iframe,
+#chat_button_adaptive_container {
+  display: none !important;
+}
+@media (min-width: 768px) {
+  #comm100-button-8c95e683-de26-4582-9cfb-2e400aac6be0 iframe,
+  #chat_button_adaptive_container {
+    display: block !important;
+  }
+}
+@media (min-width: 768px) {
+  #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content {
+    padding: var(--main-content-padding-xl) !important;
+    background-size: cover !important;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  body.modal-open #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content {
+    height: 100dvh !important;
+    overflow: hidden;
+  }
+  #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content section .body-wrapper {
+    border-radius: var(--base-border-radius) var(--base-border-radius) 0 0;
+  }
+}

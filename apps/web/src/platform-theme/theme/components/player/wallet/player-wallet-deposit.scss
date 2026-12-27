@@ -1,0 +1,70 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-deposit.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-deposit-container .currency-type-selector-wrapper {
+  display: flex;
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  margin-bottom: 15px;
+}
+.player-wallet-deposit-container .currency-type-selector-wrapper button {
+  width: 100%;
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  flex-grow: 1;
+}
+.player-wallet-deposit-container .currency-type-selector-wrapper button.active {
+  background-color: var(--base-color-background-panel);
+}
+.player-wallet-deposit-container .wallet-deposit-form-wrapper {
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  padding: 15px 20px 20px 20px;
+}
+.player-wallet-deposit-container .currency-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown {
+  width: 100%;
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown label {
+  font-size: var(--base-font-size);
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown .select-currency-input .placeholder-slot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown .select-currency-input .placeholder-slot img {
+  width: 20px;
+  object-fit: contain;
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown .select-currency-input .currency-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown .select-currency-input .currency-display span.crypto-full-name {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+}
+.player-wallet-deposit-container .currency-input-wrapper .currency-dropdown .select-currency-input:has(.crypto-full-name) li {
+  height: 50px !important;
+}
+.player-wallet-deposit-container .currency-input-wrapper .network-dropdown label {
+  font-size: var(--base-font-size);
+}
+@media (min-width: 768px) {
+  .player-wallet-deposit-container .currency-input-wrapper {
+    flex-direction: row;
+  }
+  .player-wallet-deposit-container .currency-input-wrapper > div {
+    width: 100%;
+    max-width: calc(50% - 5px);
+  }
+}

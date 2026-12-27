@@ -1,0 +1,46 @@
+/* From theme-manager ufogame components/bonus/bonus-table.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.bonus-v2-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.bonus-v2-table th,
+.bonus-v2-table td {
+  padding: var(--base-padding);
+  text-align: left;
+  border-bottom: 1px solid var(--base-color-background-panel);
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-md);
+}
+.bonus-v2-table th.bonus-v2-table-amount,
+.bonus-v2-table td.bonus-v2-table-amount {
+  text-align: right;
+}
+.bonus-v2-table th {
+  color: var(--base-color-text-secondary);
+}
+.bonus-v2-table td.bonus-v2-table-amount {
+  color: var(--base-color-text-primary);
+}
+.bonus-v2-table td .bonus-v2-table-tier {
+  display: flex;
+  align-items: center;
+}
+.bonus-v2-table td .bonus-v2-table-tier .bonus-v2-table-tier-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: var(--base-padding);
+}
+.bonus-v2-table-empty {
+  padding: var(--base-padding);
+  text-align: center;
+  color: var(--base-color-text-secondary);
+}
+@media (min-width: 768px) {
+  .bonus-v2-table th, .bonus-v2-table td {
+    font-size: var(--base-font-size-sm);
+  }
+}

@@ -1,0 +1,154 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-transaction.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-transaction-container {
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  padding: 8px 20px 20px 20px;
+  width: 100%;
+  gap: 4px;
+}
+.player-wallet-transaction-container .player-wallet-transaction-filter-container .date-range-wrapper input.date-range {
+  padding-left: 26px !important;
+  margin-bottom: unset !important;
+}
+.player-wallet-transaction-container .player-wallet-transaction-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item .page-link {
+  color: var(--base-color-text-primary) !important;
+}
+.player-wallet-transaction-container .player-wallet-transaction-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(6), .player-wallet-transaction-container .player-wallet-transaction-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(7) {
+  display: none !important;
+}
+.player-wallet-transaction-container .m-base-table-content {
+  display: flex;
+}
+.player-wallet-transaction-container .m-base-table-content .m-base-table-content-body {
+  width: 100%;
+}
+.player-wallet-transaction-container .m-base-table-content .m-base-table-content-body tr {
+  display: flex;
+  background: transparent !important;
+}
+.player-wallet-transaction-container .m-base-table-content .m-base-table-content-body tr td {
+  width: 100%;
+}
+.player-wallet-transaction-container .player-wallet-transaction-mobile-table-container {
+  width: 100%;
+  border: 1px solid var(--base-color-background-panel);
+  border-radius: var(--base-border-radius);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+.player-wallet-transaction-container .player-wallet-transaction-mobile-table-container .player-wallet-transaction-mobile-table-row {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  gap: 0px;
+  margin-bottom: 10px;
+}
+.player-wallet-transaction-container .player-wallet-transaction-mobile-table-container .player-wallet-transaction-mobile-table-row .player-wallet-transaction-mobile-table-header {
+  font-family: var(--base-font-family);
+  font-size: 13.67px;
+  font-weight: 600;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.player-wallet-transaction-container .player-wallet-transaction-mobile-table-container .player-wallet-transaction-mobile-table-row .player-wallet-transaction-mobile-table-item {
+  font-family: var(--base-font-family);
+  font-size: 13.67px;
+  letter-spacing: 0px;
+}
+.player-wallet-transaction-container .transaction-cell-container {
+  gap: 4px;
+  margin-bottom: 4px;
+}
+.player-wallet-transaction-container .transaction-cell-container .transaction-cell-bill-label {
+  margin-top: 8px;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-transaction-container .transaction-cell-container .transaction-cell-gametype-label {
+  color: var(--base-color-text-secondary);
+}
+.player-wallet-transaction-container .transaction-cell-container .transaction-cell-id-label-container {
+  gap: 2px;
+}
+.player-wallet-transaction-container .transaction-cell-container .transaction-cell-id-label-container .transaction-cell-id-label {
+  width: 60% !important;
+  color: var(--base-color-text-secondary);
+}
+.player-wallet-transaction-container .transaction-cell-container .transaction-cell-id-label-container i {
+  color: var(--base-color-text-secondary);
+}
+.player-wallet-transaction-container .player-wallet-table-cell-amount {
+  display: flex;
+  gap: 4px;
+  flex-direction: row-reverse;
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-transaction-container img {
+  width: 16px;
+  height: 16px;
+}
+.player-wallet-transaction-container .data-grid-container .ag-theme-alpine .ag-body .ag-center-cols-container .ag-row-position-absolute .ag-cell-not-inline-editing:not(:first-of-type) {
+  display: flex;
+  align-items: center;
+}
+.player-wallet-transaction-container .data-grid-container .ag-theme-alpine .ag-body .ag-center-cols-container .ag-row-position-absolute .ag-cell-not-inline-editing .transaction-cell-bill-label {
+  margin-top: 0;
+}
+@media (min-width: 420px) {
+  .player-wallet-transaction-container .player-wallet-transaction-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(6), .player-wallet-transaction-container .player-wallet-transaction-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(7) {
+    display: block !important;
+  }
+}
+@media (min-width: 768px) {
+  .player-wallet-transaction-container .player-wallet-transaction-mobile-table-container .player-wallet-transaction-mobile-table-row {
+    display: flex;
+    flex-direction: row !important;
+    gap: 10px !important;
+  }
+  .player-wallet-transaction-container .player-wallet-transaction-mobile-table-container .player-wallet-transaction-mobile-table-row .player-wallet-transaction-mobile-table-header {
+    text-align: right !important;
+    width: 50px !important;
+  }
+  .player-wallet-transaction-container .player-wallet-transaction-mobile-table-container .player-wallet-transaction-mobile-table-row .player-wallet-transaction-mobile-table-header {
+    width: 80px !important;
+  }
+}
+@media (min-width: 1024px) {
+  .player-wallet-transaction-filter-container {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .player-wallet-transaction-filter-container .date-range-wrapper,
+  .player-wallet-transaction-filter-container .player-wallet-transaction-filter-select {
+    display: flex;
+    width: 32% !important;
+  }
+  .transaction-cell-bill-label {
+    display: block;
+    white-space: nowrap;
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    height: auto;
+  }
+}
+.player-wallet-transaction-filter-select .currency-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.player-wallet-transaction-filter-select .currency-display span.crypto-full-name {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+}

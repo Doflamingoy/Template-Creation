@@ -1,0 +1,638 @@
+/* From theme-manager ufogame components/two-factor-authentication/totp-enrollment.scss, brand-neutral. Generated: do not edit. */
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-confirm-actions .totp-enrollment-back-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-confirm-actions .totp-enrollment-back-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-confirm-actions .totp-enrollment-back-button:hover,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-confirm-actions .totp-enrollment-back-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.totp-enrollment-wizard {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--base-gap) * 1.5);
+}
+.totp-enrollment-wizard .totp-enrollment-steps {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  gap: 0;
+  justify-content: center;
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid var(--base-color-secondary);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-secondary);
+  position: relative;
+  transition: var(--base-transition);
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step::before {
+  content: "";
+  display: block;
+  transition: var(--base-transition);
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step .totp-enrollment-step-label {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--base-font-size-sm);
+  white-space: normal;
+  word-break: break-word;
+  width: max-content;
+  max-width: 60px;
+  color: var(--base-color-secondary);
+  font-weight: normal;
+  line-height: 1.1;
+  text-align: center;
+  pointer-events: none;
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step[data-active=true] {
+  background: transparent;
+  border-color: var(--base-color-primary);
+  color: var(--base-color-primary);
+  box-shadow: none;
+  transform: scale(1);
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step[data-active=true]::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--base-color-primary);
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step[data-active=true] .totp-enrollment-step-label {
+  font-weight: 700;
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step:has(~ .totp-enrollment-step[data-active=true]) {
+  background: var(--base-color-primary);
+  border-color: var(--base-color-primary);
+  color: var(--base-color-primary);
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step:has(~ .totp-enrollment-step[data-active=true])::before {
+  content: "✓";
+  font-size: 10px;
+  font-weight: 900;
+  color: #000;
+  line-height: 1;
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step-connector {
+  flex: 1;
+  height: 2px;
+  background: var(--base-color-secondary);
+  margin: 0;
+  min-width: 40px;
+  max-width: 140px;
+  transition: var(--base-transition);
+}
+.totp-enrollment-wizard .totp-enrollment-steps .totp-enrollment-step-connector:has(~ .totp-enrollment-step[data-active=true]) {
+  background: var(--base-color-primary);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 0;
+  min-height: 320px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-reinit-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: rgba(255, 160, 0, 0.08);
+  border: 1px solid rgba(255, 160, 0, 0.25);
+  border-left: 4px solid var(--base-color-warning);
+  border-radius: var(--base-border-radius);
+  margin-bottom: 8px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-reinit-warning i {
+  flex-shrink: 0;
+  color: var(--base-color-warning);
+  font-size: 16px;
+  margin-top: 6px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-reinit-warning div {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-primary);
+  line-height: 1.5;
+  flex: 1;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-reinit-warning div strong {
+  display: block;
+  font-weight: var(--base-font-weight-bolder);
+  margin-bottom: 2px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-step-description,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-step-description {
+  font-size: var(--base-font-size-sm);
+  text-align: center;
+  color: var(--base-color-text-secondary);
+  margin: 8px 0 !important;
+  line-height: 1.5;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-loading,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-error,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-loading,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  min-height: 240px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-loading i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-error i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-loading i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-error i {
+  position: static !important;
+  font-family: "Font Awesome 5 Free" !important;
+  font-weight: 900 !important;
+  display: inline-block !important;
+  font-size: 32px !important;
+  color: var(--base-color-primary) !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  animation: spin 1s linear infinite;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-loading p,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-error p,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-loading p,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-error p {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-error,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-error {
+  min-height: unset;
+  padding: 24px;
+  background: rgba(229, 57, 53, 0.08);
+  border: 1px solid rgba(229, 57, 53, 0.25);
+  border-radius: var(--base-border-radius);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-setup-error i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-setup-error i {
+  font-size: 28px !important;
+  color: var(--base-color-error) !important;
+  animation: none !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-qr-wrapper,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-qr-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: calc(var(--base-padding) + 4px);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: var(--base-border-radius);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-qr-wrapper .totp-enrollment-qr-image,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-qr-wrapper .totp-enrollment-qr-image {
+  width: 180px;
+  height: 180px;
+  border: 3px solid rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+  background: var(--base-color-icon);
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  padding: var(--base-padding);
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: var(--base-border-radius);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-issuer,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-issuer {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-primary);
+  margin: 0;
+  font-weight: 500;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-container,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  position: relative;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-label,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-label {
+  font-size: var(--base-font-size-xs);
+  color: var(--base-color-text-secondary);
+  margin: 0;
+  letter-spacing: 0.04em;
+  font-weight: var(--base-font-weight-bolder);
+  flex: 1;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0;
+  align-self: center;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon i {
+  font-size: 16px !important;
+  color: var(--base-color-primary) !important;
+  font-family: "Font Awesome 5 Free" !important;
+  display: inline-block !important;
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon:hover:not(:disabled),
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon:hover:not(:disabled) {
+  opacity: 0.7;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-copy-icon:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-value,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-secret-wrapper .totp-enrollment-secret-value {
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  font-family: "SF Mono", "Menlo", "Consolas", monospace;
+  letter-spacing: 0.08em;
+  word-break: break-all;
+  padding: calc(var(--base-padding) - 4px) calc(var(--base-padding) - 2px);
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  line-height: 1.3;
+  user-select: all;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-note,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-note {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary) !important;
+  text-align: center;
+  margin: 8px 0 0 0;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-confirm-error,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-confirm-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  background: rgba(229, 57, 53, 0.08);
+  border: 1px solid rgba(229, 57, 53, 0.25);
+  border-left: 4px solid var(--base-color-error);
+  border-radius: var(--base-border-radius);
+  font-size: 13px;
+  color: var(--base-color-text-primary);
+  margin: 0;
+  line-height: 1.5;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-confirm-error::before,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-confirm-error::before {
+  content: "⚠";
+  flex-shrink: 0;
+  color: var(--base-color-error);
+  font-weight: 900;
+  font-size: 15px;
+  margin-top: 1px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .pin-form-inputs,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .pin-form-inputs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 16px 0;
+  flex-wrap: wrap;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .pin-form-inputs .pin-form-input,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .pin-form-inputs .pin-form-input {
+  width: 44px;
+  height: 50px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 800;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: var(--base-border-radius);
+  background: rgba(0, 0, 0, 0.15);
+  color: var(--base-color-text-primary);
+  font-family: inherit;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .pin-form-inputs .pin-form-input:focus,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .pin-form-inputs .pin-form-input:focus {
+  outline: none;
+  border-color: var(--base-color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.08);
+  background: rgba(0, 0, 0, 0.1);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .pin-form-inputs .pin-form-input:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .pin-form-inputs .pin-form-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--base-color-text-secondary);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-submit-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-retry-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-submit-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-retry-button {
+  width: 100%;
+  height: var(--base-button-height);
+  padding: 0 48px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: #000 !important;
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%) !important;
+  border-top: 2px solid var(--base-color-primary) !important;
+  border-bottom: 2px solid var(--base-color-primary-light) !important;
+  border-radius: var(--base-button-border-radius);
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease-out;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-button i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-submit-button i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-retry-button i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-button i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-submit-button i,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-retry-button i {
+  font-family: "Font Awesome 5 Free" !important;
+  font-weight: 900 !important;
+  display: inline-block !important;
+  font-size: 12px !important;
+  color: #000 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-button,
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-submit-button,
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-retry-button,
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-button,
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-submit-button,
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-retry-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light) !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-button:not(:disabled):hover,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-submit-button:not(:disabled):hover,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-retry-button:not(:disabled):hover,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-button:not(:disabled):hover,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-submit-button:not(:disabled):hover,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-retry-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  border: 1px solid transparent !important;
+  transition: all 0.3s ease-out;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-button:active,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-submit-button:active,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-retry-button:active,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-button:active,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-submit-button:active,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-retry-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-continue-button:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-submit-button:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-enrollment-retry-button:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-continue-button:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-submit-button:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-enrollment-retry-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-confirm-actions,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-confirm-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-confirm-actions .totp-enrollment-back-button,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-confirm-actions .totp-enrollment-back-button {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size) !important;
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  background: transparent;
+  border: none;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-confirm-actions .totp-enrollment-back-button:hover:not(:disabled),
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-confirm-actions .totp-enrollment-back-button:hover:not(:disabled) {
+  opacity: 0.85;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-setup-view .totp-confirm-actions .totp-enrollment-back-button:disabled,
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view .totp-confirm-actions .totp-enrollment-back-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-confirm-view {
+  flex: 1;
+  justify-content: space-between;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-backup-codes-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--base-color-text-primary);
+  margin: 0;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-backup-codes-description {
+  font-size: 13px;
+  color: var(--base-color-text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-codes-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-backup-codes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 16px;
+  background: var(--base-color-background-surface);
+  border: 1px solid var(--base-color-content-divider);
+  border-radius: var(--base-border-radius);
+  list-style: none;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-backup-codes-grid::-webkit-scrollbar {
+  display: none;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-backup-codes-grid .totp-enrollment-backup-code {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--base-color-text-primary);
+  font-family: "SF Mono", "Menlo", "Consolas", monospace;
+  padding: 10px 8px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  letter-spacing: 0.08em;
+  text-align: center;
+  user-select: all;
+  word-break: break-all;
+  line-height: 1.2;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-copy-all-icon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 !important;
+  font-size: 16px !important;
+  font-weight: 700;
+  border-radius: var(--base-border-radius);
+  cursor: pointer;
+  transition: var(--base-transition);
+  background: transparent !important;
+  border: none !important;
+  color: var(--base-color-primary) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0;
+  flex-shrink: 0;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-copy-all-icon i {
+  font-size: 16px !important;
+  color: var(--base-color-primary) !important;
+  font-family: "Font Awesome 5 Free" !important;
+  font-weight: 900 !important;
+  display: inline-block !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-copy-all-icon:hover:not(:disabled) {
+  opacity: 0.7;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-copy-all-icon:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-backup-confirm-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-backup-confirm-row input[type=checkbox] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--base-color-primary);
+  border: 2px solid var(--base-color-primary);
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-backup-confirm-row label {
+  font-size: 13px;
+  color: var(--base-color-text-secondary);
+  margin: 0;
+  cursor: pointer;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-finish-button {
+  width: 100%;
+  height: var(--base-button-height);
+  padding: 0 48px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: #000 !important;
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%) !important;
+  border-top: 2px solid var(--base-color-primary) !important;
+  border-bottom: 2px solid var(--base-color-primary-light) !important;
+  border-radius: var(--base-button-border-radius);
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease-out;
+}
+body.light-theme .totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-finish-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light) !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-finish-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  border: 1px solid transparent !important;
+  transition: all 0.3s ease-out;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-finish-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.totp-enrollment-wizard .totp-enrollment-step-content .totp-backup-codes-view .totp-enrollment-finish-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

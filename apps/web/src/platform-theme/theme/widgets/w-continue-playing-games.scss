@@ -1,0 +1,25 @@
+/* From theme-manager ufogame widgets/w-continue-playing-games.scss, brand-neutral. Generated: do not edit. */
+.w-continue-playing-games-container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--main-content-width);
+}
+.w-continue-playing-games-container .w-continue-playing-games-active-tab {
+  display: flex;
+  align-items: center;
+  gap: var(--base-gap);
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-lg);
+  font-family: var(--base-font-family);
+}
+.w-continue-playing-games-container .w-continue-playing-games-active-tab .w-continue-playing-games-active-tab-icon {
+  background: var(--base-color-background-chip);
+  border-radius: var(--base-button-border-radius);
+  padding: 4px var(--base-padding);
+}
+.w-continue-playing-games-container .w-continue-playing-games-active-tab .w-continue-playing-games-active-tab-icon i {
+  font-size: var(--base-font-size-md);
+}
+.w-continue-playing-games-container .w-continue-playing-games-casino-lobby {
+  margin: 16px 0;
+}

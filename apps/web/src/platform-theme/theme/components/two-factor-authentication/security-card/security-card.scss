@@ -1,0 +1,172 @@
+/* From theme-manager ufogame components/two-factor-authentication/security-card/security-card.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button, .global-settings-security-backup-codes-container .global-settings-security-card-action body.light-theme .global-settings-security-card-action-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button {
+  font-weight: 700;
+  font-family: var(--base-font-family);
+  letter-spacing: 0px;
+  font-size: var(--base-font-size);
+  color: #000000;
+  border: 1px solid rgba(228, 234, 240, 0.1019607843);
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-content .global-settings-security-card-content-text {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary) !important;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-header .global-settings-security-card-header-title {
+  font-family: var(--base-font-family) !important;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+body.light-theme .global-settings-security-card-container,
+body.light-theme .global-settings-security-backup-codes-container {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+.two-factor-authentication {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  row-gap: 20px;
+  width: 100%;
+}
+.two-factor-authentication .two-factor-authentication-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100px;
+}
+.global-settings-security-card-container {
+  justify-content: space-between;
+}
+.global-settings-security-card-container .global-settings-security-card-content {
+  flex: 1;
+}
+.global-settings-security-card-container .global-settings-security-card-action {
+  margin-top: auto;
+}
+.global-settings-security-backup-codes-container {
+  --global-settings-border-color: #e4eaf01a;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  width: 100%;
+  min-height: 175px;
+  justify-content: space-between;
+  border: 1px solid var(--global-settings-border-color);
+  border-radius: 10px;
+  background-color: var(--base-color-background-panel);
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-header .badge-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  width: 24px;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-header .badge-wrapper i:last-child {
+  position: absolute;
+  font-size: 9px;
+  color: #000000;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-header .badge-wrapper i:first-child {
+  font-size: 22px;
+  color: var(--base-color-success);
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-header .badge-wrapper i.is-unverified {
+  color: var(--base-color-warning);
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-content {
+  min-height: 60px;
+  flex: 1;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-content .global-settings-security-card-content-text {
+  --content-text-color: #b3bec1;
+  color: var(--content-text-color) !important;
+}
+body.light-theme .global-settings-security-backup-codes-container .global-settings-security-card-content .global-settings-security-card-content-text {
+  --content-text-color: #000000;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  padding: 0px;
+  margin-top: auto;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button {
+  width: 100%;
+}
+.global-settings-security-backup-codes-container .global-settings-security-card-action .global-settings-security-card-action-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  filter: grayscale(0.3);
+  box-shadow: none;
+  pointer-events: none;
+}
+@media (min-width: 768px) {
+  .global-settings-security-card-container .global-settings-security-card-action,
+  .global-settings-security-backup-codes-container .global-settings-security-card-action {
+    padding: 0px 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .global-settings-security-card-container,
+  .global-settings-security-backup-codes-container {
+    width: 49%;
+  }
+}

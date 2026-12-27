@@ -1,0 +1,23 @@
+/* From theme-manager ufogame components/two-factor-authentication/authentication-backup-codes.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.mfa-management-backup-codes-card .global-settings-security-backup-codes-count {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary) !important;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+.mfa-management-backup-codes-card .global-settings-security-backup-codes-count {
+  --content-text-color: #b3bec1;
+  color: var(--content-text-color) !important;
+}
+body.light-theme .mfa-management-backup-codes-card .global-settings-security-backup-codes-count {
+  --content-text-color: #000000;
+}
+.mfa-management-backup-codes-card .mfa-management-regen-backup-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

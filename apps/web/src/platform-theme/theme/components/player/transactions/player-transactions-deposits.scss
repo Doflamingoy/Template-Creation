@@ -1,0 +1,70 @@
+/* From theme-manager ufogame components/player/transactions/player-transactions-deposits.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#player-transaction-wrapper .player-transaction-content .deposit-modal {
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bold);
+  border: 1px solid var(--base-color-background-chip) !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal .custom-modal-content {
+  padding: var(--base-padding) !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal .custom-modal-header {
+  background-color: var(--base-color-background-layout) !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal .custom-modal-header .icon-container {
+  position: absolute;
+  top: 0 !important;
+  left: 0 !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal .custom-modal-header .icon-container i {
+  margin-top: 8px !important;
+  padding: 0.2rem var(--base-button-padding);
+  border-radius: var(--base-border-radius);
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal h2 {
+  font-weight: var(--base-font-weight-bold) !important;
+  font-size: var(--base-font-size-md) !important;
+  margin-left: 0.8rem !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content {
+  padding: 0px 15px 15px 15px !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content h1 {
+  font-size: var(--base-font-size);
+  margin-top: 0px !important;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content h6 {
+  font-size: var(--base-font-size);
+  margin-bottom: 4px;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content ._amount {
+  display: flex;
+  background-color: var(--base-color-background-panel) !important;
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content ._amount img {
+  margin-top: 0px;
+  margin-left: 8px;
+  max-width: 18px;
+  max-height: 16px;
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content .d-flex {
+  background-color: var(--base-color-background-panel) !important;
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content .d-flex ._details {
+  color: var(--base-color-text-secondary);
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content .d-flex ._details p {
+  font-size: var(--base-font-size);
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content .d-flex .copy-detail i {
+  font-size: var(--base-font-size);
+}
+#player-transaction-wrapper .player-transaction-content .deposit-modal ._content .d-flex .copy-detail i:hover {
+  color: var(--base-color-primary);
+}

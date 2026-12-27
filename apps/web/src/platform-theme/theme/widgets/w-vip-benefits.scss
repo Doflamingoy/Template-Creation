@@ -1,0 +1,157 @@
+/* From theme-manager ufogame widgets/w-vip-benefits.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.vip-benefits-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 0;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item {
+  border-radius: var(--base-card-border-radius) var(--base-card-border-radius) 0 0;
+  height: 170px;
+  width: 100%;
+  position: relative;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item::before {
+  content: "";
+  position: absolute;
+  background: none;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--base-card-border-radius) var(--base-card-border-radius) 0 0;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item:nth-child(4) .vip-benefits-item-img {
+  width: 37%;
+  max-width: 145px;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item:nth-child(4) .vip-benefits-item-content .vip-benefits-item-title,
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item:nth-child(4) .vip-benefits-item-content .vip-benefits-item-text {
+  width: 55%;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item .vip-benefits-item-img {
+  z-index: 1;
+  width: 40%;
+  max-width: 145px;
+  position: absolute;
+  top: 50%;
+  right: 4%;
+  transform: translate(-4%, -50%);
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item .vip-benefits-item-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-evenly;
+  position: absolute;
+  height: 80%;
+  top: 40%;
+  left: 0;
+  transform: translate(5%, -40%);
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item .vip-benefits-item-content .vip-benefits-item-title {
+  font-size: var(--base-font-size-xl);
+  color: #fff;
+  font-weight: var(--base-font-weight-bolder);
+  width: 45%;
+  margin-bottom: 8px;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item .vip-benefits-item-content .vip-benefits-item-text {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: rgba(255, 255, 255, 0.5647058824);
+  width: 53%;
+  white-space: normal;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--base-color-background-surface);
+  border-radius: 0 0 var(--base-card-border-radius) var(--base-card-border-radius);
+  padding: 16px;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-content h1 {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-content p {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-content p:first-of-type {
+  margin: 8px 0 0px;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status {
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-border-radius);
+  width: 166px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status p {
+  opacity: 0.5;
+  font-weight: 800;
+  font-size: var(--base-font-size);
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status.active {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5647058824);
+  box-shadow: 0 0 12px #182a35;
+}
+.vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status.active p {
+  opacity: 1;
+  color: var(--base-color-primary);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item::before {
+  filter: brightness(1.25);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item .vip-benefits-item-content h1 {
+  color: var(--base-color-text-primary-inverse);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-item .vip-benefits-item-content p {
+  color: var(--base-color-text-secondary-inverse);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details {
+  background: var(--base-color-background-surface);
+  filter: brightness(0.95);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status {
+  background-color: var(--base-color-background-layout);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status.active {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.4);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+.light-theme .vip-benefits-container .vip-benefits-item-wrapper .vip-benefits-details .vip-benefits-details-status.active p {
+  color: var(--base-color-text-brand);
+}
+@media (min-width: 768px) {
+  .vip-benefits-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0px, 1fr));
+    gap: 10px;
+  }
+}
+@media (min-width: 1024px) {
+  .vip-benefits-container {
+    grid-template-columns: repeat(3, minmax(0px, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .vip-benefits-container .vip-benefits-item .vip-benefits-item-content .vip-benefits-item-text {
+    width: 47%;
+  }
+}

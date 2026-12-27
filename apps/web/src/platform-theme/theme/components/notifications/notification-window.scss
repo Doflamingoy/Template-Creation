@@ -1,0 +1,108 @@
+/* From theme-manager ufogame components/notifications/notification-window.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.user-notification {
+  overscroll-behavior: contain;
+  background-color: var(--base-color-background-surface) !important;
+  transition: 0.2s width ease, 0.3s right ease;
+}
+.user-notification .user-notification-header {
+  background-color: var(--base-color-background-layout) !important;
+}
+.user-notification .user-notification-header h1 {
+  font-weight: 600;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px;
+  padding-right: 33px;
+}
+.user-notification .user-notification-header button {
+  background: var(--base-color-background-chip);
+  border-radius: var(--base-button-border-radius);
+  padding: 6px 10px;
+}
+.user-notification .user-notification-header button i {
+  font-size: 12px !important;
+}
+.user-notification .user-notification-header button i:before {
+  content: "\f053";
+}
+.user-notification .user-notification-no-data {
+  height: calc(100% - 73px) !important;
+}
+.user-notification .user-notification-no-data p {
+  font-weight: 600 !important;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px !important;
+}
+.user-notification .user-notification-actions button {
+  background-color: var(--base-color-background-chip);
+  color: var(--base-color-text-primary);
+  font-weight: 600 !important;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px !important;
+}
+.user-notification .user-notification-actions button:hover {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark));
+}
+.user-notification .user-notification-messages .message {
+  background-color: var(--base-color-background-chip) !important;
+}
+.user-notification .user-notification-messages .message div h2 {
+  font-weight: 600 !important;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px !important;
+  margin-top: -16px;
+}
+.user-notification .user-notification-messages .message div div {
+  padding: 4px 0 0 0 !important;
+  font-size: 12pxw;
+}
+.user-notification .user-notification-messages .message i {
+  display: none;
+}
+.user-notification .user-notification-pagination {
+  justify-content: right !important;
+  gap: 4px !important;
+}
+.user-notification .user-notification-pagination button {
+  background: var(--base-color-background-chip);
+  border-radius: var(--base-button-border-radius) !important;
+  padding: 6px 10px !important;
+  font-size: 0px;
+  width: fit-content !important;
+}
+.user-notification .user-notification-pagination button::before {
+  content: url("images/ui/chevronDown.svg");
+  font-size: 14px;
+}
+.user-notification .user-notification-pagination button:first-child {
+  transform: rotate(90deg);
+}
+.user-notification .user-notification-pagination button:last-child {
+  transform: rotate(270deg);
+}
+.user-notification .user-notification-pagination button:disabled {
+  opacity: 0.6 !important;
+}
+.light-theme .user-notification {
+  box-shadow: -4px 1px 4px rgba(0, 0, 0, 0.0784313725);
+}
+.light-theme .user-notification-actions button {
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.0784313725);
+}
+.light-theme .user-notification-actions button:hover {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+}
+.light-theme .user-notification-messages .message {
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.0784313725);
+}
+@media (min-width: 768px) {
+  .user-notification-messages .message h2 span {
+    width: 50%;
+    display: block;
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+}

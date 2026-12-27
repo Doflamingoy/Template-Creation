@@ -1,0 +1,30 @@
+/* From theme-manager ufogame components/global-settings/global-settings-privacy.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#global-settings-privacy {
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-card-border-radius);
+  font-family: var(--base-font-family);
+  font-weight: bold;
+}
+#global-settings-privacy .form-fields {
+  background: var(--base-color-background-surface);
+  color: var(--global-settings-text-color);
+}
+#global-settings-privacy .form-fields .form-field .form-flex {
+  letter-spacing: 0px;
+}
+#global-settings-privacy .form-fields .form-field .form-flex .hide-label {
+  margin-top: 0.7rem;
+}
+#global-settings-privacy .form-fields .form-field .form-flex label {
+  background: none;
+  font-family: var(--base-font-family);
+  color: var(--base-color-text-primary);
+  font-weight: bold;
+}
+#global-settings-privacy .form-fields .form-field .hide-label-desc {
+  padding: 0;
+  color: var(--base-color-text-secondary);
+}

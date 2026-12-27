@@ -1,0 +1,186 @@
+/* From theme-manager ufogame components/two-factor-authentication/passkey.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.mfa-management-passkeys-card .mfa-management-add-passkey-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .mfa-management-passkeys-card .mfa-management-add-passkey-button, .mfa-management-passkeys-card body.light-theme .mfa-management-add-passkey-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button {
+  font-weight: 700;
+  font-family: var(--base-font-family);
+  letter-spacing: 0px;
+  font-size: var(--base-font-size);
+  color: #000000;
+  border: 1px solid rgba(228, 234, 240, 0.1019607843);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-empty-state-text, .mfa-management-passkeys-card .mfa-management-passkey-limit-message {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary) !important;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-list-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 120px;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-list {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--base-gap) * 0.5);
+  max-height: 200px;
+  padding-right: calc(var(--base-gap) * 0.5);
+  overflow-y: auto;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-list::-webkit-scrollbar {
+  width: var(--base-scrollbar-width);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-list::-webkit-scrollbar-track {
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-scrollbar-thumb-border-radius);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-list::-webkit-scrollbar-thumb {
+  background: var(--base-scrollbar-thumb-background);
+  border-radius: var(--base-scrollbar-thumb-border-radius);
+  transition: background 0.2s;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-list::-webkit-scrollbar-thumb:hover {
+  background: var(--base-color-background-chip);
+  filter: brightness(1.2);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--base-gap) * 0.75);
+  padding: calc(var(--base-gap) * 0.625) calc(var(--base-gap) * 0.75);
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--base-button-border-radius);
+  transition: var(--base-transition);
+}
+body.light-theme .mfa-management-passkeys-card .mfa-management-passkey-item {
+  background-color: rgba(0, 0, 0, 0.03);
+  border-color: rgba(0, 0, 0, 0.08);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-item:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+body.light-theme .mfa-management-passkeys-card .mfa-management-passkey-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-item-name {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-item-last-used {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-secondary);
+  line-height: 1.4;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-delete-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: var(--base-button-height);
+  padding: 0 12px;
+  color: var(--base-color-secondary);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--base-button-border-radius);
+  cursor: pointer;
+  transition: var(--base-transition);
+  border-color: var(--base-color-secondary);
+  color: var(--base-color-text-secondary);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-delete-button:hover:not(:disabled) {
+  color: var(--base-color-error, #e53935);
+  border-color: rgba(229, 57, 53, 0.4);
+  background: rgba(229, 57, 53, 0.08);
+}
+.mfa-management-passkeys-card .mfa-management-passkey-delete-button:disabled {
+  opacity: 0.4 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(0.3) !important;
+  box-shadow: none !important;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-empty-state {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-empty-state-text {
+  --content-text-color: #b3bec1;
+  color: var(--content-text-color) !important;
+}
+body.light-theme .mfa-management-passkeys-card .mfa-management-passkey-empty-state-text {
+  --content-text-color: #000000;
+}
+.mfa-management-passkeys-card .mfa-management-passkey-limit-message {
+  color: var(--base-color-text-secondary) !important;
+  margin: var(--base-card-padding) 0 0;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button {
+  width: 100%;
+  margin-top: calc(var(--base-gap) * 0.5) !important;
+}
+.mfa-management-passkeys-card .mfa-management-add-passkey-button:disabled {
+  opacity: 0.4 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(0.3) !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+}

@@ -1,0 +1,75 @@
+/* From theme-manager ufogame components/shared/locked-profile-field.scss, brand-neutral. Generated: do not edit. */
+.locked-profile-field-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: var(--base-input-height);
+  padding: var(--base-input-padding);
+  border-radius: var(--base-input-border-radius);
+  background-color: var(--base-color-background-layout);
+}
+.locked-profile-field-container .locked-profile-field-value {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-family: var(--base-font-family);
+  font-size: var(--base-input-font-size);
+  color: var(--base-color-text-secondary);
+}
+.locked-profile-field-container .locked-profile-field-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: var(--base-border-radius);
+  background-color: transparent;
+  color: var(--base-color-text-secondary);
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.locked-profile-field-container .locked-profile-field-toggle:hover {
+  background-color: var(--base-color-background-chip);
+  color: var(--base-color-text-primary);
+}
+.locked-profile-field-container .locked-profile-field-toggle i {
+  font-size: 14px;
+  line-height: 1;
+}
+.locked-profile-field-container .verified-status-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--base-font-family);
+  font-size: 12px;
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-success);
+}
+.locked-profile-field-container .badge-verified {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+.locked-profile-field-container .badge-verified .fa-certificate {
+  font-size: 16px;
+  line-height: 1;
+  color: var(--base-color-success);
+}
+.locked-profile-field-container .badge-verified .fa-check {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 8px;
+  line-height: 1;
+  color: #ffffff;
+  transform: translate(-50%, -50%);
+}

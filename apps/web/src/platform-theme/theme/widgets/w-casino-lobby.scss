@@ -1,0 +1,52 @@
+/* From theme-manager ufogame widgets/w-casino-lobby.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.w-casino-lobby {
+  max-width: var(--main-content-width);
+  padding: 0;
+  margin: 12px auto 16px !important;
+  transition: background-color 0.2s linear;
+  min-height: 300px;
+}
+.w-casino-lobby .casino-lobby {
+  animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-in-out);
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-search .casino-lobby-search-categories .casino-lobby-search-category-item.active {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-search .casino-lobby-search-categories .casino-lobby-search-category-item:hover {
+  background-color: var(--base-color-background-chip) !important;
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-pagination .pagination-page {
+  background-color: var(--base-color-background-chip) !important;
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-pagination .pagination-page .pagination-page-current {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-pagination .pagination-prev,
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-pagination .pagination-next {
+  background-color: var(--base-color-background-chip) !important;
+  transition: filter 0.1s linear;
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-pagination .pagination-prev:hover,
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-pagination .pagination-next:hover {
+  filter: brightness(0.9);
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-main-container .game-slider-container .game-slider-games {
+  grid-auto-columns: calc((100% - var(--base-gap) * (var(--game-list-items-per-row) - 1)) / var(--game-list-items-per-row)) !important;
+  overflow: auto !important;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+  transition: all 0.2s cubic-bezier(0, 0, 0.4, 1);
+}
+.light-theme .w-casino-lobby .casino-lobby .casino-lobby-main-container .game-slider-container .game-slider-games > * {
+  animation: var(--base-animation) var(--base-animation-duration) var(--base-animation-ease-in-out);
+}
+@media (min-width: 1024px) {
+  .w-casino-lobby {
+    min-height: 400px;
+  }
+}

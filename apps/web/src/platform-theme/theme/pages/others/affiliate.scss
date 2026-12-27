@@ -1,0 +1,782 @@
+/* From theme-manager ufogame pages/others/affiliate.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button, .affiliates-wrapper .affiliates-experience-wrapper a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button, .affiliates-wrapper .affiliates-experience-wrapper a {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a:hover, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a:hover, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button:hover, .affiliates-wrapper .affiliates-experience-wrapper a:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button, .affiliates-wrapper .affiliates-experience-wrapper a {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a, .logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text body.light-theme a, body.light-theme .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card body.light-theme a, body.light-theme .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link body.light-theme button, body.light-theme .affiliates-wrapper .affiliates-experience-wrapper a, .affiliates-wrapper .affiliates-experience-wrapper body.light-theme a {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a:not(:disabled):hover, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a:not(:disabled):hover, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button:not(:disabled):hover, .affiliates-wrapper .affiliates-experience-wrapper a:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a:active, .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a:active, .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button:active, .affiliates-wrapper .affiliates-experience-wrapper a:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.logged-in .affiliates-wrapper {
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.logged-in .affiliates-wrapper .affiliates-banner,
+.logged-in .affiliates-wrapper .affiliates-card-wrapper {
+  display: none;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper {
+  display: flex;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card {
+  background-image: none;
+  background-position: center;
+  background-size: cover;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-image {
+  display: none;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text h3,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text p {
+  padding-bottom: 16px;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text a {
+  color: black;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper {
+  padding: 20px 32px;
+  border-radius: var(--base-card-border-radius);
+  background-image: none;
+  background-position: center;
+  background-size: cover;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card {
+  gap: 0 8px;
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .referral-rewards,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .commission-rewards,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .total-rewards-card,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .referral-rewards,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .commission-rewards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  border-radius: 16px;
+  width: 100%;
+  background: var(--Liner-Box, linear-gradient(180deg, rgb(from var(--base-color-primary) r g b / 0.2) 0%, rgba(11, 153, 0, 0.2) 100%));
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card h3,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .referral-rewards h3,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .commission-rewards h3,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .total-rewards-card h3,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .referral-rewards h3,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .commission-rewards h3 {
+  color: var(--base-color-primary);
+}
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card h1,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .referral-rewards h1,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .commission-rewards h1,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .total-rewards-card h1,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .referral-rewards h1,
+.logged-in .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .commission-rewards h1 {
+  color: var(--base-color-text-primary);
+  text-align: center;
+  font-weight: var(--base-font-weight-bold);
+}
+.logged-in .affiliates-wrapper .affiliates-experience-wrapper {
+  display: none;
+}
+.affiliates-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.affiliates-wrapper .highlighted-text {
+  color: var(--base-color-primary);
+}
+.affiliates-wrapper .affiliates-banner {
+  background-image: none;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: calc(100% + 20px);
+  margin: -10px 0 0 -10px;
+  display: flex;
+  flex-direction: column;
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-description h3 {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bold);
+  text-shadow: var(--base-text-shadow);
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-description h1 {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-description a {
+  color: black;
+  padding: var(--base-padding);
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-sm);
+  border-radius: var(--base-button-border-radius);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-description p {
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-sm);
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-img {
+  display: none;
+}
+.affiliates-wrapper .affiliates-banner .affiliates-banner-img img {
+  width: 100%;
+}
+.affiliates-wrapper .affiliates-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.affiliates-wrapper .affiliates-card-wrapper .affiliates-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: var(--base-gap);
+  border-radius: var(--base-card-border-radius);
+  background-image: none;
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+.affiliates-wrapper .affiliates-card-wrapper .affiliates-card h1 {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+}
+.affiliates-wrapper .affiliates-card-wrapper .affiliates-card p {
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-light);
+}
+.affiliates-wrapper .affiliates-card-wrapper .affiliates-card a {
+  color: black;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+}
+.affiliates-wrapper .affiliates-card-wrapper .affiliates-card img {
+  max-height: 180px;
+  width: 180px;
+  margin: auto;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper {
+  display: none;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card {
+  background: var(--base-color-background-surface);
+  padding: 24px 24px 32px;
+  border-radius: var(--base-card-border-radius);
+  gap: var(--base-gap);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card h3 {
+  color: #fff;
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .referral-text {
+  color: var(--base-color-primary);
+  font-weight: var(--base-font-weight-bold);
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-wrap: nowrap;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-rewards-card-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: var(--base-padding);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-rewards-card-wrapper .affiliates-invite-a-friend-rewards-card h3 {
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-primary);
+  font-weight: var(--base-font-weight-bold);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-rewards-card-wrapper .affiliates-invite-a-friend-rewards-card p {
+  color: #fff;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .secondary-text {
+  color: var(--base-color-text-primary);
+}
+body.light-theme .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .secondary-text {
+  color: rgba(255, 255, 255, 0.5647058824);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper {
+  display: flex;
+  gap: 4px;
+  flex-direction: column;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card {
+  display: flex;
+  gap: 4px;
+  flex-direction: column;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card h1 {
+  color: var(--base-color-text-secondary);
+}
+body.light-theme .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card h1 {
+  color: rgba(255, 255, 255, 0.5647058824);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px var(--base-padding);
+  background: var(--base-color-background-surface);
+  border: 2px solid var(--base-color-background-chip);
+  border-radius: var(--base-card-border-radius);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link h1 {
+  color: var(--base-color-text-primary) !important;
+  font-weight: var(--base-font-weight-bold);
+  text-wrap: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper .affiliates-referral-card .affiliates-referral-link button {
+  color: black;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  padding: 8px 16px;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-padding);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials h3 {
+  font-size: var(--base-font-size-sm);
+  text-align: center;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials .socials-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials .socials-wrapper img {
+  border-radius: 50%;
+  height: 32px;
+  width: 32px;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper {
+  display: flex;
+  justify-content: space-around;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--base-gap);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card h1 {
+  color: var(--base-color-text-secondary);
+}
+body.light-theme .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card h1 {
+  color: #fff !important;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card h3 {
+  color: #fff;
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-md);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card {
+  display: flex;
+  justify-content: space-around;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card div > * {
+  animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-in-out);
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card div h1 {
+  color: var(--base-color-text-secondary);
+}
+body.light-theme .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card div h1 {
+  color: #fff !important;
+}
+.affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card div h3 {
+  color: #fff;
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-md);
+}
+.affiliates-wrapper .affiliates-program-wrapper {
+  background-image: none;
+  background-position: center;
+  background-size: cover;
+  padding: var(--base-padding);
+  border-radius: var(--base-card-border-radius);
+  position: relative;
+  display: flex;
+}
+.affiliates-wrapper .affiliates-program-wrapper img {
+  margin: auto;
+  position: absolute;
+  margin-top: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: contain;
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #fff;
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details h3 {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+  text-align: center;
+  width: calc(100% - 96px);
+  margin: auto;
+  padding-bottom: 190px;
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details h3 span {
+  color: var(--base-color-primary);
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details p {
+  font-size: var(--base-font-size-xs);
+  color: var(--base-color-text-secondary);
+}
+body.light-theme .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details p {
+  color: rgba(255, 255, 255, 0.5647058824);
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details .affiliates-program-contact-us {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  background: var(--base-color-background-layout);
+  border-radius: var(--base-border-radius);
+  border: 1px solid var(--base-color-background-panel);
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details .affiliates-program-contact-us p {
+  color: var(--base-color-text-primary) !important;
+  font-size: var(--base-font-size-xs);
+}
+.affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details .affiliates-program-contact-us button {
+  font-size: var(--base-font-size-xs);
+  font-weight: var(--base-font-weight-bold);
+  padding: 8px;
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  border: 1px solid var(--base-color-background-panel);
+  color: var(--base-color-text-primary) !important;
+}
+.affiliates-wrapper .affiliates-experience-wrapper {
+  padding: 16px 32px;
+  border-radius: var(--base-card-border-radius);
+  background-image: none;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 16px;
+  color: #fff;
+}
+.affiliates-wrapper .affiliates-experience-wrapper h1 {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+}
+.affiliates-wrapper .affiliates-experience-wrapper a {
+  color: black;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  padding: 8px 16px;
+}
+.affiliates-wrapper .affiliate-faq-container {
+  margin: 16px 0;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-header {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  margin-bottom: 16px;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper {
+  border-radius: var(--base-card-border-radius);
+  padding: 12px 0;
+  background-color: var(--base-color-background-layout);
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  padding: 0 12px;
+  margin-bottom: 16px;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item:last-of-type {
+  margin-bottom: 0;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item.active .affiliate-faq-item-accordion .affiliate-faq-item-accordion-icon img {
+  transform: rotate(0deg);
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item.active .affiliate-faq-item-content {
+  max-height: 100%;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item .affiliate-faq-item-accordion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 8px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  text-align: start;
+  gap: 16px;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item .affiliate-faq-item-accordion p {
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bold);
+  margin: 0;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item .affiliate-faq-item-accordion .affiliate-faq-item-accordion-icon {
+  background-color: var(--base-color-background-chip);
+  border-radius: var(--base-border-radius);
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item .affiliate-faq-item-accordion .affiliate-faq-item-accordion-icon img {
+  padding: 2px 6px;
+  transform: rotate(-90deg);
+  transition: transform 0.3s ease;
+}
+.affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item .affiliate-faq-item-content {
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  overflow: hidden;
+  max-height: 0;
+}
+@media (min-width: 420px) {
+  .affiliates-wrapper .affiliates-banner {
+    width: calc(100% + 32px);
+    margin: -16px 0 0 -16px;
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card {
+    padding: 24px;
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card h1 {
+    font-size: var(--base-font-size-xl);
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card p {
+    font-size: var(--base-font-size-md);
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a {
+    font-size: var(--base-font-size-md);
+  }
+  .affiliates-wrapper .affiliates-program-wrapper {
+    padding: 24px;
+  }
+  .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details h3 {
+    width: 70%;
+    font-size: var(--base-font-size-xl);
+    margin: auto;
+  }
+  .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details p {
+    font-size: var(--base-font-size-sm);
+  }
+  .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details .affiliates-program-contact-us p {
+    font-size: var(--base-font-size-sm);
+  }
+  .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details .affiliates-program-contact-us button {
+    font-size: var(--base-font-size-sm);
+    font-weight: var(--base-font-weight-bolder);
+  }
+  .affiliates-wrapper .affiliates-faq {
+    padding: 24px;
+  }
+  .affiliates-wrapper .affiliates-faq h1 {
+    font-size: var(--base-font-size-xl);
+    padding-bottom: 8px;
+  }
+  .affiliates-wrapper .affiliates-faq button {
+    font-size: var(--base-font-size-sm);
+    font-weight: var(--base-font-weight-bold);
+    width: calc(100% - 24px);
+  }
+  .affiliates-wrapper .affiliates-faq button i {
+    right: -24px;
+    height: 18px;
+    width: 18px;
+  }
+  .affiliates-wrapper .affiliates-faq .panel {
+    font-size: var(--base-font-size-sm);
+  }
+}
+.light-theme .affiliates-wrapper .affiliates-banner .affiliates-banner-description h3 {
+  color: var(--base-color-text-primary-inverse);
+}
+.light-theme .affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper {
+  background: var(--base-color-background-layout);
+}
+.light-theme .affiliates-wrapper .affiliate-faq-container .affiliate-faq-wrapper .affiliate-faq-item .affiliate-faq-item-accordion .affiliate-faq-item-accordion-icon img {
+  filter: brightness(0.5);
+}
+@media (min-width: 768px) {
+  .affiliates-wrapper {
+    margin-bottom: 32px;
+  }
+  .affiliates-wrapper .affiliates-banner {
+    width: 100%;
+    margin: 0;
+    border-radius: var(--base-card-border-radius);
+  }
+  .affiliates-wrapper .affiliates-experience-wrapper {
+    padding: 32px;
+  }
+  .affiliates-wrapper .affiliates-experience-wrapper h1 {
+    font-size: var(--base-font-size-xl);
+  }
+  .affiliates-wrapper .affiliates-experience-wrapper a {
+    min-width: 300px;
+    font-size: var(--base-font-size-md);
+  }
+}
+@media (min-width: 1024px) {
+  .affiliates-wrapper .affiliates-banner {
+    flex-direction: row;
+  }
+  .affiliates-wrapper .affiliates-banner .affiliates-banner-description {
+    width: 40%;
+    padding: 24px 16px;
+  }
+  .affiliates-wrapper .affiliates-banner .affiliates-banner-description h3 {
+    font-size: var(--base-font-size-xxl);
+  }
+  .affiliates-wrapper .affiliates-banner .affiliates-banner-description h1 {
+    font-size: var(--base-font-size-xl);
+    font-weight: var(--base-font-weight-bolder);
+  }
+  .affiliates-wrapper .affiliates-banner .affiliates-banner-description a {
+    padding: 12px 16px;
+    font-size: var(--base-font-size-md);
+  }
+  .affiliates-wrapper .affiliates-banner .affiliates-banner-img {
+    width: 60%;
+  }
+  .affiliates-wrapper .affiliates-banner .affiliates-banner-img img {
+    height: 100%;
+    width: auto;
+  }
+  .affiliates-wrapper .affiliates-card-wrapper {
+    flex-direction: row;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper {
+    flex-direction: row;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card {
+    width: 50%;
+    padding: 24px;
+    gap: 12px;
+    animation: var(--base-animation) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .referral-text {
+    bottom: unset;
+    right: 24px;
+    transform: none;
+    left: unset;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-rewards-card-wrapper {
+    gap: 24px;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-rewards-card-wrapper .affiliates-invite-a-friend-rewards-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--base-gap);
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper {
+    gap: 12px;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-referral-wrapper div {
+    width: 100%;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials {
+    flex-direction: row;
+    align-items: center;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials .socials-wrapper {
+    gap: 16px;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-socials .socials-wrapper > * {
+    animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-in-out);
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper {
+    width: 50%;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card {
+    animation: var(--base-animation) var(--base-animation-duration) var(--base-animation-ease-in-out);
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card img {
+    height: 80px;
+    width: 80px;
+  }
+  .affiliates-wrapper .affiliates-program-wrapper {
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+    padding: 24px 24px 0;
+  }
+  .affiliates-wrapper .affiliates-program-wrapper img {
+    position: unset;
+    margin: 0;
+    transform: none;
+    transform: translate(-5%);
+    width: 460px;
+    height: 280px;
+    object-fit: cover;
+  }
+  .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details {
+    width: 60%;
+  }
+  .affiliates-wrapper .affiliates-program-wrapper .affiliates-program-details h3 {
+    padding: 0;
+    font-size: var(--base-font-size-xxl);
+    margin: 0 0 20px;
+    width: unset;
+  }
+  .affiliates-wrapper .affiliates-faq button {
+    font-size: var(--base-font-size-md);
+    width: 100%;
+  }
+  .affiliates-wrapper .affiliates-faq button i {
+    height: 24px;
+    width: 24px;
+    right: 0;
+  }
+  .affiliates-wrapper .affiliates-faq .panel {
+    font-size: var(--base-font-size-md);
+  }
+}
+@media (min-width: 1200px) {
+  .affiliates-wrapper {
+    max-width: var(--main-content-width);
+    margin: 0 auto;
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card {
+    position: relative;
+    width: 50%;
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card h1,
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card p,
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card a {
+    width: 50%;
+  }
+  .affiliates-wrapper .affiliates-card-wrapper .affiliates-card img {
+    position: absolute;
+    top: 0;
+    right: 40px;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card {
+    display: flex;
+    flex-direction: row;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-image {
+    width: 25%;
+    display: flex !important;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text {
+    width: 75%;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text .referral-text {
+    display: none;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text .affiliates-invite-a-friend-rewards-card-wrapper .affiliates-invite-a-friend-rewards-card {
+    flex-direction: column;
+    align-items: start;
+    gap: 4px;
+    margin: 8px 0;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text .affiliates-invite-a-friend-rewards-card-wrapper .affiliates-invite-a-friend-rewards-card h3 {
+    font-size: var(--base-font-size-md);
+    font-weight: var(--base-font-weight-bolder);
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .affiliates-invite-a-friend-card .affiliates-invite-a-friend-text .affiliates-socials {
+    margin: 8px 0;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .referral-rewards,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .commission-rewards,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .referral-rewards,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .commission-rewards,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .total-rewards-card {
+    min-height: 188px;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .referral-rewards img,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .commission-rewards img,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .total-rewards-card-wrapper .total-rewards-card img,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .referral-rewards img,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .commission-rewards img,
+  .affiliates-wrapper .affiliates-invite-a-friend-wrapper .rewards-wrapper .referral-rewards-card .total-rewards-card img {
+    height: 120px;
+    width: 120px;
+  }
+}

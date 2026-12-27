@@ -1,0 +1,61 @@
+services:
+  postgres:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-template_creation}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-template_creation}
+      POSTGRES_DB: ${POSTGRES_DB:-template_creation}
+    ports:
+      - '${POSTGRES_PORT:-5432}:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${POSTGRES_USER:-template_creation}']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    restart: unless-stopped
+    environment:
+      PORT: 3000
+      # The app's own database, provisioned by the `postgres` service above.
+      DATABASE_URL: postgresql://${POSTGRES_USER:-template_creation}:${POSTGRES_PASSWORD:-template_creation}@postgres:5432/${POSTGRES_DB:-template_creation}?schema=public
+      # A genuinely external database this app connects out to. Not managed by
+      # this compose file — set it in a root .env (see .env.example).
+      EXTERNAL_DATABASE_URL: ${EXTERNAL_DATABASE_URL:-}
+      JWT_SECRET: ${JWT_SECRET:-dev-only-secret-do-not-use-in-production}
+      JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-1d}
+      CORS_ORIGIN: http://localhost:${WEB_PORT:-5173}
+      # Import Preset from a Figma link; set it in a root .env.
+      FIGMA_TOKEN: ${FIGMA_TOKEN:-}
+    ports:
+      - '${API_PORT:-3000}:3000'
+    volumes:
+      - ./apps/api:/app/apps/api
+      - /app/apps/api/node_modules
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    restart: unless-stopped
+    environment:
+      VITE_API_URL: http://localhost:${API_PORT:-3000}
+    ports:
+      - '${WEB_PORT:-5173}:5173'
+    volumes:
+      - ./apps/web:/app/apps/web
+      - /app/apps/web/node_modules
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:

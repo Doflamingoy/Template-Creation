@@ -1,0 +1,180 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-balance.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-transaction-balance-container {
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  padding: 8px;
+}
+.player-transaction-balance-container .spinner-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.player-transaction-balance-container .spinner-wrapper i {
+  font-size: var(--base-font-size-xxl);
+}
+.player-transaction-balance-container .balances-panel {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-card-border-radius);
+  padding: 10px;
+  margin-bottom: 20px;
+}
+.player-transaction-balance-container .balances-panel > div {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.player-transaction-balance-container .balances-panel > div span:first-child {
+  color: var(--base-color-text-secondary);
+}
+.player-transaction-balance-container .balances-panel > div span:last-child {
+  color: var(--base-color-primary);
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+}
+.player-transaction-balance-container .header-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.player-transaction-balance-container .header-panel .hide-zero-balance {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.player-transaction-balance-container .header-panel .search {
+  width: 100%;
+  position: relative;
+}
+.player-transaction-balance-container .header-panel .search i {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  font-size: 20px;
+  opacity: 0.8;
+}
+.player-transaction-balance-container .header-panel .search input {
+  width: 100%;
+  height: var(--base-input-height);
+  padding: var(--base-input-padding);
+  padding-left: 40px;
+  background-color: var(--base-input-background-color);
+  border-radius: var(--base-input-border-radius);
+  font-family: var(--base-font-family);
+  font-size: var(--base-input-font-size);
+}
+.player-transaction-balance-container .currency-listing-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.player-transaction-balance-container .currency-listing-wrapper.fiat-listing {
+  margin-bottom: 20px;
+}
+.player-transaction-balance-container .currency-listing-wrapper span {
+  display: block;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-card-border-radius);
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item {
+  display: flex;
+  flex-direction: column;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item:not(:last-child) {
+  border-bottom: 1px solid var(--base-color-content-divider);
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item > div {
+  padding: 15px 10px;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .balance {
+  display: flex;
+  flex-grow: 1;
+  gap: 5px;
+  margin-bottom: -15px;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .balance .currency {
+  gap: 8px;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .balance .currency img {
+  width: 24px;
+  height: 24px;
+  vertical-align: unset !important;
+  object-fit: contain;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .balance .amount {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: end;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .balance .amount span:nth-child(2) {
+  opacity: 0.5;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .currency {
+  display: flex;
+  flex-grow: 1;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .currency .currency-display {
+  display: flex;
+  flex-direction: column;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .currency .currency-display span {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .currency .currency-display span.crypto-full-name {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  padding: 8px !important;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action a {
+  color: var(--base-color-primary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bolder);
+  padding: 4px 6px;
+  transition: all 0.2s linear;
+}
+.player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action a:hover, .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action a:focus {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--base-button-border-radius);
+}
+@media (min-width: 768px) {
+  .player-transaction-balance-container {
+    padding: 8px 20px 20px 20px;
+  }
+  .player-transaction-balance-container .header-panel .search {
+    width: unset;
+  }
+  .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item {
+    flex-direction: row;
+  }
+  .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .currency {
+    align-items: center;
+  }
+  .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .balance {
+    flex-direction: row;
+    margin-bottom: unset;
+  }
+  .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action {
+    flex-direction: row;
+    align-items: center;
+  }
+}

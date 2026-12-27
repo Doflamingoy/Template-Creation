@@ -1,0 +1,304 @@
+/* From theme-manager ufogame pages/sports/digitain-sports.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:hover:last-of-type {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type, .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons body.light-theme button:last-of-type {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:not(:disabled):hover:last-of-type {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:active:last-of-type {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.digitain-sports-container .digitain-sports-stage-container {
+  height: fit-content;
+}
+.digitain-sports-container .digitain-sports-stage-container .loader-wrapper {
+  height: calc(100dvh - 140px);
+}
+.digitain-sports-container .digitain-sports-stage-container .loader-wrapper .loader {
+  content: none;
+  animation: none;
+  border: none;
+  display: block;
+  height: 332px;
+  width: 460px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher {
+  background: transparent !important;
+  width: 100%;
+  top: -10px;
+  height: calc(100dvh - 118px);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure {
+  max-width: 755px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--base-font-size-md);
+  border-radius: var(--base-card-border-radius);
+  backdrop-filter: blur(6px) brightness(0.9);
+  z-index: 2;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure p {
+  font-family: var(--base-font-family) !important;
+  font-weight: 500;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure h1 span {
+  font-weight: var(--base-font-weight-bold);
+  white-space: nowrap;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure h1 button {
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-button-border-radius) !important;
+  padding: 7px 5px !important;
+  transition: 0.2s ease;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure h1 button span,
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure h1 button i {
+  color: var(--base-font-text-primary) !important;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure h1 button:active {
+  transform: translateY(1px);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure h1 button:hover {
+  filter: brightness(0.85);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons {
+  margin: 25px 0 10px !important;
+  display: flex;
+  flex-direction: row-reverse;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button {
+  color: white;
+  border: none !important;
+  border-radius: var(--base-border-radius) !important;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: none;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:first-of-type {
+  background: var(--base-color-background-chip) !important;
+}
+.light-theme .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:first-of-type {
+  filter: brightness(0.7);
+  color: var(--base-color-text-primary);
+  border: none;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:hover {
+  transform: none !important;
+  filter: brightness(0.8);
+}
+.light-theme .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:hover {
+  filter: brightness(0.8);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  color: black;
+  border: none !important;
+  border-radius: var(--base-border-radius) !important;
+  font-size: var(--base-font-size);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type .fa-play {
+  margin-right: 8px;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .buttons button:last-of-type:hover {
+  transform: none !important;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher {
+  background-color: var(--base-color-background-layout) !important;
+  border-radius: var(--base-border-radius) !important;
+  padding: 16px !important;
+  width: 380px;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .search {
+  border: 2px solid var(--base-color-background-panel);
+  background-color: transparent;
+  border-radius: 8px;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .search input {
+  font-family: var(--base-font-family);
+  letter-spacing: 0.05em;
+  padding: 10px 12px;
+  width: 100%;
+  font-size: 16px !important;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .search i {
+  color: white;
+  opacity: 0.5;
+  margin-left: 8px;
+  display: none;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li {
+  display: flex;
+  align-items: center;
+  border-radius: var(--base-button-border-radius) !important;
+  padding: 10px 16px !important;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li {
+  background-color: var(--base-color-background-chip) !important;
+  transition: all 0.2s ease;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li:not(:first-child) {
+  margin-top: 12px !important;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li:not(:last-of-type) {
+  margin-bottom: unset !important;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li:hover {
+  background-color: var(--base-color-background-chip) !important;
+  transform: none !important;
+}
+.light-theme .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li:hover {
+  filter: brightness(90%);
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li img {
+  margin: 0 12px 0 0 !important;
+  width: 20px;
+  height: 20px;
+}
+.digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure .switcher .currencies li span {
+  font-weight: var(--base-font-weight-bold) !important;
+  font-size: 14px !important;
+}
+.digitain-sports-container .digitain-sports-stage-container #digitain-sports-page-game-frame-digitainsports-wkprop {
+  width: 100dvw;
+  left: -10px;
+  top: -10px;
+  height: calc(100dvh - 118px);
+  position: relative;
+  overflow: auto;
+}
+@media (min-width: 420px) {
+  .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher {
+    width: 100%;
+    top: -16px;
+  }
+  .digitain-sports-container .digitain-sports-stage-container #digitain-sports-page-game-frame-digitainsports-wkprop {
+    width: calc(100% + 32px);
+    left: -16px;
+    top: -16px;
+    position: relative;
+    overflow: auto;
+  }
+}
+@media (min-width: 768px) {
+  .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher {
+    width: 100%;
+    top: -40px;
+    height: calc(100dvh - 60px);
+  }
+  .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher figure {
+    padding: 20px;
+  }
+  .digitain-sports-container .digitain-sports-stage-container #digitain-sports-page-game-frame-digitainsports-wkprop {
+    width: calc(100% + 72px);
+    left: -32px;
+    top: -40px;
+    height: calc(100dvh + 60px);
+    position: relative;
+    overflow: auto;
+  }
+}
+@media (min-width: 1024px) {
+  .digitain-sports-container .digitain-sports-stage-container {
+    height: calc(100dvh - 60px);
+    width: 100%;
+  }
+  .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher {
+    height: calc(100dvh - 60px);
+  }
+  .digitain-sports-container .digitain-sports-stage-container #digitain-sports-page-game-frame-digitainsports-wkprop {
+    height: calc(100dvh - 60px);
+  }
+}
+@media (min-width: 1200px) {
+  .digitain-sports-container .digitain-sports-stage-container {
+    margin: 0;
+    height: calc(100dvh - 60px);
+    width: calc(100% + 80px);
+    max-width: calc(100% + 80px);
+  }
+  .digitain-sports-container .digitain-sports-stage-container .multi-game-currency-switcher {
+    width: 100%;
+    height: calc(100dvh - 60px);
+    left: -40px;
+  }
+  .digitain-sports-container .digitain-sports-stage-container #digitain-sports-page-game-frame-digitainsports-wkprop {
+    height: calc(100dvh - 60px);
+  }
+  .digitain-sports-container .digitain-sports-stage-container .loader-wrapper {
+    margin: 0;
+    height: calc(100dvh - 60px);
+    width: 100%;
+    max-width: 100%;
+    top: -40px;
+    left: -40px;
+  }
+  .digitain-sports-container #sport_div_iframe {
+    width: 100%;
+    height: calc(100dvh - 60px);
+    position: relative;
+    background: #888;
+    color: #fff;
+    top: -40px;
+    left: -40px;
+  }
+  .digitain-sports-container #sport_div_iframe iframe {
+    height: calc(100dvh - 60px) !important;
+    color: #fff !important;
+  }
+  .light-theme .digitain-sports-container #sport_div_iframe {
+    background: #fff;
+  }
+}

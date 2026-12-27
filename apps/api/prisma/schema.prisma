@@ -1,0 +1,31 @@
+// Prisma schema for the app's OWN database.
+// Connects via a driver adapter (see PrismaService), configured from
+// DATABASE_URL at runtime and from prisma.config.ts for the CLI.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/prisma/generated/client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// A site saved from the editor, shared by its short code (`id`, e.g. "k7m2x9qa").
+// Anyone with the code can read it; only the holder of the edit key can overwrite it.
+model SavedSite {
+  id          String   @id
+  editKeyHash String
+  data        Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

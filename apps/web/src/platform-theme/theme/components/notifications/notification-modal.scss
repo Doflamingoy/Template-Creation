@@ -1,0 +1,46 @@
+/* From theme-manager ufogame components/notifications/notification-modal.scss, brand-neutral. Generated: do not edit. */
+.user-notification-modal .custom-modal-body {
+  overscroll-behavior: contain;
+  background-color: var(--base-color-background-surface) !important;
+}
+.user-notification-modal .custom-modal-body .custom-modal-header {
+  background-color: var(--base-color-background-layout) !important;
+  padding: 20px !important;
+  height: 73px !important;
+}
+.user-notification-modal .custom-modal-body .custom-modal-header header {
+  display: flex;
+  gap: 4px;
+}
+.user-notification-modal .custom-modal-body .custom-modal-header header i {
+  display: none;
+}
+.user-notification-modal .custom-modal-body .custom-modal-header header h3 {
+  font-weight: 600;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px;
+}
+.user-notification-modal .custom-modal-body .custom-modal-header .icon-container {
+  right: 20px !important;
+}
+.user-notification-modal .custom-modal-body .custom-modal-content .user-notification-modal-content .user-notification-modal-msg {
+  background: transparent !important;
+}
+.user-notification-modal .custom-modal-body .custom-modal-content .user-notification-modal-content .user-notification-modal-msg h4 {
+  margin-top: -24px;
+  font-weight: 600 !important;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px !important;
+}
+.user-notification-modal .custom-modal-body .custom-modal-content .user-notification-modal-content .user-notification-modal-button button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  font-family: var(--base-font-family);
+  border-top: 2px solid var(--base-color-primary);
+  color: #000;
+}
+.user-notification-modal .custom-modal-body .custom-modal-content .user-notification-modal-content .user-notification-modal-button button:hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+}
+.user-notification-modal.custom-modal-container .custom-modal-body {
+  background-color: var(--base-color-background-surface) !important;
+}

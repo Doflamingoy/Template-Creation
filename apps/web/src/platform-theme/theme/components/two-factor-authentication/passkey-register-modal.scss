@@ -1,0 +1,185 @@
+/* From theme-manager ufogame components/two-factor-authentication/passkey-register-modal.scss, brand-neutral. Generated: do not edit. */
+.mfa-passkey-register-form .mfa-passkey-register-submit-button,
+.mfa-passkey-register-form .mfa-passkey-register-done-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mfa-passkey-register-form .mfa-passkey-register-submit-button,
+.mfa-passkey-register-form .mfa-passkey-register-done-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.mfa-passkey-register-form .mfa-passkey-register-submit-button:hover,
+.mfa-passkey-register-form .mfa-passkey-register-done-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.mfa-passkey-register-form .mfa-passkey-register-submit-button,
+.mfa-passkey-register-form .mfa-passkey-register-done-button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .mfa-passkey-register-form .mfa-passkey-register-submit-button, .mfa-passkey-register-form body.light-theme .mfa-passkey-register-submit-button,
+body.light-theme .mfa-passkey-register-form .mfa-passkey-register-done-button,
+.mfa-passkey-register-form body.light-theme .mfa-passkey-register-done-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.mfa-passkey-register-form .mfa-passkey-register-submit-button:not(:disabled):hover,
+.mfa-passkey-register-form .mfa-passkey-register-done-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.mfa-passkey-register-form .mfa-passkey-register-submit-button:active,
+.mfa-passkey-register-form .mfa-passkey-register-done-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.mfa-passkey-register-modal .custom-modal-body {
+  width: 400px !important;
+}
+.mfa-passkey-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  padding: var(--base-gap);
+}
+.mfa-passkey-register-form .mfa-passkey-register-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.mfa-passkey-register-form .mfa-passkey-register-title {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  text-align: center;
+}
+.mfa-passkey-register-form .mfa-passkey-register-description,
+.mfa-passkey-register-form .mfa-passkey-register-awaiting-description {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  color: var(--base-color-secondary);
+  margin-top: 10px;
+  text-align: center;
+}
+.mfa-passkey-register-form .mfa-passkey-register-error-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--base-gap) * 0.625);
+  padding: calc(var(--base-gap) * 0.75) calc(var(--base-gap) * 0.875);
+  background: rgba(229, 57, 53, 0.08);
+  border: 1px solid rgba(229, 57, 53, 0.25);
+  border-left: 4px solid #e53935;
+  border-radius: var(--base-button-border-radius);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary);
+  line-height: 1.5;
+}
+.mfa-passkey-register-form .mfa-passkey-register-error-banner .mfa-passkey-register-error-icon {
+  flex-shrink: 0;
+  color: #e53935;
+  font-size: var(--base-font-size);
+  margin-top: 1px;
+}
+.mfa-passkey-register-form .mfa-passkey-register-fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-label {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-input {
+  width: 100%;
+  height: var(--base-input-height);
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+  border: 1px solid var(--base-color-background-surface);
+  background-color: var(--base-color-background-page);
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary);
+  outline: none;
+  box-sizing: border-box;
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-input:focus {
+  border-color: var(--base-color-primary);
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-input::placeholder {
+  color: var(--base-color-text-secondary);
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.mfa-passkey-register-form .mfa-passkey-register-field-hint {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-secondary);
+  opacity: 0.7;
+  margin: 0;
+  line-height: 1.4;
+}
+.mfa-passkey-register-form .mfa-passkey-register-awaiting {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--base-gap) * 2) 0;
+}
+.mfa-passkey-register-form .mfa-passkey-register-awaiting .mfa-passkey-register-awaiting-spinner {
+  font-size: 32px;
+  color: var(--base-color-primary);
+}
+.mfa-passkey-register-form .mfa-passkey-register-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--base-gap);
+  padding: var(--base-gap);
+  text-align: center;
+}
+.mfa-passkey-register-form .mfa-passkey-register-success .mfa-passkey-register-success-icon {
+  font-size: 45px;
+  color: var(--base-color-success);
+}
+.mfa-passkey-register-form .mfa-passkey-register-success .mfa-passkey-register-success-message {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary);
+  margin: 0;
+  line-height: 1.5;
+}
+.mfa-passkey-register-form .mfa-passkey-register-actions {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--base-gap) * 0.625);
+  width: 100%;
+}
+.mfa-passkey-register-form .mfa-passkey-register-submit-button,
+.mfa-passkey-register-form .mfa-passkey-register-done-button {
+  width: 100%;
+  box-sizing: border-box;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size) !important;
+  color: black;
+}

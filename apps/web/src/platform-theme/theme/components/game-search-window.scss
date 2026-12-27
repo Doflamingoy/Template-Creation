@@ -1,0 +1,63 @@
+/* From theme-manager ufogame components/game-search-window.scss, brand-neutral. Generated: do not edit. */
+.game-search-window .game-search-window-wrapper .game-search-window-header .game-search-window-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.game-search-window .game-search-window-wrapper .game-search-window-header .game-search-window-close {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.game-search-window .game-search-window-wrapper .game-search-window-header .game-search-window-close:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+/**
+ * Breakpoints
+ */
+.game-search-window {
+  text-transform: none;
+  font-weight: var(--base-font-weight);
+  background-color: rgb(from var(--base-color-background-page) r g b/0.96);
+  z-index: 1000;
+  color: var(--base-color-text-primary);
+  transition: var(--base-transition);
+}
+.game-search-window .game-search-window-wrapper {
+  max-width: var(--main-content-width);
+  scrollbar-width: none;
+}
+.game-search-window .game-search-window-wrapper .game-search-window-header {
+  background-color: var(--base-color-background-page);
+  height: var(--main-header-height);
+  padding: var(--main-content-padding-lg);
+}
+.game-search-window .game-search-window-wrapper .game-search-window-header .game-search-window-title {
+  text-align: center;
+  font-weight: var(--base-font-weight-bolder);
+}
+.game-search-window .game-search-window-wrapper .game-search-window-header .game-search-window-close {
+  position: absolute;
+  background-color: var(--base-color-background-surface);
+  right: var(--main-content-padding-lg);
+  width: var(--base-button-height);
+  height: var(--base-button-height);
+  font-size: var(--base-font-size-md) !important;
+}
+.game-search-window .game-search-window-wrapper .game-search-window-header .game-search-window-close:hover {
+  background-color: rgb(from var(--base-color-background-surface) r g b/0.6);
+}
+.game-search-window .game-search-window-wrapper .game-search-window-content {
+  padding: 0 var(--main-content-padding-lg);
+}
+@media (min-width: 768px) {
+  .game-search-window .game-search-window-wrapper .game-search-window-content {
+    padding: 0 calc(var(--main-navigation-width-shrink) / 2 + var(--main-content-padding-xl));
+  }
+}
+@media (min-width: 1400px) {
+  .game-search-window .game-search-window-wrapper .game-search-window-content {
+    padding: 0;
+  }
+}

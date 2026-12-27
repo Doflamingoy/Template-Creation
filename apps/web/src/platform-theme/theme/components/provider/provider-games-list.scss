@@ -1,0 +1,70 @@
+/* From theme-manager ufogame components/provider/provider-games-list.scss, brand-neutral. Generated: do not edit. */
+.provider-games-list .provider-games-list-header .provider-games-list-header-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.provider-games-list .provider-games-list-header .provider-games-list-header-navigation {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.provider-games-list .provider-games-list-header .provider-games-list-header-navigation:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+/**
+ * Breakpoints
+ */
+.provider-games-list .provider-games-list-header .provider-games-list-header-navigation:hover {
+  box-shadow: inset 0 0 0 10em rgba(255, 255, 255, 0.1);
+}
+body.light-theme .provider-games-list .provider-games-list-header .provider-games-list-header-navigation:hover, .provider-games-list .provider-games-list-header body.light-theme .provider-games-list-header-navigation:hover {
+  box-shadow: inset 0em 0em 0em 10em rgba(0, 0, 0, 0.1);
+}
+.provider-games-list {
+  max-width: var(--main-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  --game-search-grid-items: 3;
+}
+.provider-games-list .provider-games-list-header {
+  display: flex;
+  gap: var(--base-gap);
+  align-items: center;
+  margin-top: var(--base-padding);
+  margin-bottom: var(--base-padding);
+}
+.provider-games-list .provider-games-list-header .provider-games-list-header-navigation {
+  background-color: var(--base-color-background-surface);
+  right: var(--main-content-padding-lg);
+  width: var(--base-button-height);
+  height: var(--base-button-height);
+  font-size: var(--base-font-size-md) !important;
+}
+.provider-games-list .provider-games-list-header .provider-games-list-header-title {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bold);
+}
+.provider-games-list .provider-games-list-content {
+  gap: var(--base-gap);
+  grid-template-columns: repeat(var(--game-search-grid-items), 1fr);
+}
+@media (min-width: 420px) {
+  .provider-games-list .provider-games-list-content {
+    --game-search-grid-items: 4;
+  }
+}
+@media (min-width: 768px) {
+  .provider-games-list {
+    margin-bottom: var(--main-content-padding-xl);
+  }
+  .provider-games-list .provider-games-list-content {
+    --game-search-grid-items: 6;
+  }
+}
+@media (min-width: 1024px) {
+  .provider-games-list .provider-games-list-content {
+    --game-search-grid-items: 8;
+  }
+}

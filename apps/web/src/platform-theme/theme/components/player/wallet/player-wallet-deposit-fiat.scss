@@ -1,0 +1,273 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-deposit-fiat.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button:hover, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn:hover, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container body.light-theme .submit-deposit-request-btn, body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn:not(:disabled):hover, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn:active, .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.player-wallet-deposit-fiat-container .spinner-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.player-wallet-deposit-fiat-container .spinner-wrapper i {
+  font-size: var(--base-font-size-xxl);
+}
+.player-wallet-deposit-fiat-container .deposit-instruction {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 10px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper ._loader {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper ._loader i {
+  font-size: var(--base-font-size-xxl);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .notes {
+  margin-bottom: 10px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field {
+  display: flex;
+  flex-direction: column;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field > label {
+  order: 1;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0px, 1fr));
+  gap: 7px;
+  margin-bottom: 10px;
+  order: 4;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button {
+  background-color: var(--base-color-background-chip);
+  padding: var(--base-button-padding);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
+  filter: brightness(0.98);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field > input {
+  width: 100%;
+  height: var(--base-button-height);
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-button-border-radius);
+  padding: var(--base-card-border-radius);
+  order: 2;
+  margin-bottom: 5px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field > .error-message {
+  color: var(--base-color-error);
+  order: 3;
+  margin-bottom: 10px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container button:first-child {
+  display: none;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .wallet-action-container .submit-deposit-request-btn {
+  width: 100%;
+  font-weight: var(--base-font-weight-bolder);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper:has(.data-display) {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-card-border-radius);
+  padding: var(--base-card-padding);
+  margin-top: 20px;
+}
+body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper {
+  background-color: var(--base-color-background-surface);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--base-color-content-divider);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container .page-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container .page-title span {
+  flex: 1;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container .page-title .refresh-data-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container .page-title .refresh-data-btn:hover i {
+  filter: brightness(0.7);
+  transition: var(--base-transition);
+}
+body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container .page-title .refresh-data-btn:hover i {
+  filter: opacity(0.6);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container .page-title .refresh-data-btn i {
+  font-size: var(--base-font-size);
+  transition: var(--base-transition);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .header-container button {
+  margin-top: 16px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--base-padding);
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  transition: var(--base-transition);
+  min-height: 70px;
+  overflow: auto;
+}
+body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item {
+  background-color: var(--base-color-background-layout);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item span:first-child {
+  font-size: var(--base-font-size-xs);
+  font-weight: var(--base-font-weight);
+  color: var(--base-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item span:last-child {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  word-break: break-all;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.transactionId {
+  grid-column: 1;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.transactionId span:last-child {
+  font-family: "Courier New", monospace;
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-secondary);
+  letter-spacing: 0px;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.date span:last-child {
+  white-space: nowrap;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.amount span:last-child {
+  font-size: var(--base-font-size-xl);
+  color: var(--base-color-primary);
+}
+body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.amount span:last-child {
+  color: var(--base-color-text-brand);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.status {
+  order: 5;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.status span:last-child {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  background-color: var(--base-color-background-chip);
+  color: var(--base-color-primary);
+}
+body.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.status span:last-child {
+  color: var(--base-color-text-brand);
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.status span:last-child::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: pulse 2s infinite;
+}
+.player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.comment {
+  order: 6;
+  grid-column: 1;
+}
+.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field > input {
+  background-color: var(--base-color-background-surface);
+}
+.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button {
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.25);
+}
+.light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button:hover, .light-theme .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button:active {
+  background-color: var(--base-color-background-panel) !important;
+}
+@media (min-width: 768px) {
+  .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: unset;
+    display: flex;
+  }
+  .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown > label {
+    margin-bottom: unset;
+  }
+  .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown > section {
+    width: 100%;
+    max-width: 240px;
+  }
+}
+@media (min-width: 1024px) {
+  .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.transactionId {
+    grid-column: 1/-1;
+  }
+  .player-wallet-deposit-fiat-container .bank-transfer-deposit-modern-wrapper .banktransfer-recent-deposit-request-wrapper .data-display .data-item.status {
+    grid-column: 2/3;
+    grid-row: 3;
+  }
+}

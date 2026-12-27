@@ -1,0 +1,190 @@
+/* From theme-manager ufogame components/two-factor-authentication/authentication-backup-codes-regenerate-modal.scss, brand-neutral. Generated: do not edit. */
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button, .global-settings-security-backup-codes-regenerate-modal .custom-modal-action body.light-theme .global-settings-security-card-action-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button {
+  font-weight: 700;
+  font-family: var(--base-font-family);
+  letter-spacing: 0px;
+  font-size: var(--base-font-size);
+  color: #000000;
+  border: 1px solid rgba(228, 234, 240, 0.1019607843);
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0 !important;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-heading {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  margin: 0 0 12px;
+  text-align: center;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-warning {
+  padding: calc(var(--base-gap) * 0.75) calc(var(--base-gap) * 0.875);
+  background: color-mix(in srgb, var(--base-color-primary) 7%, transparent);
+  border: 1px solid color-mix(in srgb, var(--base-color-primary) 20%, transparent);
+  border-left: 4px solid var(--base-color-primary);
+  border-radius: var(--base-button-border-radius);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary);
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-label {
+  display: block;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  margin: 12px 0;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-shown-once {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  color: var(--base-color-secondary);
+  margin: 0;
+  text-align: center;
+  line-height: 1.5;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-codes-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: calc(var(--base-gap) * 0.5);
+  padding: calc(var(--base-gap) * 0.625);
+  background: var(--base-color-background-surface);
+  border: 1px solid var(--base-color-content-divider);
+  border-radius: var(--base-border-radius);
+  list-style: none;
+  margin: 6px 0 0 0;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-code {
+  padding: calc(var(--base-gap) * 0.375) calc(var(--base-gap) * 0.5);
+  background: var(--base-color-background-panel);
+  border-radius: 3px;
+  font-family: "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0.04em;
+  text-align: center;
+  user-select: all;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-copy-all {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  font-size: 16px;
+  background: transparent;
+  border: none;
+  border-radius: var(--base-button-border-radius);
+  color: var(--base-color-text-secondary);
+  cursor: pointer;
+  transition: var(--base-transition);
+  flex-shrink: 0;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-copy-all:hover:not(:disabled) {
+  opacity: 0.7;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-copy-all:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-ack-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-ack-row input[type=checkbox] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--base-color-primary);
+  border: 2px solid var(--base-color-primary);
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-content .global-settings-security-backup-codes-regenerate-ack-row label {
+  font-size: 13px;
+  color: var(--base-color-text-secondary);
+  margin: 0;
+  cursor: pointer;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  padding: var(--base-card-padding);
+  padding-top: 0;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button {
+  width: 100%;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit):not(.mfa-management-regen-backup-done) {
+  background: transparent;
+  border: 1px solid var(--global-settings-border-color, rgba(228, 234, 240, 0.1019607843));
+  color: var(--base-color-text-primary);
+  box-shadow: none;
+}
+body.light-theme .global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit):not(.mfa-management-regen-backup-done) {
+  border-color: rgba(0, 0, 0, 0.15);
+}
+.global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit):not(.mfa-management-regen-backup-done):hover {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  box-shadow: none !important;
+}
+body.light-theme .global-settings-security-backup-codes-regenerate-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit):not(.mfa-management-regen-backup-done):hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}

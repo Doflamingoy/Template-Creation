@@ -1,0 +1,65 @@
+/* From theme-manager ufogame components/shared/date-picker.scss, brand-neutral. Generated: do not edit. */
+.xmx-datepicker-popup, .xmx-datepicker-content, .xmx-datepicker-body {
+  border: none !important;
+  border-radius: var(--base-button-border-radius) !important;
+  background-color: var(--base-color-background-layout) !important;
+}
+.xmx-calendar-header {
+  background-color: var(--base-color-background-layout) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-calendar-header .xmx-btn {
+  background-color: var(--base-color-background-layout) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-calendar-header .xmx-btn:hover {
+  background-color: var(--base-color-background-panel) !important;
+}
+.xmx-table .xmx-date-row {
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-table .xmx-date-row .cell.hover-in-range, .xmx-table .xmx-date-row .cell.in-range {
+  background-color: var(--base-color-background-chip) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-table .xmx-date-row .cell:hover {
+  background-color: var(--base-color-background-chip) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-table .xmx-date-row .cell.today {
+  color: var(--base-color-primary) !important;
+}
+.xmx-table .xmx-date-row .cell.active, .xmx-table .xmx-date-row .cell.today.active {
+  background-color: var(--base-color-primary);
+  color: black !important;
+}
+.xmx-table .xmx-date-row .cell.today.active:hover {
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-table .xmx-date-row .cell.active:hover {
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-table .xmx-date-row .not-current-month {
+  color: var(--base-color-primary) !important;
+}
+.xmx-table-year .cell.active, .xmx-table-month .cell.active {
+  background-color: var(--base-color-primary);
+  color: black !important;
+}
+.xmx-table-year .cell:hover, .xmx-table-month .cell:hover {
+  background-color: var(--base-color-background-chip) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.xmx-datepicker, .xmx-datepicker-range {
+  border: 1px solid var(--base-color-background-panel) !important;
+  border-radius: var(--base-button-border-radius) !important;
+}
+.xmx-datepicker .xmx-input-wrapper .xmx-input, .xmx-datepicker-range .xmx-input-wrapper .xmx-input {
+  width: 100% !important;
+  background-color: var(--base-color-background-layout) !important;
+  border-radius: var(--base-button-border-radius) !important;
+}
+.xmx-datepicker .xmx-input-wrapper .xmx-input, .xmx-datepicker .xmx-input-wrapper i, .xmx-datepicker-range .xmx-input-wrapper .xmx-input, .xmx-datepicker-range .xmx-input-wrapper i {
+  font-weight: var(--base-font-weight-bold) !important;
+  color: var(--base-color-text-primary) !important;
+}

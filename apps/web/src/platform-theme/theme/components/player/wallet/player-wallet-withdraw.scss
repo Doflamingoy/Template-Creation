@@ -1,0 +1,68 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-withdraw.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-withdraw-container {
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  padding: 15px 20px 20px 20px;
+}
+.player-wallet-withdraw-container .spinner-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.player-wallet-withdraw-container .spinner-wrapper i {
+  font-size: var(--base-font-size-xxl);
+}
+.player-wallet-withdraw-container .currency-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.player-wallet-withdraw-container .currency-dropdown {
+  width: 100%;
+}
+.player-wallet-withdraw-container .currency-dropdown label {
+  font-size: var(--base-font-size);
+}
+.player-wallet-withdraw-container .currency-dropdown .select-currency-input .placeholder-slot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.player-wallet-withdraw-container .currency-dropdown .select-currency-input .placeholder-slot img {
+  width: 20px;
+  object-fit: contain;
+}
+.player-wallet-withdraw-container .currency-dropdown .base-select-list-item .item-slot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.player-wallet-withdraw-container .currency-dropdown .base-select-list-item .item-slot > div {
+  display: flex;
+  align-items: center;
+}
+.player-wallet-withdraw-container .currency-dropdown .base-select-list-item .item-slot > div:first-child {
+  display: flex;
+  gap: 8px;
+}
+.player-wallet-withdraw-container .currency-dropdown .base-select-list-item .item-slot .currency-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.player-wallet-withdraw-container .currency-dropdown .base-select-list-item .item-slot .currency-display span.crypto-full-name {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+}
+.player-wallet-withdraw-container .currency-dropdown .base-select-list-item:has(.crypto-full-name) {
+  height: 50px !important;
+}
+.player-wallet-withdraw-container .network-dropdown label {
+  font-size: var(--base-font-size);
+}

@@ -1,0 +1,497 @@
+/* From theme-manager ufogame widgets/w-currency-switcher.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#multicurrency-switcher .multicurrency-switcher-select {
+  min-width: 0 !important;
+}
+#multicurrency-switcher .multicurrency-switcher-select button {
+  min-width: 0 !important;
+  background-color: transparent !important;
+  display: flex;
+  justify-content: space-between !important;
+  transition: all 0.2s linear;
+  padding-right: 0 !important;
+}
+#multicurrency-switcher .multicurrency-switcher-select button .multicurrency-switcher-select-placeholder {
+  display: flex;
+  flex-direction: row-reverse;
+  margin-left: 0 !important;
+}
+#multicurrency-switcher .multicurrency-switcher-select button .multicurrency-switcher-select-placeholder span {
+  color: var(--base-color-text-primary) !important;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold) !important;
+}
+#multicurrency-switcher .multicurrency-switcher-select button .multicurrency-switcher-select-placeholder img {
+  max-width: 20px !important;
+  max-height: 20px !important;
+  margin: 0 var(--base-button-padding) 0 0 !important;
+}
+#multicurrency-switcher .multicurrency-switcher-select button .fa-caret-down {
+  color: var(--base-color-text-primary) !important;
+}
+#multicurrency-switcher .with-caret {
+  background-color: var(--base-color-background-surface) !important;
+  position: fixed !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 85vh !important;
+  margin: 0 !important;
+  transform: none !important;
+  border-radius: var(--base-border-radius) var(--base-border-radius) 0 0 !important;
+}
+#multicurrency-switcher .with-caret > i.fa-caret-up {
+  display: none !important;
+}
+#multicurrency-switcher .with-caret .search {
+  width: 100% !important;
+  padding: 16px 16px 0 !important;
+  gap: 8px;
+}
+#multicurrency-switcher .with-caret .search ._input {
+  flex: 1;
+  border: 2px solid var(--base-color-background-panel);
+  border-radius: var(--base-input-border-radius);
+  letter-spacing: 1px;
+}
+#multicurrency-switcher .with-caret .search ._input input {
+  width: 100%;
+  color: var(--base-color-text-primary) !important;
+  font-family: var(--base-font-family);
+  font-size: 16px !important;
+  background: transparent !important;
+  height: 40px !important;
+}
+#multicurrency-switcher .with-caret .search ._input input::placeholder {
+  font-family: var(--base-font-family);
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  letter-spacing: 1px;
+}
+#multicurrency-switcher .with-caret .search ._input .fa-search::before {
+  color: var(--base-color-text-secondary);
+}
+#multicurrency-switcher .with-caret .search .multicurrency-switcher-select-search-prepend {
+  background-color: var(--base-color-background-panel) !important;
+  border-radius: var(--base-input-border-radius) !important;
+  padding: 10px 8px !important;
+  height: 40px !important;
+  width: 40px !important;
+  border-left: none !important;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+}
+#multicurrency-switcher .with-caret .search .multicurrency-switcher-select-search-prepend .fa-plus::before,
+#multicurrency-switcher .with-caret .search .multicurrency-switcher-select-search-prepend .fa-minus::before {
+  color: var(--base-color-text-primary);
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper {
+  font-family: var(--base-font-family);
+  background-color: var(--base-color-background-surface) !important;
+  width: 100% !important;
+  max-height: calc(85vh - 120px) !important;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1) !important;
+  padding: 16px !important;
+  overflow-y: auto;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item {
+  padding: 0 !important;
+  margin-bottom: 16px;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item:hover {
+  background: none !important;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item {
+  flex-direction: row-reverse;
+  align-items: center;
+  height: 56px;
+  justify-content: space-between !important;
+  padding: 0 12px !important;
+  margin: 0 !important;
+  border-radius: var(--base-button-border-radius);
+  font-weight: var(--base-font-weight-bold);
+  width: 100%;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item:hover {
+  background-color: var(--base-color-background-panel);
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item div {
+  flex-direction: row-reverse;
+  justify-content: start !important;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item div img {
+  margin: 0 12px 0 0 !important;
+  max-width: 28px !important;
+  max-height: 28px !important;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item .currency-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item .currency-display span {
+  font-size: 16px;
+}
+#multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item .currency-display span.crypto-full-name {
+  color: var(--base-color-text-secondary);
+  font-size: 14px;
+  font-weight: var(--base-font-weight);
+}
+#multicurrency-switcher .with-caret .multicurrency-switcher-wallet-settings {
+  background-color: var(--base-color-background-surface) !important;
+  border-radius: 0 !important;
+  display: block;
+  margin: 0 auto;
+  color: var(--base-color-text-secondary) !important;
+  font-family: var(--base-font-family);
+  width: 100% !important;
+  padding: 16px;
+  border: none !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+#multicurrency-switcher .with-caret .multicurrency-switcher-wallet-settings:hover {
+  color: var(--base-color-text-primary) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+#multicurrency-switcher .with-caret .multicurrency-switcher-wallet-settings .fa-wallet {
+  margin: 0 5px !important;
+}
+#multicurrency-switcher .currency-modal-container {
+  height: auto !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog {
+  background-color: transparent;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .modal-close .fa-times {
+  color: white;
+  margin: 10px 5px 0 0;
+  font-size: 20px;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .modal-close .fa-times:hover {
+  color: #ead9ca;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header {
+  background-color: var(--base-color-background-surface) !important;
+  border-radius: 0;
+  padding: 55px 0 0 !important;
+  background-color: transparent;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .search-currency-field {
+  display: block;
+  margin: 0 auto;
+  min-width: calc(100% - 30px) !important;
+  border-radius: var(--base-input-border-radius) !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .search-currency-field input {
+  background-color: var(--base-color-background-layout) !important;
+  border-radius: var(--base-input-border-radius);
+  font-family: var(--base-font-family) !important;
+  font-weight: var(--base-font-weight-bold);
+  letter-spacing: 1px;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-width: 100%;
+  padding: 0 !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button {
+  border: none !important;
+  border-radius: 0 !important;
+  width: 100%;
+  flex: 1;
+  padding: 0 !important;
+  color: var(--base-color-text-secondary) !important;
+  font-family: var(--base-font-family);
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  font-weight: var(--base-font-weight-bolder) !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button::before {
+  content: "";
+  width: 100%;
+  height: 3px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: var(--base-color-primary) !important;
+  transform: scaleX(0);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button.active {
+  color: var(--base-color-text-primary) !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button.active::before {
+  transform: scaleX(1);
+  opacity: 1;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button#crypto.active::before {
+  transform-origin: right;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button#fiat {
+  margin: 0 !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header .currency-type-selector button#fiat.active::before {
+  transform-origin: left;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper {
+  padding: 1px 1px 1px 5px !important;
+  background-color: var(--base-color-background-layout) !important;
+  border-radius: 0;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists {
+  padding: 0 5px;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item {
+  padding: 10px 0 0;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item {
+  margin-bottom: none !important;
+  background-color: transparent !important;
+  font-family: var(--base-font-family) !important;
+  padding: 4px !important;
+  margin-bottom: 5px !important;
+  position: relative;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item:hover {
+  transform: scale(1.015) !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item:last-child::before {
+  content: none;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .currency-name {
+  width: 50% !important;
+  height: 46px !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .currency-name img {
+  max-width: 20px !important;
+  max-height: 20px !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .currency-name span {
+  color: var(--base-color-text-primary) !important;
+  font-size: var(--base-font-size-msm) !important;
+  font-weight: var(--base-font-weight-bold);
+  letter-spacing: 1px;
+  line-height: 20px;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .currency-amount {
+  color: var(--base-color-text-secondary) !important;
+  font-weight: var(--base-font-weight-bold);
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .switch-container {
+  margin-top: -4px !important;
+  margin-left: 10px;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .switch-container .switch.disabled {
+  opacity: 0.2 !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .switch-container .switch input:checked + .slider-checkbox {
+  background-color: var(--base-color-primary) !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .switch-container .switch .slider-checkbox {
+  height: 24px;
+  width: 39px;
+  border-radius: 12px !important;
+}
+#multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists .currency-list-item .currency-item .switch-container .switch .slider-checkbox::before {
+  background-color: white !important;
+  height: 18px !important;
+  width: 18px !important;
+  left: 3px !important;
+  bottom: 3px !important;
+}
+.light-theme #multicurrency-switcher .search ._input {
+  padding: 0 2px !important;
+  border: 2px solid var(--base-color-background-layout) !important;
+}
+.light-theme #multicurrency-switcher .search ._input input {
+  background-color: transparent !important;
+}
+.light-theme #multicurrency-switcher .search .multicurrency-switcher-select-search-prepend {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #multicurrency-switcher .slider-checkbox {
+  background-color: var(--base-color-secondary) !important;
+}
+.light-theme #multicurrency-switcher .base-select-list-item-wrapper {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme #multicurrency-switcher .search-currency-field input {
+  color: black !important;
+}
+.light-theme #multicurrency-switcher .modal-close .fa-times {
+  color: black !important;
+}
+.light-theme #multicurrency-switcher .modal-close .fa-times:hover {
+  color: var(--base-color-icon) !important;
+}
+.light-theme #multicurrency-switcher .currency-item::before {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+}
+@media (min-width: 420px) {
+  #multicurrency-switcher .multicurrency-switcher-select button {
+    min-width: 120px !important;
+  }
+  #multicurrency-switcher .multicurrency-switcher-select button .multicurrency-switcher-select-placeholder span {
+    display: block !important;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #multicurrency-switcher .multicurrency-switcher-select #currencySwitcherModal .new-skin-modal-wrapper .currency-modal-container {
+    max-width: 90% !important;
+    height: 100%;
+  }
+  #multicurrency-switcher .multicurrency-switcher-select #currencySwitcherModal .new-skin-modal-wrapper .currency-modal-container .currency_switcher_lists {
+    max-height: 50vh !important;
+  }
+}
+@media (width: 768px) {
+  .currency-switcher #multicurrency-switcher .with-caret {
+    transform: translateX(-108px) !important;
+    top: calc(var(--main-header-height) - 10px) !important;
+  }
+}
+@media (min-width: 768px) {
+  #multicurrency-switcher .with-caret {
+    position: absolute !important;
+    bottom: auto !important;
+    left: unset !important;
+    right: 25px !important;
+    top: var(--base-button-height) !important;
+    width: auto !important;
+    height: min-content !important;
+    max-height: none;
+    margin-top: 24px !important;
+    transform: translateX(-5%) !important;
+    border-radius: var(--base-border-radius) !important;
+    overflow: visible;
+  }
+  #multicurrency-switcher .with-caret > i.fa-caret-up {
+    display: block !important;
+  }
+  #multicurrency-switcher .with-caret .search {
+    width: 215px !important;
+    padding: 8px 8px 0 !important;
+    gap: 0 5px;
+  }
+  #multicurrency-switcher .with-caret .search ._input {
+    flex: initial;
+  }
+  #multicurrency-switcher .with-caret .search ._input input {
+    width: auto;
+    height: 28px !important;
+    font-size: 14px !important;
+  }
+  #multicurrency-switcher .with-caret .search .multicurrency-switcher-select-search-prepend {
+    height: auto !important;
+    padding: 7px 5px 2px 5px !important;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item-wrapper {
+    max-height: 290px !important;
+    padding: 8px !important;
+    overflow-y: auto;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item {
+    margin-bottom: 8px;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item {
+    height: 45px;
+    padding: 0 6px !important;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item div img {
+    max-width: 20px !important;
+    max-height: 20px !important;
+    margin: 0 10px 0 0 !important;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item .currency-display span {
+    font-size: initial;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item-wrapper .base-select-list-item .multicurrency-switcher-select-item .currency-display span.crypto-full-name {
+    font-size: var(--base-font-size);
+  }
+  #multicurrency-switcher .with-caret .multicurrency-switcher-wallet-settings {
+    padding: 0;
+    border-radius: 0 0 var(--base-button-border-radius) var(--base-button-border-radius) !important;
+    border-top: none !important;
+  }
+  #multicurrency-switcher .with-caret {
+    width: 280px !important;
+    transform: translateX(116px) !important;
+    margin-top: 14px !important;
+    right: 0 !important;
+  }
+  #multicurrency-switcher .with-caret .search {
+    width: 280px !important;
+  }
+  #multicurrency-switcher .with-caret .search ._input input {
+    padding: 8px 8px 6px !important;
+    line-height: normal;
+    font-size: var(--base-font-size-sm) !important;
+    letter-spacing: 1px;
+  }
+  #multicurrency-switcher .with-caret .search ._input input::placeholder {
+    letter-spacing: 0 !important;
+    font-size: var(--base-font-size-md) !important;
+    line-height: normal;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item {
+    margin: 6px !important;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item .multicurrency-switcher-select-item {
+    margin: 0 !important;
+  }
+  #multicurrency-switcher .currency-modal-container {
+    max-width: 400px !important;
+  }
+  #multicurrency-switcher .currency-modal-container .currency-modal-dialog {
+    background-color: transparent !important;
+  }
+  #multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-header {
+    border-top-left-radius: var(--base-border-radius) !important;
+    border-top-right-radius: var(--base-border-radius) !important;
+  }
+  #multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper {
+    border-bottom-left-radius: var(--base-border-radius) !important;
+    border-bottom-right-radius: var(--base-border-radius) !important;
+  }
+  #multicurrency-switcher .currency-modal-container .currency-modal-dialog .currency-switcher-modal-wrapper .currency_switcher_lists {
+    max-height: 40vh !important;
+  }
+}
+@media (min-width: 1024px) {
+  #multicurrency-switcher .with-caret .search {
+    width: 320px;
+  }
+  #multicurrency-switcher .with-caret .base-select-list-item {
+    margin: 12px 0 !important;
+  }
+  #multicurrency-switcher .currency-modal-container .currency_switcher_lists .currency-name span {
+    font-size: var(--base-font-size-md) !important;
+  }
+  #multicurrency-switcher .currency-modal-container .currency_switcher_lists .currency-amount {
+    font-size: var(--base-font-size-sm) !important;
+  }
+}

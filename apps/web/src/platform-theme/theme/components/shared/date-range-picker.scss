@@ -1,0 +1,94 @@
+/* From theme-manager ufogame components/shared/date-range-picker.scss, brand-neutral. Generated: do not edit. */
+.daterangepicker {
+  background: var(--base-color-background-layout);
+  border-radius: var(--base-border-radius);
+}
+.daterangepicker .calendar-table {
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+}
+.daterangepicker td.in-range,
+.daterangepicker td.active.end-date,
+.daterangepicker td.available:hover,
+.daterangepicker td.active {
+  border-color: transparent !important;
+  background: var(--base-color-background-chip) !important;
+  color: white;
+  opacity: 1;
+}
+.daterangepicker .ranges li.active,
+.daterangepicker .applyBtn {
+  border-color: transparent !important;
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%) !important;
+  opacity: 1;
+}
+.daterangepicker th.available:hover,
+.daterangepicker .ranges li:hover,
+.daterangepicker .applyBtn:hover {
+  border-color: transparent !important;
+  background: var(--base-color-background-chip) !important;
+  color: var(--base-color-text-secondary);
+}
+.daterangepicker td.off.in-range {
+  color: var(--base-color-background-layout);
+}
+.daterangepicker .cancelBtn,
+.daterangepicker li {
+  color: var(--base-color-text-secondary);
+}
+.date-range-wrapper {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+  background: var(--base-color-background-layout);
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--base-color-background-panel);
+}
+.date-range-wrapper i.fa-calendar-alt {
+  top: auto;
+}
+.light-theme .daterangepicker {
+  background: #ffffff;
+  color: #333333;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+.light-theme .daterangepicker:before {
+  border-bottom: 7px solid #d0d0d0;
+}
+.light-theme .daterangepicker:after {
+  border-bottom: 6px solid #ffffff;
+}
+.light-theme .daterangepicker .calendar-table {
+  background: #f4f4f4;
+  border: none;
+}
+.light-theme .daterangepicker td.off,
+.light-theme .daterangepicker td.off.end-date,
+.light-theme .daterangepicker td.off.in-range,
+.light-theme .daterangepicker td.off.start-date {
+  color: #949292;
+  background: #ececec;
+}
+.light-theme .daterangepicker .ranges li.active,
+.light-theme .daterangepicker .ranges li:hover,
+.light-theme .daterangepicker td.active,
+.light-theme .daterangepicker td.in-range,
+.light-theme .daterangepicker td.active.end-date,
+.light-theme .daterangepicker td.active:hover,
+.light-theme .daterangepicker td.available:hover,
+.light-theme .daterangepicker th.available:hover {
+  background: var(--base-color-background-panel) !important;
+  color: #000;
+}
+.light-theme .daterangepicker th.next:hover span,
+.light-theme .daterangepicker th.prev:hover span {
+  border: solid #ffffff;
+  border-width: 0 2px 2px 0;
+}
+.light-theme .daterangepicker td.in-range {
+  background: #fde8c0;
+  color: #333333;
+}

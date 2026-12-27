@@ -1,0 +1,582 @@
+/* From theme-manager ufogame pages/bonus/bonus-welcome.scss, brand-neutral. Generated: do not edit. */
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a:hover, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number:hover, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a:hover, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a:hover, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a, .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper body.light-theme a, body.light-theme .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item body.light-theme .bonus-welcome-steps-item-number, body.light-theme .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content body.light-theme a, body.light-theme .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content body.light-theme a, body.light-theme .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper body.light-theme a {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a:not(:disabled):hover, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number:not(:disabled):hover, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a:not(:disabled):hover, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a:not(:disabled):hover, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a:active, .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number:active, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a:active, .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a:active, .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+/**
+ * Breakpoints
+ */
+.bonus-welcome-container {
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper {
+  align-content: center;
+  background-image: none, none, linear-gradient(268.03deg, #28292a 70.44%, #394431 100%);
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: 80px, 300px, center;
+  overflow: hidden;
+  border-radius: var(--base-card-border-radius);
+  height: 265px;
+  font-family: var(--base-font-family);
+  text-align: left;
+  position: relative;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-left: 15px;
+  width: 250px;
+  text-shadow: var(--base-text-shadow);
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper p {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  line-height: 30px;
+  margin: 5px 0 15px;
+  padding: 5px 15px;
+  width: 250px;
+  position: relative;
+  z-index: 0;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper p::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+  width: 100vh;
+  z-index: -1;
+  border-radius: inherit;
+}
+.bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a {
+  color: black;
+  font-weight: var(--base-font-weight-bolder);
+  text-decoration: none;
+  width: 150px;
+  margin-left: 15px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+.bonus-welcome-container .bonus-welcome-steps-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper {
+  display: block;
+  margin: 44px auto;
+}
+.bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item:not(:first-child) {
+  margin-top: 20px;
+}
+.bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number {
+  border-radius: 50%;
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-xl);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item span {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-lg);
+  text-transform: capitalize;
+}
+.bonus-welcome-container .bonus-welcome-details-container {
+  padding: 20px 15px 30px;
+  overflow: hidden;
+  background-color: var(--base-color-background-page-content);
+  border-radius: var(--base-card-border-radius);
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 100px;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+  align-items: center;
+  position: relative;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  text-align: end;
+  z-index: 1;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content h2 {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-xl);
+  text-transform: capitalize;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content p {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size);
+  margin-top: 20px;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content span {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  margin-top: 20px;
+  color: var(--base-color-primary);
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a {
+  color: black;
+  font-weight: var(--base-font-weight-bolder);
+  margin-top: 10px;
+  padding: 0 10px;
+  transition: all 0.3s ease;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 30%;
+  left: -60%;
+  object-fit: contain;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: relative;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: start;
+  z-index: 2;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content h2 {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-xl);
+  text-transform: capitalize;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content p {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size);
+  margin-top: 20px;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content span {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  margin-top: 20px;
+  color: var(--base-color-primary);
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a {
+  color: black;
+  font-weight: var(--base-font-weight-bolder);
+  margin-top: 10px;
+  padding: 0 10px;
+  transition: all 0.3s ease;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(1) {
+  display: none;
+}
+.bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(2) {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 55%;
+  left: 45%;
+  object-fit: contain;
+}
+.bonus-welcome-container .bonus-welcome-signup-container {
+  padding: 30px 10px;
+  margin-bottom: 20px;
+}
+.bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper {
+  background: var(--color-grey-1070, rgba(23, 26, 26, 0.6980392157));
+  background-image: none;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  border-radius: var(--base-border-radius);
+  width: 100%;
+  height: 100%;
+  padding: var(--base-card-padding) 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+.bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper h2 {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+}
+.bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a {
+  color: black;
+  width: 100px;
+  font-weight: var(--base-font-weight-bolder);
+  margin-top: 15px;
+  transition: all 0.3s ease;
+  border: none;
+}
+.light-theme .bonus-welcome-container .bonus-welcome-hero-wrapper h1,
+.light-theme .bonus-welcome-container .bonus-welcome-hero-wrapper p {
+  color: var(--base-color-text-primary-inverse);
+}
+.light-theme .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup span,
+.light-theme .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback span {
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a {
+  border: 1px solid transparent !important;
+}
+@media (min-width: 420px) {
+  .bonus-welcome-container .bonus-welcome-hero-wrapper {
+    background-position: 40vw 0%, 450px, center !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper h1 {
+    width: 60%;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper p {
+    width: 290px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container {
+    padding: 20px 15px 70px !important;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-img-wrapper img {
+    top: 68px !important;
+    left: -50px !important;
+    width: 220px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(2) {
+    top: 50% !important;
+  }
+  .bonus-welcome-container .bonus-welcome-signup-container {
+    padding: 30px 10px 40px !important;
+  }
+}
+@media (min-width: 768px) {
+  .bonus-welcome-container .bonus-welcome-hero-wrapper {
+    background-position: right, 200px, center !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: auto;
+    text-align: center;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper h1 {
+    width: 100%;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper p {
+    width: 100%;
+    margin: 0 0 15px !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper p::before {
+    background: none !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a {
+    width: 180px;
+  }
+  .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    gap: 25px;
+  }
+  .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item:not(:first-child) {
+    margin-top: 0 !important;
+  }
+  .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number {
+    padding: 4px 8px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container {
+    padding: 20px 15px !important;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper {
+    gap: 25px !important;
+    width: 95%;
+    margin: 0 auto;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup {
+    flex-direction: unset !important;
+    gap: 0;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    text-align: end;
+    z-index: 1;
+    flex: 1;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content h2 {
+    font-weight: var(--base-font-weight-bold);
+    font-size: var(--base-font-size-xl);
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content p {
+    font-weight: var(--base-font-weight-bold);
+    font-size: var(--base-font-size);
+    margin-top: 20px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content span {
+    font-size: var(--base-font-size);
+    font-weight: var(--base-font-weight-bold);
+    margin-top: 20px;
+    color: var(--base-color-primary);
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a {
+    color: black;
+    font-weight: 700;
+    margin-top: 10px;
+    padding: 0 10px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-img-wrapper {
+    flex: 1;
+    height: 275px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-img-wrapper img {
+    position: unset !important;
+    width: 600px;
+    height: 275px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback {
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+    align-items: center;
+    position: relative;
+    gap: 0;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: start;
+    z-index: 2;
+    flex: 1;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content h2 {
+    font-weight: var(--base-font-weight-bold);
+    font-size: var(--base-font-size-xl);
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content p {
+    font-weight: var(--base-font-weight-bold);
+    font-size: var(--base-font-size);
+    margin-top: 20px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content span {
+    font-size: var(--base-font-size);
+    font-weight: var(--base-font-weight-bold);
+    margin-top: 20px;
+    color: var(--base-color-primary);
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a {
+    color: black;
+    font-weight: var(--base-font-weight-bolder);
+    margin-top: 10px;
+    padding: 0 10px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper {
+    position: relative;
+    flex: 1;
+    min-height: 200px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(1) {
+    position: absolute !important;
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    top: -40px;
+    left: 12%;
+    z-index: 1;
+    display: block;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(2) {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0;
+    object-fit: contain;
+    width: 350px;
+    height: auto;
+  }
+}
+@media (min-width: 1200px) {
+  .bonus-welcome-container {
+    max-width: var(--main-content-width);
+    margin: 0 auto;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper {
+    background-position: right, right, center !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper {
+    width: 600px;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper h1 {
+    font-size: var(--base-font-size-xxl) !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper p {
+    width: 80%;
+    font-size: var(--base-font-size-xl) !important;
+  }
+  .bonus-welcome-container .bonus-welcome-hero-wrapper .bonus-welcome-hero-content-wrapper a {
+    width: 240px;
+    font-size: var(--base-font-size) !important;
+  }
+  .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper {
+    margin: 34px auto;
+  }
+  .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item .bonus-welcome-steps-item-number span {
+    font-size: var(--base-font-size-xl) !important;
+  }
+  .bonus-welcome-container .bonus-welcome-steps-container .bonus-welcome-steps-wrapper .bonus-welcome-steps-item span {
+    font-weight: var(--base-font-weight-bold);
+    font-size: 24px !important;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container {
+    padding: 30px 0 !important;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup {
+    gap: 40px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content h2 {
+    font-size: var(--base-font-size-xxl);
+    font-weight: var(--base-font-weight-bolder);
+    line-height: 36px;
+    width: 70%;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content p,
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content span {
+    font-size: var(--base-font-size-xl);
+    font-weight: var(--base-font-weight-bold);
+    line-height: 28px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content p {
+    margin-top: 30px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content span {
+    margin-top: 50px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-content a {
+    width: 260px;
+    height: 40px;
+    font-size: var(--base-font-size);
+    font-weight: var(--base-font-weight-bolder);
+    line-height: 21px;
+    margin-top: 20px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-levelup .bonus-welcome-details-levelup-img-wrapper img {
+    position: relative !important;
+    height: 540px;
+    top: 50% !important;
+    left: 5% !important;
+    transform: translate(-5%, -50%);
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback {
+    gap: 40px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content {
+    margin-top: 30px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content h2 {
+    font-size: var(--base-font-size-xxl);
+    font-weight: var(--base-font-weight-bolder);
+    line-height: 36px;
+    width: 70%;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content p,
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content span {
+    font-size: var(--base-font-size-xl);
+    font-weight: var(--base-font-weight-bold);
+    line-height: 28px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content p {
+    margin-top: 30px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content span {
+    margin-top: 50px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-content a {
+    width: 260px;
+    height: 40px;
+    font-size: var(--base-font-size);
+    font-weight: var(--base-font-weight-bolder);
+    line-height: 21px;
+    margin-top: 20px;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(1) {
+    width: 240px;
+    height: 240px;
+    top: -120px;
+    left: 4%;
+  }
+  .bonus-welcome-container .bonus-welcome-details-container .bonus-welcome-details-wrapper .bonus-welcome-details-rakeback .bonus-welcome-details-rakeback-img-wrapper img:nth-of-type(2) {
+    top: -55px !important;
+    left: -30px;
+    width: 600px;
+    height: 400px;
+  }
+  .bonus-welcome-container .bonus-welcome-signup-container {
+    padding: 30px 0 40px !important;
+  }
+  .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper {
+    gap: 30px;
+  }
+  .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper h2 {
+    font-size: var(--base-font-size-xl);
+    font-weight: var(--base-font-weight-bolder);
+    line-height: 32px;
+  }
+  .bonus-welcome-container .bonus-welcome-signup-container .bonus-welcome-signup-wrapper a {
+    font-size: var(--base-font-size);
+    width: 250px;
+    height: 40px;
+  }
+}

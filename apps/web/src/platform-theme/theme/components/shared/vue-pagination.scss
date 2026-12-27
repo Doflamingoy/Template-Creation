@@ -1,0 +1,10 @@
+/* From theme-manager ufogame components/shared/vue-pagination.scss, brand-neutral. Generated: do not edit. */
+.VuePagination .page-link.active {
+  border-color: var(--base-color-primary) !important;
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%) !important;
+  color: black !important;
+}
+.VuePagination .page-link {
+  border: 1px solid var(--base-color-background-panel) !important;
+  background: var(--base-color-background-layout) !important;
+}

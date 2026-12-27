@@ -1,0 +1,69 @@
+/* From theme-manager ufogame widgets/w-vip-progress-bar.scss, brand-neutral. Generated: do not edit. */
+.vip-xp {
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+  box-shadow: var(--base-card-shadow);
+  background: var(--base-color-background-layout);
+  display: flex;
+  align-items: center;
+  gap: var(--base-padding);
+  position: relative;
+}
+.vip-xp .vip-xp-info {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+.vip-xp .vip-xp-info .vip-tier {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+.vip-xp .vip-xp-info .vip-xp-values {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.vip-xp .vip-xp-info .vip-xp-values .vip-xp-current {
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  opacity: 0.5;
+}
+.vip-xp .vip-xp-info .vip-xp-values .vip-xp-next {
+  color: var(--base-color-primary);
+  font-weight: var(--base-font-weight-bold);
+}
+.vip-xp .vip-xp-info .vip-progress {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  height: 12px;
+  overflow: hidden;
+}
+.vip-xp .vip-xp-info .vip-progress .vip-progress-bar {
+  background-color: var(--base-color-primary);
+  border-radius: var(--base-border-radius);
+  height: 6px;
+  margin: 3px 4px;
+}
+.vip-xp .vip-xp-info .vip-next-tier span {
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  opacity: 0.5;
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-xp {
+  background: var(--base-color-background-surface);
+}
+.light-theme .vip-container .vip-bonus-container .vip-bonus-exp-container .vip-xp .vip-xp-info .vip-progress {
+  background: var(--base-color-background-layout);
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .w-vip-exp {
+  flex-grow: 1;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .w-vip-exp .vip-xp .vip-xp-icon {
+  width: 60px !important;
+}
+.logged-in .vip-container .vip-bonus-container .vip-bonus-exp-container .w-vip-exp .vip-xp .vip-tier {
+  display: none;
+}

@@ -1,0 +1,91 @@
+/* From theme-manager ufogame components/shared/base-input.scss, brand-neutral. Generated: do not edit. */
+.base-input-container .base-input-wrapper {
+  margin-bottom: var(--base-padding);
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--base-color-background-surface);
+  background-color: var(--base-color-background-page);
+}
+.base-input-container .base-input-wrapper:has(.base-input-field > input:focus) {
+  border-color: rgb(from var(--base-color-primary) r g b/0.75);
+}
+.base-input-container .base-input-wrapper .base-input-field {
+  flex: 1 1 auto;
+}
+.base-input-container .base-input-wrapper .base-input-field input {
+  border: none;
+  background: transparent;
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary);
+  outline: none;
+  width: 100%;
+}
+.base-input-container .base-input-wrapper .base-input-field input:-webkit-autofill, .base-input-container .base-input-wrapper .base-input-field input:-webkit-autofill:focus, .base-input-container .base-input-wrapper .base-input-field input:-webkit-autofill:hover, .base-input-container .base-input-wrapper .base-input-field input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0px 1000px var(--base-color-background-page) inset;
+  box-shadow: 0 0 0px 1000px var(--base-color-background-page) inset;
+  -webkit-text-fill-color: var(--base-color-text-primary);
+  transition: all 9999s ease-in-out 0s;
+  color: var(--base-color-text-primary) !important;
+}
+.base-input-container .base-input-password-strength {
+  --base-input-bar-color: var(--base-color-error);
+  height: 24px;
+  width: 100%;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+.base-input-container .base-input-password-strength .base-input-password-strength-container {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  gap: var(--base-gap);
+}
+.base-input-container .base-input-password-strength .base-input-password-strength-container .base-input-password-strength-bar {
+  width: 20%;
+  height: 4px;
+  border-radius: var(--base-border-radius);
+  background-color: var(--base-input-bar-color);
+}
+.base-input-container .base-input-password-strength .base-input-password-strength-label {
+  color: var(--base-input-bar-color);
+  font-weight: var(--base-font-weight-bold);
+}
+.base-input-container .base-input-password-strength.weak {
+  --base-input-bar-color: var(--base-color-error);
+}
+.base-input-container .base-input-password-strength.weak .base-input-password-strength-bar.strength-bar-weak {
+  background-color: var(--base-input-bar-color);
+}
+.base-input-container .base-input-password-strength.weak .base-input-password-strength-bar.strength-bar-medium, .base-input-container .base-input-password-strength.weak .base-input-password-strength-bar.strength-bar-strong {
+  background-color: var(--base-color-background-surface);
+}
+.base-input-container .base-input-password-strength.medium {
+  --base-input-bar-color: var(--base-color-warning);
+}
+.base-input-container .base-input-password-strength.medium .base-input-password-strength-bar.strength-bar-weak, .base-input-container .base-input-password-strength.medium .base-input-password-strength-bar.strength-bar-medium {
+  background-color: var(--base-input-bar-color);
+}
+.base-input-container .base-input-password-strength.medium .base-input-password-strength-bar.strength-bar-strong {
+  background-color: var(--base-color-background-surface);
+}
+.base-input-container .base-input-password-strength.strong {
+  --base-input-bar-color: var(--base-color-primary);
+}
+.base-input-container .base-input-password-strength.strong .base-input-password-strength-bar.strength-bar-weak, .base-input-container .base-input-password-strength.strong .base-input-password-strength-bar.strength-bar-medium, .base-input-container .base-input-password-strength.strong .base-input-password-strength-bar.strength-bar-strong {
+  background-color: var(--base-input-bar-color);
+}
+.base-input-container .base-input-error {
+  color: var(--base-color-error);
+  margin-top: 0 !important;
+  margin-bottom: var(--base-padding);
+}
+.base-input-container:has(.base-input-password-strength) .base-input-wrapper {
+  margin-bottom: 0;
+}
+.light-theme .base-input-container .base-input-wrapper {
+  border: 1px solid var(--base-color-background-panel);
+}

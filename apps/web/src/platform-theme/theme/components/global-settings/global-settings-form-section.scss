@@ -1,0 +1,20 @@
+/* From theme-manager ufogame components/global-settings/global-settings-form-section.scss, brand-neutral. Generated: do not edit. */
+.global-settings-form-section-container .global-settings-form-section-title {
+  font-family: var(--base-font-family) !important;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+.global-settings-form-section-container {
+  --global-settings-border-color: #e4eaf01a;
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-card-border-radius);
+}
+body.light-theme .global-settings-form-section-container {
+  --global-settings-border-color: #000000;
+}
+.global-settings-form-section-container .global-settings-form-section-divider {
+  border-bottom: 1px solid var(--global-settings-border-color);
+}

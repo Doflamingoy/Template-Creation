@@ -1,0 +1,288 @@
+/* From theme-manager ufogame pages/home/home-game-categories.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a:hover,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a, .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino body.light-theme a,
+body.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports body.light-theme a {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a:not(:disabled):hover,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a:active,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.home-page-game-categories-container {
+  padding: 12px 0px 0px 0px;
+  border-bottom-left-radius: var(--base-border-radius);
+  border-bottom-right-radius: var(--base-border-radius);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+.home-page-game-categories-container .home-page-game-categories-main {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports {
+  position: relative;
+  height: 190px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 12px;
+  border-radius: var(--base-card-border-radius);
+  width: 100%;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino a,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports a {
+  color: #000;
+  width: 40%;
+  height: 30px;
+  font-weight: 800;
+  margin-top: 8px;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-casino-main-image,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-sports-main-image,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-casino-main-image,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-sports-main-image {
+  position: absolute;
+  top: 10px;
+  right: 4px;
+  height: calc(100% - 24px);
+  width: 160px;
+  object-fit: contain;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-casino-label,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-sports-label,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-casino-label,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-sports-label {
+  display: flex;
+  gap: 6px;
+  font-weight: 800;
+  font-size: 23.25px;
+  color: white;
+  z-index: 1;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-casino-description,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-sports-description,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-casino-description,
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-sports-description {
+  font-weight: 500;
+  font-size: 13.45px;
+  width: 60%;
+  color: rgba(255, 255, 255, 0.85);
+  z-index: 1;
+  margin-top: 24px;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino {
+  background-image: none;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: overlay;
+}
+.home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports {
+  background-image: none;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: overlay;
+}
+.home-page-game-categories-container .home-page-game-categories-sub {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container {
+  position: relative;
+  height: 125px;
+  width: 100%;
+  padding: 16px 8px;
+  border-radius: var(--base-card-border-radius);
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-categories-sub-image,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-categories-sub-image,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-categories-sub-image,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-categories-sub-image {
+  height: 100%;
+  position: absolute;
+  right: 6px;
+  top: 0;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-lottery,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-racing,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-updown,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-bingo,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-lottery,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-racing,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-updown,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-bingo,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-lottery,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-racing,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-updown,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-bingo,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-lottery,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-racing,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-updown,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-bingo {
+  display: flex;
+  gap: 6px;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-lottery p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-racing p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-updown p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container .home-page-game-sub-categories-bingo p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-lottery p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-racing p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-updown p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container .home-page-game-sub-categories-bingo p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-lottery p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-racing p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-updown p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container .home-page-game-sub-categories-bingo p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-lottery p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-racing p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-updown p,
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container .home-page-game-sub-categories-bingo p {
+  font-weight: 600;
+  font-size: 16.73px;
+  color: white;
+  z-index: 1;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-lottery-container {
+  background: linear-gradient(0deg, var(--color-grey-21, #323738), var(--color-grey-21, #323738)), linear-gradient(270deg, rgba(0, 136, 22, 0.5) 0%, rgba(0, 136, 22, 0) 75%);
+  background-blend-mode: overlay;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-racing-container {
+  background: linear-gradient(0deg, var(--color-grey-21, #323738), var(--color-grey-21, #323738)), linear-gradient(270deg, #2e3092 0%, rgba(46, 48, 146, 0) 75%);
+  background-blend-mode: overlay;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-updown-container {
+  background: linear-gradient(0deg, var(--color-grey-21, #323738), var(--color-grey-21, #323738)), linear-gradient(270deg, rgba(172, 212, 121, 0.35) 0%, rgba(172, 212, 121, 0) 75%);
+  background-blend-mode: overlay;
+}
+.home-page-game-categories-container .home-page-game-categories-sub .home-page-game-sub-categories-bingo-container {
+  background: linear-gradient(0deg, var(--color-grey-21, #323738), var(--color-grey-21, #323738)), linear-gradient(270deg, rgba(119, 34, 230, 0.5) 0%, rgba(119, 34, 230, 0) 75%);
+  background-blend-mode: overlay;
+}
+.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino {
+  background: linear-gradient(to right, #ffffff 0%, #aced9f 100%);
+}
+.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino img {
+  filter: brightness(0.9);
+}
+.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-casino p {
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports {
+  background: linear-gradient(to right, #ffffff 0%, #aced9f 100%);
+}
+.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports img {
+  filter: brightness(0.9);
+}
+.light-theme .home-page-game-categories-container .home-page-game-categories-main .home-page-game-categories-main-sports p {
+  color: var(--base-color-text-primary) !important;
+}
+@media (min-width: 1024px) {
+  .home-page-game-categories-container {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+  }
+  .home-page-game-categories-main {
+    display: flex;
+    flex-direction: column;
+  }
+  .home-page-game-categories-main .home-page-game-categories-main-casino a,
+  .home-page-game-categories-main .home-page-game-categories-main-sports a {
+    height: var(--base-button-height) !important;
+    width: 50% !important;
+  }
+  .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-casino-description,
+  .home-page-game-categories-main .home-page-game-categories-main-casino .home-page-game-categories-main-sports-description,
+  .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-casino-description,
+  .home-page-game-categories-main .home-page-game-categories-main-sports .home-page-game-categories-main-sports-description {
+    width: 50% !important;
+  }
+  .home-page-game-categories-sub {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 70% !important;
+  }
+}
+@media (min-width: 768px) {
+  .home-page-game-categories-container {
+    padding: 0 0 16px;
+    margin-top: 20px;
+  }
+  .home-page-game-categories-container .home-page-game-categories-main {
+    display: flex;
+    flex-direction: row !important;
+    width: 100%;
+  }
+  .home-page-game-categories-container .home-page-game-categories-sub {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 100%;
+  }
+}
+@media (min-width: 1024px) {
+  .home-page-game-categories-container .home-page-game-categories-main-casino,
+  .home-page-game-categories-container .home-page-game-categories-main-sports {
+    height: 190px !important;
+  }
+  .home-page-game-categories-container .home-page-game-categories-main-casino .home-page-game-categories-main-casino-main-image,
+  .home-page-game-categories-container .home-page-game-categories-main-casino .home-page-game-categories-main-casino-main-sports,
+  .home-page-game-categories-container .home-page-game-categories-main-sports .home-page-game-categories-main-casino-main-image,
+  .home-page-game-categories-container .home-page-game-categories-main-sports .home-page-game-categories-main-casino-main-sports {
+    top: -32px !important;
+    right: 0 !important;
+    height: 250px !important;
+    width: 240px !important;
+  }
+}

@@ -1,0 +1,55 @@
+/* From theme-manager ufogame components/global-settings/global-settings-security/global-settings-security-sessions.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.global-settings-security-session-card .global-settings-security-session-card-content-wrapper {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary) !important;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+.global-settings-security-session-card {
+  display: flex;
+  flex-direction: column;
+}
+.global-settings-security-session-card .m-base-table-content .m-base-table-content-body tr {
+  border-radius: 10px;
+  background: transparent !important;
+}
+.global-settings-security-session-card .global-settings-security-session-card-content-wrapper {
+  padding: 10px;
+  border: 1px solid var(--global-settings-border-color);
+  border-radius: 10px;
+}
+.global-settings-security-session-card .global-settings-security-session-card-content-wrapper .global-settings-security-session-card-item {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  gap: 0px;
+  margin-bottom: 10px;
+}
+.global-settings-security-session-card .global-settings-security-session-card-content-wrapper .global-settings-security-session-card-item .global-settings-security-session-card-item-label {
+  width: 80px;
+  text-align: left;
+}
+.global-settings-security-session-card .global-settings-security-session-card-content-wrapper .global-settings-security-session-card-item .global-settings-security-session-card-item-value {
+  font-weight: var(--base-font-weight-light);
+}
+.global-settings-security-session-card .global-settings-security-session-card-divider {
+  height: 10px;
+}
+@media (min-width: 420px) {
+  .global-settings-security-session .global-settings-security-session-card .m-base-table-content .m-base-table-content-body {
+    border-radius: 0px;
+  }
+  .global-settings-security-session .global-settings-security-session-card .global-settings-security-session-card-content-wrapper .global-settings-security-session-card-item {
+    flex-direction: row !important;
+    gap: 10px;
+    margin-bottom: 0px;
+  }
+  .global-settings-security-session .global-settings-security-session-card .global-settings-security-session-card-content-wrapper .global-settings-security-session-card-item .global-settings-security-session-card-item-label {
+    text-align: right;
+  }
+}

@@ -1,0 +1,211 @@
+/* Widget settings forms laid out like the CMS's (Game Slider, Casino Lobby inspectors). */
+.cms-form {
+  display: grid;
+  gap: 14px;
+}
+
+.cms-form .panel {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--ed-border);
+  border-radius: 8px;
+}
+
+.cms-form .fields {
+  gap: 18px;
+}
+
+.cms-form h3,
+.cms-form legend {
+  margin: 0;
+  padding: 0;
+  color: var(--ed-text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cms-form .alias {
+  display: grid;
+  gap: 3px;
+}
+
+.cms-form .alias span,
+.cms-form .select-field span,
+.cms-form .providers > span,
+.cms-form .contents > span {
+  color: var(--ed-muted);
+  font-size: 12px;
+}
+
+.cms-form .alias code {
+  color: var(--ed-text);
+  font-size: 13px;
+}
+
+.cms-form .alias small,
+.cms-form .providers small {
+  color: var(--ed-muted);
+  font-size: 11px;
+}
+
+.cms-form .toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--ed-text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cms-form .toggle-row.sub {
+  padding-left: 18px;
+}
+
+.cms-form .toggle-row.off {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.cms-form .toggle-row input {
+  position: relative;
+  flex-shrink: 0;
+  width: 36px;
+  height: 20px;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--ed-border-strong);
+  appearance: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.cms-form .toggle-row input::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.15s;
+}
+
+.cms-form .toggle-row input:checked {
+  background: var(--ed-primary);
+}
+
+.cms-form .toggle-row input:checked::after {
+  transform: translateX(16px);
+}
+
+.cms-form .toggle-row input:focus-visible {
+  outline: 2px solid var(--ed-primary);
+  outline-offset: 2px;
+}
+
+.cms-form .two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cms-form fieldset {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cms-form .radio,
+.cms-form .check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ed-text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cms-form .radio input,
+.cms-form .check input {
+  accent-color: var(--ed-primary);
+}
+
+.cms-form .select-field {
+  display: grid;
+  gap: 4px;
+}
+
+.cms-form .select-field select,
+.cms-form .select-field input {
+  height: 38px;
+  padding: 0 8px;
+  border: 1px solid var(--ed-border-strong);
+  border-radius: 4px;
+  background: var(--ed-surface);
+  color: var(--ed-text);
+  font: inherit;
+  font-size: 13px;
+}
+
+.cms-form .providers,
+.cms-form .contents {
+  display: grid;
+  gap: 6px;
+}
+
+.cms-form .provider-list {
+  display: grid;
+  gap: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 8px;
+  border: 1px solid var(--ed-border);
+  border-radius: 6px;
+}
+
+.cms-form .contents ol {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cms-form .contents li {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 4px 4px 10px;
+  border: 1px solid var(--ed-border);
+  border-radius: 6px;
+}
+
+.cms-form .content-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ed-text);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cms-form .contents li button {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ed-text-soft);
+  cursor: pointer;
+}
+
+.cms-form .contents li button:disabled {
+  color: var(--ed-border-strong);
+  cursor: default;
+}

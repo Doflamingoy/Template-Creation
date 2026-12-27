@@ -1,0 +1,18 @@
+/* From theme-manager ufogame components/install-card.scss, brand-neutral. Generated: do not edit. */
+.install-card {
+  color: black !important;
+  font-family: var(--base-font-family);
+  padding: var(--base-padding) !important;
+  background: var(--base-color-primary);
+  border-radius: var(--base-border-radius) !important;
+}
+.install-card h5 {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-md);
+}
+.install-card #btn-close-install {
+  color: black !important;
+}
+.install-card #btn-install {
+  font-weight: var(--base-font-weight-bold) !important;
+}

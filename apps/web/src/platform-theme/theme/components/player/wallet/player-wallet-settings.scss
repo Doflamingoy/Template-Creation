@@ -1,0 +1,161 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-settings.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button, .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-header {
+  background-color: var(--base-color-background-layout);
+  position: relative;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-header .wallet-settings-modal-header {
+  padding: unset !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-header .wallet-settings-modal-header h1 {
+  text-transform: capitalize;
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--base-color-text-primary) !important;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content {
+  background-color: var(--base-color-background-page);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content {
+  padding: unset !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-switch #switch-input .slider {
+  transition: all 0.2s ease-out;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-switch #switch-input .slider:hover::before {
+  filter: brightness(80%);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-switch ._description h2 {
+  color: var(--base-color-text-primary) !important;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bolder);
+  margin-bottom: 2px !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-switch ._description p {
+  color: var(--base-color-text-secondary) !important;
+  font-size: var(--base-font-size-sm);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio {
+  gap: 10px !important;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)) !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio input[type=radio] + label .wallet-settings-modal-content-currencies-item {
+  filter: brightness(75%);
+  transition: all 0.2s linear;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio input[type=radio] + label::before {
+  transition: all 0.2s ease-out !important;
+  border: 2px solid rgba(255, 255, 255, 0.5) !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio input[type=radio] + label:hover::before {
+  border: 2px solid rgba(255, 255, 255, 0.9) !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio input[type=radio] + label:hover .wallet-settings-modal-content-currencies-item {
+  filter: brightness(100%);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio input[type=radio]:checked + label .wallet-settings-modal-content-currencies-item {
+  filter: brightness(100%) !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio input[type=radio]:checked + label::before {
+  border: 5px solid white !important;
+  background-color: #39b54a !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio .label-container .radio-flex-container .radio-label .wallet-settings-modal-content-currencies-item span {
+  color: var(--base-color-text-primary) !important;
+  font-weight: var(--base-font-weight-bold);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action {
+  padding-top: 10px !important;
+  gap: 10px;
+  flex-direction: column;
+  text-align: center;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action p {
+  color: var(--base-color-text-secondary) !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button {
+  color: black !important;
+  width: 100% !important;
+  font-size: var(--base-font-size);
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button:hover:enabled {
+  transform: none !important;
+}
+.currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button:disabled {
+  pointer-events: none;
+  filter: none !important;
+  box-shadow: none !important;
+}
+@media (min-width: 420px) {
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-switch ._description p {
+    font-size: var(--base-font-size);
+  }
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)) !important;
+  }
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio .label-container .radio-flex-container .radio-label .wallet-settings-modal-content-currencies-item span {
+    color: var(--base-color-text-primary) !important;
+    font-weight: var(--base-font-weight-bold);
+  }
+}
+@media (min-width: 768px) {
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)) !important;
+  }
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-currencies #component-radio .label-container .radio-flex-container .radio-label .wallet-settings-modal-content-currencies-item span {
+    color: var(--base-color-text-primary) !important;
+    font-weight: var(--base-font-weight-bold);
+  }
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action {
+    text-align: center !important;
+    align-items: center;
+    flex-direction: row !important;
+  }
+  .currency-switcher #multicurrency-switcher .custom-modal-container .custom-modal-body .custom-modal-content .wallet-settings-modal-content .wallet-settings-modal-content-action button {
+    width: 170px !important;
+  }
+}

@@ -1,0 +1,263 @@
+/* From theme-manager ufogame pages/home/home-hero.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.home-page-container .home-page-hero-container .home-page-hero-details a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details a {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details a:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details a {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .home-page-container .home-page-hero-container .home-page-hero-details a, .home-page-container .home-page-hero-container .home-page-hero-details body.light-theme a {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.home-page-container .home-page-hero-container .home-page-hero-details a:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details a:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.home-page-container .home-page-hero-container {
+  align-content: center;
+  background-image: none;
+  background-position: 90% center;
+  background-size: cover;
+  border-radius: var(--base-card-border-radius);
+  height: 210px;
+  animation: var(--base-animation) var(--base-animation-duration) var(--base-animation-ease-in-out);
+  display: block;
+}
+body.logged-in .home-page-container .home-page-hero-container {
+  display: none;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details {
+  color: var(--base-color-text-primary);
+  text-align: left;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 10px 0;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details h2 {
+  color: var(--base-color-text-primary);
+  font-size: 24px;
+  font-weight: 600;
+  margin-left: 15px;
+  width: 250px;
+  text-shadow: var(--base-text-shadow);
+}
+.home-page-container .home-page-hero-container .home-page-hero-details p {
+  background: rgba(0, 0, 0, 0.3);
+  font-size: var(--base-font-size-md);
+  font-weight: 600;
+  line-height: 30px;
+  margin: 5px 0 10px;
+  padding: 0px 15px;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details p .home-page-hero-details-up-to .home-page-hero-details-up-to-amount {
+  color: var(--base-color-primary);
+  display: block;
+  font-size: var(--base-font-size-md);
+  line-height: normal;
+}
+.home-page-container .home-page-hero-container .home-page-hero-details a {
+  color: black;
+  font-weight: 800;
+  margin-left: 15px;
+  text-decoration: none;
+  width: 100px;
+  height: 30px;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-hero-carousel {
+  display: none;
+}
+body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-hero-carousel {
+  display: block;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-hero-carousel .carousel-indicators {
+  justify-content: center;
+  margin-bottom: 15px;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-hero-carousel .carousel-indicators li {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin: 0 4px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-hero-carousel .carousel-indicators li.active {
+  background-color: rgb(255, 255, 255);
+}
+#modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in {
+  display: none;
+}
+.light-theme .home-page-container .home-page-hero-container .home-page-hero-details h2,
+.light-theme .home-page-container .home-page-hero-container .home-page-hero-details p {
+  color: #ffffff !important;
+}
+@media (min-width: 768px) {
+  .home-page-container .home-page-hero-container {
+    background-position: 95% center;
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details {
+    margin-left: 25%;
+    text-align: center;
+    width: 300px;
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details h2 {
+    font-size: var(--base-font-size-xxl);
+    width: 500px;
+    transform: translateX(-22%);
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details p {
+    border-radius: var(--base-card-border-radius);
+    margin: 20px 0 20px;
+    font-size: var(--base-font-size-lg);
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details p .home-page-hero-details-up-to {
+    display: block;
+    font-size: var(--base-font-size-xl);
+    text-transform: uppercase;
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details p .home-page-hero-details-up-to .home-page-hero-details-up-to-amount {
+    display: inline;
+    font-size: var(--base-font-size-xl);
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details a {
+    margin: 0 auto;
+    width: 240px;
+    height: 40px;
+    transition: all 0.3s ease-out;
+  }
+}
+@media (min-width: 1024px) {
+  .home-page-container .home-page-hero-container {
+    background-position: 100% center;
+  }
+  .home-page-container .home-page-hero-container .home-page-hero-details {
+    margin-left: 15% !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-hero-carousel {
+    display: none !important;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    min-height: auto;
+    justify-content: space-between;
+    max-width: 1220px;
+    margin: 12px auto 16px !important;
+    transition: background-color 0.2s linear;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a {
+    flex: 1 1 0;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .nm-widget {
+    pointer-events: none;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container {
+    width: auto;
+    height: 250px;
+    max-width: 390px;
+    max-height: 250px;
+    background-image: none;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    border-radius: var(--base-card-border-radius);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    color: #fff;
+    font-family: var(--base-font-family);
+    position: relative;
+    padding: 5px;
+    gap: 40px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.2509803922);
+    overflow: hidden;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-time-wrapper {
+    padding: 5px 0 0 5px;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-time-wrapper .bonus-perks-item-time-row-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-time-wrapper .bonus-perks-item-time-row-wrapper img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1450980392);
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-time-wrapper .bonus-perks-item-time-row-wrapper span {
+    font-weight: var(--base-font-weight-bolder);
+    font-size: var(--base-font-size-md);
+    z-index: 2;
+    text-shadow: var(--base-text-shadow);
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    z-index: 1;
+    padding: 0 0 5px 5px;
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-content-wrapper h2 {
+    font-weight: 800;
+    font-size: var(--base-font-size-xl);
+    line-height: 32px;
+    margin: 0;
+    text-shadow: var(--base-text-shadow);
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-content-wrapper p {
+    font-weight: var(--base-font-weight-bold);
+    line-height: 21px;
+    font-size: var(--base-font-size-sm);
+    color: var(--base-color-text-secondary);
+    margin: 0;
+    width: 80%;
+    text-shadow: var(--base-text-shadow);
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-img-container {
+    position: absolute;
+    top: 44%;
+    right: 5px;
+    transform: translateY(-50%);
+  }
+  body.logged-in #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in a .bonus-perks-item-container .bonus-perks-item-img-container img {
+    width: 210px;
+    height: 210px;
+    object-fit: contain;
+  }
+  body.light-theme #modernSkin.main-wrapper .layout-wrapper .content-wrapper .home-page-content #page_content_modern .home-page-hero-logged-in .bonus-perks-item-content-wrapper p {
+    color: rgba(255, 255, 255, 0.5647058824) !important;
+  }
+}

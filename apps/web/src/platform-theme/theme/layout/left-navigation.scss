@@ -1,0 +1,897 @@
+/* From theme-manager ufogame layout/left-navigation.scss, brand-neutral. Generated: do not edit. */
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a::after {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/**
+ * Breakpoints
+ */
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation {
+  margin-top: var(--main-header-height);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .close-left-nav {
+  top: 18px !important;
+  right: -40px !important;
+  border-radius: var(--base-button-border-radius) !important;
+  background: #1a1a1a !important;
+  transition: all 0.1s linear;
+  display: none !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .close-left-nav:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav {
+  width: 100% !important;
+  background-color: var(--base-color-background-layout) !important;
+  transition: 0.2s width ease, 0.3s left ease;
+  height: calc(100% - 120px);
+  overflow: hidden;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-list ul .nav-item > a.active {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark)) !important;
+  border-radius: var(--base-button-border-radius);
+  width: 100% !important;
+  padding: unset !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-list ul .nav-item > a.active i {
+  margin-left: 0 !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-accordion ul > .card > a.active {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark)) !important;
+  border-radius: var(--base-button-border-radius);
+  width: 100% !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-accordion ul > .card > a.active i {
+  margin-left: 0 !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container {
+  min-width: calc(var(--main-navigation-width) - var(--main-navigation-padding) * 2);
+  padding-bottom: 190px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper {
+  display: flex;
+  height: 90px;
+  margin-bottom: 8px;
+  border-radius: var(--base-button-border-radius);
+  background: none, linear-gradient(4deg, #31393b, rgb(from var(--base-color-primary) r g b / 0.1490196078)), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark) 0%, #2c792b 100%);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: right;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper > div {
+  flex-grow: 1;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper > div:first-child {
+  display: flex;
+  max-width: 130px;
+  flex-direction: column;
+  padding: 10px 0 0 10px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper > div:first-child span:first-child {
+  color: white;
+  font-size: 13.13px;
+  font-weight: 800;
+  width: max-content;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper > div:first-child span:last-child {
+  color: #b3bec1;
+  font-size: 11.25px;
+  font-weight: var(--base-font-weight-bold);
+  background-color: rgba(255, 255, 255, 0.025);
+  backdrop-filter: blur(3px) brightness(0.9);
+  border-radius: var(--base-border-radius);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper > div:last-child {
+  padding: 4px 0 0 4px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container .app-ad-wrapper > div:last-child img {
+  width: 100%;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .header-section {
+  display: none;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container {
+  padding: var(--main-navigation-padding) 0 0;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .side-menu {
+  height: calc(100dvh - (var(--main-header-height) + var(--main-navigation-padding)));
+  transition: 0.3s padding;
+  overflow-y: auto;
+  padding: 0 var(--main-navigation-padding) var(--main-navigation-padding) !important;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container {
+  margin-bottom: 8px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  border: none;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card:not(:last-child) {
+  margin-bottom: 8px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a {
+  display: flex;
+  align-items: center;
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  padding: 6px;
+  font-weight: 600;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px;
+  transition: 0.3s background-color;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a:hover {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark));
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.active {
+  font-size: unset !important;
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark)) !important;
+  border-radius: var(--base-button-border-radius);
+  color: hsl(from var(--base-color-primary) h 75% l);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.active span {
+  display: block !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.active i {
+  margin-left: 0;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a > span {
+  transition: 0.3s opacity;
+  white-space: nowrap;
+  flex-grow: 1;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a + ul {
+  margin-top: 4px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a::before {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  min-width: 40px;
+  height: var(--base-button-height);
+  margin-left: -6px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a::before {
+  filter: brightness(0.6) grayscale(1);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a:has(+ .collapse.show) {
+  background-color: transparent !important;
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark));
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a:has(+ .collapse.show)::after {
+  transform: rotateX(180deg);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a:has(+ ul)::after {
+  content: url("images/ui/chevronDown.svg");
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  padding: 2px 6px;
+  border-radius: var(--base-button-border-radius);
+  background-color: var(--base-color-background-chip);
+  transition: 0.3s transform;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.casino::before {
+  background-image: url("images/ui/spade.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.sports::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.promotions::before {
+  background-image: url("images/ui/percent.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.support::before {
+  background-image: url("images/ui/headset.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.legal::before {
+  background-image: url("images/ui/scale.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.live-support::before {
+  background-image: url("images/ui/headset.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.seven-play::before {
+  background-image: none;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > a.digitain::before {
+  background-image: none;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a {
+  transition: 0.3s color ease;
+  white-space: nowrap;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a::before {
+  background-size: contain;
+  width: 22px !important;
+  height: 22px !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.all-casino::before {
+  background-image: url("images/ui/spade.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.all-live-casino::before {
+  background-image: url("images/ui/tv.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.virtual-sports::before {
+  background-image: url("images/ui/monitor.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.card-games::before {
+  background-image: url("images/ui/spade.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.slots::before {
+  background-image: url("images/ui/star.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.feature-buy-in::before {
+  background-image: url("images/ui/ticket.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.table-games::before {
+  background-image: url("images/ui/dice.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.top-games::before {
+  background-image: url("images/ui/flame.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.fishing::before {
+  background-image: url("images/ui/rocket.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.game-shows::before {
+  background-image: url("images/ui/tv.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.hot-games::before {
+  background-image: url("images/ui/flame.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.live-casino::before {
+  background-image: url("images/ui/tv.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.new-releases::before {
+  background-image: url("images/ui/sparkles.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.baccarat::before {
+  background-image: url("images/ui/spade.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.blackjack::before {
+  background-image: url("images/ui/spade.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.live-poker::before {
+  background-image: url("images/ui/spade.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.roulette::before {
+  background-image: url("images/ui/dice.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.Providers::before {
+  background-image: url("images/ui/providers.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.football::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.basketball::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.tennis::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.volleyball::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.table-tennis::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.handball::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.ice-hockey::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.baseball::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.american-football::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.rugby::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.cricket::before {
+  background-image: url("images/ui/ball.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.help-center::before {
+  background-image: url("images/ui/headset.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.faq::before {
+  background-image: url("images/ui/book.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.gamble-aware::before {
+  background-image: url("images/ui/shield.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.privacy-policy::before {
+  background-image: url("images/ui/shield.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.terms-of-service::before {
+  background-image: url("images/ui/file.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.terms-of-sports::before {
+  background-image: url("images/ui/file.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.casino-bonus::before {
+  background-image: url("images/ui/gift.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.sports-bonus::before {
+  background-image: url("images/ui/gift.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.recharge::before {
+  background-image: url("images/ui/gift.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-accordion ul > .card > ul > .card a.sign-up-bonus::before {
+  background-image: url("images/ui/gift.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  overflow: hidden;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item {
+  height: var(--base-button-height);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item:not(:last-child) {
+  margin: 0 0 5px !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item:hover {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark));
+  border-radius: var(--base-button-border-radius);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item:nth-of-type(2) {
+  display: block !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item:nth-of-type(3) {
+  display: none !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: calc(var(--main-navigation-width) - var(--main-navigation-padding) * 2) !important;
+  height: var(--base-button-height);
+  padding: 6px !important;
+  font-weight: 600;
+  color: var(--base-color-text-primary);
+  font-size: 13.67px;
+  transition: 0.3s background-color;
+  text-decoration: none !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a:hover {
+  background: unset;
+  font-size: 13.67px;
+  color: var(--base-color-text-primary) !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a:hover span {
+  background: unset;
+  height: unset;
+  left: unset;
+  margin-left: unset;
+  padding-top: unset;
+  padding-right: unset;
+  padding-left: unset;
+  position: unset;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a.active {
+  font-size: unset !important;
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark)) !important;
+  border-radius: var(--base-button-border-radius);
+  color: var(--base-color-primary) !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a.active span {
+  display: block !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a.active i {
+  margin-left: 0;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i {
+  position: relative !important;
+  width: 40px;
+  height: var(--base-button-height);
+  margin-top: 0 !important;
+  margin-right: 0 !important;
+  margin-bottom: 0 !important;
+  margin-left: -6px !important;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i {
+  filter: brightness(0.6) grayscale(1);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.vip-club {
+  background-image: url("images/ui/crown.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.bonus {
+  background-image: url("images/ui/gift.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.affiliate {
+  background-image: url("images/ui/users.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.forum {
+  background-image: url("images/ui/message.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.provably-fair {
+  background-image: url("images/ui/scale.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.responsible-gaming {
+  background-image: url("images/ui/shield.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.blog {
+  background-image: url("images/ui/book.svg");
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a span {
+  display: block;
+  white-space: nowrap;
+  transition: 0.3s opacity;
+  font-weight: var(--base-font-weight-bold);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a span:hover {
+  background: unset;
+  height: unset;
+  left: unset;
+  margin-left: unset;
+  padding-top: unset;
+  padding-right: unset;
+  padding-left: unset;
+  position: unset;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.open-link + span::after {
+  content: "";
+  display: inline-block;
+  background-image: url("images/ui/link.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 0.667rem;
+  height: 0.667rem;
+  position: relative;
+  top: 1px;
+  margin-left: 5px;
+}
+body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a i.open-link + span::after {
+  background-image: none;
+  background-color: var(--base-color-icon);
+  mask: url("images/ui/link.svg") no-repeat 50% 50%;
+  -webkit-mask: url("images/ui/link.svg") no-repeat 50% 50%;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper > div {
+  width: 100%;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown {
+  width: 100%;
+  background-color: transparent !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown.show > a {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark));
+  border-radius: var(--base-button-border-radius);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--base-button-height);
+  padding: 6px !important;
+  border-radius: var(--base-button-border-radius);
+  background-color: var(--base-color-background-surface) !important;
+  text-align: unset;
+  font-weight: 600;
+  font-size: 13.67px;
+  color: var(--base-color-text-primary) !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a:hover {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark));
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a::before {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  min-width: 40px;
+  height: var(--base-button-height);
+  margin-left: -6px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("images/ui/globe.svg");
+}
+body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a::before {
+  filter: brightness(0.6) grayscale(1);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a::after {
+  content: url("images/ui/chevronDown.svg");
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+  padding: 2px 2px;
+  border-top: none;
+  border-radius: var(--base-button-border-radius);
+  background-color: var(--base-color-background-chip);
+  transition: 0.3s transform;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown > a > img {
+  display: none;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown .dropdown-menu {
+  left: 0px !important;
+  background-color: var(--base-color-background-surface) !important;
+  border-radius: var(--base-button-border-radius);
+  overflow: hidden;
+  transform: translate3d(8px, -156px, 0px) !important;
+  animation: var(--base-animation-slide-fade-up) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown .dropdown-menu > a {
+  display: flex;
+  align-items: center;
+  animation: var(--base-animation) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown .dropdown-menu > a img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  margin-right: 14px;
+  border-radius: 50%;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .language-switcher-wrapper .dropdown .dropdown-menu > a:hover {
+  background-color: var(--base-color-background-panel) !important;
+  filter: brightness(1.1);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider {
+  background-color: var(--base-color-background-surface);
+  gap: 5px;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider::before {
+  background: linear-gradient(240deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark)) !important;
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span {
+  color: var(--base-color-text-primary);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:hover {
+  filter: invert(0.3);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider::before {
+  background: var(--base-color-background-chip);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span {
+  color: var(--base-color-text-primary);
+}
+.menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span {
+  min-width: 60px !important;
+  justify-content: left;
+  color: transparent !important;
+}
+.menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:first-child::before, .menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:last-child::before {
+  transition: 0.3s transform ease;
+  transform: translateY(0);
+}
+.menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:first-child {
+  margin-left: 1px;
+}
+.menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:last-child::before {
+  transform: translateY(20px);
+}
+body.light-theme .menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span {
+  color: transparent !important;
+}
+body.light-theme .menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:first-child {
+  margin-left: calc(-2px - 100%);
+}
+body.light-theme .menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:first-child::before {
+  transform: translateY(20px);
+}
+body.light-theme .menu-nav.shrink #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .switch-skin-mode-wrapper .skin-mode-slider span:last-child::before {
+  transform: translateY(0);
+}
+#modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .menu-container .nav-item a:hover span {
+  background: transparent !important;
+  height: auto !important;
+  position: relative !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.logged-in #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .side-menu .left-navigation-container .menu-type-list ul li:nth-of-type(2) {
+  display: none !important;
+}
+.logged-in #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .side-menu .left-navigation-container .menu-type-list ul li:nth-of-type(3) {
+  display: block !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .menu-container .nav-item a:hover span {
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .menu-container .nav-item a::after {
+  opacity: 0 !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .menu-container .nav-item a span {
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .left-navigation-container .w-menu-container.menu-type-list ul .nav-item a.active {
+  width: 100% !important;
+  padding: unset !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .left-navigation-container .w-menu-container.menu-type-list ul .nav-item a.active span {
+  display: block !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.shrink .left-navigation-container .language-switcher-wrapper .dropdown::after {
+  position: absolute;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .close-left-nav {
+  background: #dddddd !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .close-left-nav i {
+  color: var(--base-color-icon) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .app-ad-wrapper {
+  background: none, linear-gradient(270deg, #e0e3dc 70.44%, #d6e4ce 100%);
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
+  background-position: right !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .app-ad-wrapper .app-ad-wrapper-large span {
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(3px);
+  border-radius: var(--base-border-radius);
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a {
+  position: relative;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a:hover, .light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a.active, .light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a:has(+ .collapse.show) {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a.active {
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a:has(+ ul)::after {
+  filter: brightness(0.5);
+  background-color: rgba(255, 255, 255, 0.1882352941) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a.casino span::after, .light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card a.sports span::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border-radius: var(--base-button-border-radius);
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card ul .card a::before {
+  filter: brightness(0.8) grayscale(1);
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-accordion ul .card ul .card a::after {
+  content: none;
+  mask: unset !important;
+  background-color: unset !important;
+  background-image: unset !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-list ul .nav-item:hover {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-list ul .nav-item a.active {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .w-menu-container.menu-type-list ul .nav-item a:hover {
+  color: var(--base-color-text-primary);
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown {
+  position: relative;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown.show .dropdown-toggle {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  background-color: #dddddd;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--base-button-border-radius);
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown .dropdown-toggle {
+  position: relative;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown .dropdown-toggle:hover {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown .dropdown-toggle::after {
+  content: url("images/ui/chevronDown.svg");
+  background-color: transparent !important;
+  filter: brightness(0.5);
+  z-index: 1;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown .dropdown-item {
+  transition: all 0.2s ease-in-out;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown .dropdown-item:hover {
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .switch-skin-mode-wrapper .skin-mode-slider::before {
+  background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+}
+.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .switch-skin-mode-wrapper .skin-mode-slider span::before {
+  filter: invert(60%) brightness(0.6) grayscale(1);
+}
+@media (min-width: 420px) {
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container {
+    min-width: calc(var(--main-navigation-width) - var(--main-navigation-padding-lg) * 2);
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container {
+    padding: var(--main-navigation-padding-lg) 0;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .side-menu {
+    height: calc(100vh - (var(--main-header-height) + var(--main-navigation-padding-lg) * 2));
+    padding: 0 var(--main-navigation-padding-lg) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container .w-menu-container.menu-type-list ul .nav-item > a {
+    width: calc(var(--main-navigation-width) - var(--main-navigation-padding-lg) * 2) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown::after {
+    transform: translate(-12px, -50%) !important;
+  }
+  body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown::after {
+    transform: translate(0, -50%) !important;
+  }
+}
+@media (min-width: 768px) {
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation {
+    height: 100% !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink {
+    width: var(--main-navigation-width-shrink) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container {
+    min-width: 40px !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .app-ad-wrapper {
+    background: var(--base-color-background-surface) !important;
+    display: flex;
+    height: auto;
+    width: auto;
+    width: 40px !important;
+    height: 40px !important;
+    background: transparent;
+    background-color: var(--base-color-background-surface);
+    overflow: hidden;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .app-ad-wrapper:hover {
+    background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .app-ad-wrapper .app-ad-wrapper-large {
+    display: none;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .app-ad-wrapper .app-ad-wrapper-small {
+    content: "" !important;
+    position: relative;
+    padding: 8px;
+    opacity: 1 !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .app-ad-wrapper .app-ad-wrapper-small::before {
+    filter: invert(60%);
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background-image: url("images/ui/download.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .app-ad-wrapper .app-ad-wrapper-small:hover {
+    background: linear-gradient(400deg, rgb(from var(--base-color-background-panel) r g b/0.2)), radial-gradient(100% 200% at 0% 90%, rgb(from var(--base-color-primary) r g b/0.6), rgb(from var(--base-color-background-panel) r g b/0.2)) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .w-menu-container.menu-type-list ul .nav-item a.active {
+    width: 40px !important;
+    padding: 6px !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .left-navigation-container .w-menu-container.menu-type-list ul .nav-item a.active span {
+    display: none !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container {
+    min-width: 40px;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-accordion ul > .card > a > span {
+    opacity: 0;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-accordion ul > .card > a:has(+ ul)::after {
+    opacity: 0;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-accordion ul > .card > ul .card a {
+    color: transparent !important;
+    font-size: 0px !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .w-menu-container.menu-type-list ul .nav-item span {
+    opacity: 0;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .language-switcher-wrapper .dropdown > a {
+    color: transparent !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .language-switcher-wrapper .dropdown::after {
+    display: none;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .language-switcher-wrapper .dropdown-menu {
+    min-width: unset !important;
+    width: 40px !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .language-switcher-wrapper .dropdown-menu .dropdown-item {
+    width: 40px !important;
+    height: 40px !important;
+    padding-left: 6px !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .language-switcher-wrapper .dropdown-menu a img {
+    width: 28px;
+    height: 28px;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-slider span {
+    color: transparent !important;
+    font-size: 0;
+    position: relative;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-slider span::before {
+    position: absolute;
+    transition: 0.3s transform ease !important;
+    transform: translateY(0) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-slider span:first-child::before {
+    transform: translateY(0) !important;
+    left: -1px;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-slider span:last-child::before {
+    transform: translate(50px, 30px) !important;
+    left: -4px;
+  }
+  body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-slider span:first-child::before {
+    transform: translate(-50px, 30px) !important;
+  }
+  body.light-theme #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-slider span:last-child::before {
+    transform: translateY(0) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .menu-container #leftNavMenuListId .left-navigation-container .language-switcher-wrapper .dropdown::after {
+    transform: translate(0, -50%) !important;
+  }
+  .menu-nav.shrink .switch-skin-mode-wrapper .skin-mode-toggler {
+    position: absolute;
+    display: block;
+    top: 0;
+    left: 0;
+    width: var(--base-button-height);
+    height: var(--base-button-height);
+    opacity: 0;
+    cursor: pointer;
+    z-index: 3;
+  }
+}
+@media (min-width: 1024px) {
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .close-left-nav {
+    display: flex !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav {
+    width: var(--main-navigation-width) !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container {
+    padding-bottom: unset;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-en,
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-ko,
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-bn,
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-jp,
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-my,
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-vn,
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container #w-left-nav-support-id {
+    display: none;
+  }
+}
+@media (min-width: 1200px) {
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation .close-left-nav {
+    display: none !important;
+  }
+  #modernSkin.main-wrapper .layout-wrapper #app_left_navigation.menu-nav .left-navigation-container {
+    padding-bottom: unset;
+  }
+}

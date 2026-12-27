@@ -1,0 +1,103 @@
+/* From theme-manager ufogame components/shared/base-table.scss, brand-neutral. Generated: do not edit. */
+.ag-theme-alpine {
+  --base-table-subtle-color: #e4eaf01a;
+  --ag-borders: none !important;
+  --ag-odd-row-background-color: var(--base-color-background-layout) !important;
+  --ag-header-background-color: var(--base-color-background-layout) !important;
+  --ag-header-foreground-color: #ffffff !important;
+  --ag-foreground-color: #ffffff !important;
+  --ag-border-radius: 10px !important;
+  --ag-row-border-width: none !important;
+  --ag-row-hover-color: var(--base-color-background-panel) !important;
+  --ag-border-color: var(--base-table-subtle-color) !important;
+  --ag-disabled-foreground-color: var(--base-color-background-chip) !important;
+  --global-settings-border-color: var(--base-table-subtle-color);
+}
+body.light-theme .ag-theme-alpine {
+  --ag-header-foreground-color: #000000 !important;
+  --ag-foreground-color: #000000 !important;
+  --global-settings-border-color: #000000;
+}
+.ag-theme-alpine .ag-row {
+  min-height: 60px !important;
+  background: transparent !important;
+  border-radius: var(--base-border-radius);
+  overflow-x: hidden;
+}
+.ag-theme-alpine .ag-header,
+.ag-theme-alpine .ag-row-odd {
+  min-height: 60px !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  align-items: center;
+  padding: 5px 0px;
+}
+.ag-theme-alpine .ag-header-group-cell-label .ag-header-cell-label {
+  height: 50px;
+  font-family: var(--base-font-family);
+}
+.ag-theme-alpine .ag-cell {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border: none !important;
+}
+.ag-theme-alpine .ag-cell:has(#home-table-grid-text) {
+  overflow: hidden;
+}
+.ag-theme-alpine .ag-cell:has(#home-table-grid-text) > div,
+.ag-theme-alpine .ag-cell:has(#home-table-grid-text) > div > a {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+.ag-theme-alpine .ag-cell #home-table-grid-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ag-theme-alpine .ag-header-cell-text,
+.ag-theme-alpine .ag-cell {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  letter-spacing: 0px;
+}
+.ag-theme-alpine .ag-body-viewport,
+.ag-theme-alpine .ag-center-cols-viewport {
+  overflow: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+.ag-theme-alpine .ag-body-viewport::-webkit-scrollbar,
+.ag-theme-alpine .ag-center-cols-viewport::-webkit-scrollbar {
+  display: none !important;
+}
+.ag-theme-alpine .ag-body-horizontal-scroll-viewport,
+.ag-theme-alpine .ag-body-vertical-scroll-viewport {
+  -webkit-overflow-scrolling: touch !important;
+  scrollbar-width: thin;
+  scrollbar-color: var(--base-color-background-layout) transparent;
+  width: 5rem !important;
+}
+.ag-theme-alpine .ag-body-horizontal-scroll-viewport::-webkit-scrollbar,
+.ag-theme-alpine .ag-body-vertical-scroll-viewport::-webkit-scrollbar {
+  width: 8px;
+}
+.ag-theme-alpine .ag-body-horizontal-scroll-viewport::-webkit-scrollbar-track,
+.ag-theme-alpine .ag-body-vertical-scroll-viewport::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+.ag-theme-alpine .ag-body-horizontal-scroll-viewport::-webkit-scrollbar-thumb,
+.ag-theme-alpine .ag-body-vertical-scroll-viewport::-webkit-scrollbar-thumb {
+  background-color: transparent !important;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.ag-theme-alpine .ag-body-horizontal-scroll-viewport::-webkit-scrollbar-button,
+.ag-theme-alpine .ag-body-vertical-scroll-viewport::-webkit-scrollbar-button {
+  display: none !important;
+  height: 0;
+}

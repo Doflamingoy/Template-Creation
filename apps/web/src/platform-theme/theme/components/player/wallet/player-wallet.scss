@@ -1,0 +1,688 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-page-wrapper {
+  max-width: var(--main-content-width);
+  margin: 10px auto 40px auto;
+}
+.player-wallet-page-wrapper .player-wallet-page-header {
+  margin-bottom: 10px;
+}
+.player-wallet-page-wrapper .player-wallet-page-header .title {
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 8px;
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  height: var(--base-button-height) !important;
+  padding: 8px 16px;
+  border-radius: var(--base-button-border-radius);
+  font-size: var(--base-font-size);
+  text-transform: capitalize;
+  color: var(--base-color-text-primary) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li button i {
+  margin-right: 5px;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li button i,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li button span {
+  opacity: 0.6;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li.active button {
+  background-color: var(--base-color-background-panel) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li.active button i,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li.active button span {
+  opacity: 1;
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content {
+  flex-grow: 1;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* Light theme overrides */
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 6px;
+  border-radius: var(--base-border-radius);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: var(--base-color-background-surface) !important;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+  cursor: pointer;
+  transition: var(--base-transition);
+  user-select: none;
+  text-decoration: none;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link:hover {
+  border: 1px solid rgb(from var(--base-color-primary) r g b / 0.3) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.active .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.active .page-link {
+  background: transparent !important;
+  border: 1px solid var(--base-color-primary) !important;
+  font-weight: var(--base-font-weight-bold);
+  cursor: default;
+  pointer-events: none;
+  color: var(--base-color-text-primary) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.disabled .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.disabled .page-link {
+  opacity: 0.28;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.disabled .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.disabled .page-link:hover {
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page .page-link,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk .page-link {
+  background: var(--base-color-background-panel) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page:not(.disabled) .page-link:hover,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk:not(.disabled) .page-link:hover {
+  border: 1px solid rgb(from var(--base-color-primary) r g b / 0.3) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__count,
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__count {
+  font-size: var(--base-font-size-sm);
+  margin: 0;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: var(--base-color-background-layout) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item .page-link:hover {
+  border: 1px solid rgba(0, 0, 0, 0.45) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.active .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.active .page-link {
+  border: 1px solid var(--base-color-text-brand) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.disabled .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item.disabled .page-link:hover {
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page .page-link,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk .page-link {
+  background: var(--base-color-background-chip) !important;
+  border: 1px solid var(--base-color-background-chip) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-chunk:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-prev-page:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-page:not(.disabled) .page-link:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-table-pagination-container .VuePagination .VuePagination__pagination-item-next-chunk:not(.disabled) .page-link:hover {
+  border: 1px solid rgba(0, 0, 0, 0.35) !important;
+}
+.player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .light-theme section.base-select-container > button {
+  background-color: var(--base-color-background-chip) !important;
+}
+.player-wallet-page-wrapper .how-to-panel {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 15px;
+}
+.player-wallet-page-wrapper .how-to-panel button {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.player-wallet-page-wrapper .how-to-panel button i {
+  margin-right: 5px;
+}
+.player-wallet-page-wrapper .base-accordion-item-container {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-button-border-radius);
+}
+.player-wallet-page-wrapper .base-accordion-item-container .base-accordion-item-header {
+  display: flex;
+  justify-content: space-between;
+  height: var(--base-button-height);
+  background-color: var(--base-color-background-layout);
+  border-top-left-radius: var(--base-button-border-radius);
+  border-top-right-radius: var(--base-button-border-radius);
+  padding: var(--base-card-border-radius);
+  line-height: 1;
+}
+.player-wallet-page-wrapper .base-accordion-item-container .base-accordion-item-header i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+}
+.player-wallet-page-wrapper .base-accordion-item-container .base-accordion-item-content {
+  background-color: var(--base-color-background-layout);
+}
+.player-wallet-page-wrapper .base-accordion-item-container:last-child .base-accordion-item-content {
+  border-bottom-left-radius: var(--base-button-border-radius);
+  border-bottom-right-radius: var(--base-button-border-radius);
+}
+.player-wallet-page-wrapper .base-accordion-item-container:last-child:not(.is-open) .base-accordion-item-header {
+  border-bottom-left-radius: var(--base-button-border-radius);
+  border-bottom-right-radius: var(--base-button-border-radius);
+}
+.player-wallet-page-wrapper .instruction-panel,
+.player-wallet-page-wrapper .notes {
+  display: flex;
+  background-color: rgba(36, 238, 137, 0.1019607843);
+  border-radius: var(--base-card-border-radius);
+  padding: 10px;
+}
+.player-wallet-page-wrapper .instruction-panel > i,
+.player-wallet-page-wrapper .notes > i {
+  padding: 5px;
+  margin-right: 5px;
+  color: var(--base-color-primary);
+}
+.player-wallet-page-wrapper .instruction-panel > div,
+.player-wallet-page-wrapper .notes > div {
+  color: var(--base-color-text-secondary);
+}
+.player-wallet-page-wrapper .payment-methods-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 5px 10px 10px 10px;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  padding: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper .recommended-badge {
+  display: none;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper.recommended .recommended-badge {
+  position: absolute;
+  display: block;
+  top: 0;
+  left: 0;
+  border-top-left-radius: var(--base-button-border-radius);
+  border-bottom-right-radius: var(--base-button-border-radius);
+  background-color: #e15a0f;
+  padding: 2px 8px;
+  font-size: var(--base-font-size-xs);
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper .image {
+  width: auto;
+  height: 100px;
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-button-border-radius);
+  padding: 12px;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper .image img {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper .details {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .payment-method-list .payment-method-wrapper .details .name {
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .active-payment-method {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-button-border-radius);
+  height: var(--base-button-height);
+  padding: var(--base-card-border-radius);
+  cursor: pointer;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .active-payment-method .detail {
+  display: flex;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .active-payment-method .detail img {
+  width: auto;
+  height: 20px;
+  margin-right: 10px;
+}
+.player-wallet-page-wrapper .payment-methods-wrapper .active-payment-method i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  transform: rotate(90deg);
+}
+.player-wallet-page-wrapper .wallet-how-to-modal .custom-modal-header {
+  position: sticky;
+  top: 0;
+  justify-content: center;
+  border-bottom: unset;
+  background-color: var(--base-color-background-page) !important;
+}
+.player-wallet-page-wrapper .wallet-how-to-modal .custom-modal-header h2 {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+  position: absolute;
+}
+.player-wallet-page-wrapper .wallet-how-to-modal .custom-modal-content {
+  padding: 0 var(--base-card-padding) var(--base-card-padding) var(--base-card-padding);
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container h3,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container h3 {
+  font-size: var(--base-font-size-md);
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul {
+  margin-top: 10px;
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li {
+  margin-bottom: 16px;
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li h3,
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li p,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li h3,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li p {
+  margin-bottom: 5px;
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li .text-notes,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li .text-notes {
+  color: var(--base-color-warning);
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li img,
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: var(--base-border-radius);
+  margin: 10px auto 0 auto;
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li:first-child img {
+  max-width: 500px;
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li:nth-child(2) img {
+  max-width: 200px;
+}
+.player-wallet-page-wrapper .how-to-deposit-crypto-container ul li:nth-child(3) img {
+  max-width: 400px;
+}
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li:nth-child(2) img {
+  max-width: 300px;
+}
+.player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li:nth-child(3) img, .player-wallet-page-wrapper .how-to-withdraw-crypto-container ul li:nth-child(4) img {
+  max-width: 500px;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul li.active button {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container {
+  background: var(--base-color-background-layout) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .balances-panel,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .balances-panel,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .balances-panel,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .balances-panel {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .balances-panel .total-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .balances-panel .deposit-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .balances-panel .bonus-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .balances-panel .total-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .balances-panel .deposit-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .balances-panel .bonus-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .balances-panel .total-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .balances-panel .deposit-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .balances-panel .bonus-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .balances-panel .total-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .balances-panel .deposit-balance span:last-of-type,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .balances-panel .bonus-balance span:last-of-type {
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .currency-listing-wrapper .currency-listing,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-listing-wrapper .currency-listing,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-listing-wrapper .currency-listing,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-listing-wrapper .currency-listing {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action a,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-listing-wrapper .currency-listing .currency-item .action a,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-listing-wrapper .currency-listing .currency-item .action a,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-listing-wrapper .currency-listing .currency-item .action a {
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-transaction-balance-container .currency-listing-wrapper .currency-listing .currency-item .action a:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-listing-wrapper .currency-listing .currency-item .action a:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-listing-wrapper .currency-listing .currency-item .action a:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-listing-wrapper .currency-listing .currency-item .action a:hover {
+  filter: brightness(75%);
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-network-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-currency-input button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-network-input button {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-network-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-currency-input button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-network-input button.active {
+  border: 1px solid rgba(0, 0, 0, 0.8) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-network-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-currency-input menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-network-input menu {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-currency-input menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-network-input menu .base-select-list-item-wrapper .base-select-list-item:hover {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-network-input menu .search {
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .currency-input-wrapper .network-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .currency-input-wrapper .network-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .currency-input-wrapper .network-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .currency-input-wrapper .network-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .currency-dropdown .select-network-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-currency-input menu .search input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .currency-input-wrapper .network-dropdown .select-network-input menu .search input {
+  background-color: var(--base-color-background-layout) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-container .currency-type-selector-wrapper {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-container .currency-type-selector-wrapper button.active {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-container .wallet-deposit-form-wrapper {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .form-wrapper .currency-selector .currency {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-crypto-container .wallet-how-to-modal .icon-container .close-icon:hover {
+  color: var(--base-color-icon) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .form-wrapper .payment-methods-wrapper .payment-method-categories .base-accordion-item-container {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .form-wrapper .payment-methods-wrapper .payment-method-categories .base-accordion-item-container .base-accordion-item-header,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .form-wrapper .payment-methods-wrapper .payment-method-categories .base-accordion-item-container .base-accordion-item-content {
+  background-color: transparent !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .form-wrapper .payment-methods-wrapper .active-payment-method {
+  background-color: var(--base-color-background-surface);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-deposit-fiat-container .form-wrapper .payment-methods-wrapper .active-payment-method .detail .image img {
+  filter: invert(1);
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .form-wrapper .form-wrapper .payment-methods-wrapper .payment-method-categories .base-accordion-item-container {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .form-wrapper .form-wrapper .payment-methods-wrapper .payment-method-categories .base-accordion-item-container .base-accordion-item-header,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-withdraw-container .form-wrapper .form-wrapper .payment-methods-wrapper .payment-method-categories .base-accordion-item-container .base-accordion-item-content {
+  background-color: transparent !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container menu,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container menu {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container menu .base-select-list-item-wrapper .base-select-list-item:hover {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container .player-wallet-transaction-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container .player-wallet-bet-history-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container .player-wallet-transaction-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container .player-wallet-bet-history-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container .player-wallet-transaction-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container .player-wallet-bet-history-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container .player-wallet-transaction-filter-select button,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container .player-wallet-bet-history-filter-select button {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container .player-wallet-transaction-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container .player-wallet-bet-history-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container .player-wallet-transaction-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container .player-wallet-bet-history-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container .player-wallet-transaction-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container .player-wallet-bet-history-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container .player-wallet-transaction-filter-select button.active,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container .player-wallet-bet-history-filter-select button.active {
+  border: 1px solid rgba(0, 0, 0, 0.8) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container .date-range-wrapper,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container .date-range-wrapper,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container .date-range-wrapper,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container .date-range-wrapper {
+  background: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-transaction-filter-container .date-range-wrapper input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .player-wallet-bet-history-filter-container .date-range-wrapper input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-transaction-filter-container .date-range-wrapper input,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .player-wallet-bet-history-filter-container .date-range-wrapper input {
+  color: var(--base-color-text-primary);
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .data-grid-container .ag-ltr .ag-header,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .data-grid-container .ag-ltr .ag-header {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-transaction-container .data-grid-container .ag-paging-panel .ag-paging-page-summary-panel .ag-paging-button.ag-disabled,
+.light-theme .player-wallet-page-wrapper .player-wallet-content-wrapper .page-content .player-wallet-bet-history-container .data-grid-container .ag-paging-panel .ag-paging-page-summary-panel .ag-paging-button.ag-disabled {
+  color: var(--base-color-icon) !important;
+}
+.light-theme .player-wallet-page-wrapper .payment-methods-wrapper .active-payment-method {
+  background-color: var(--base-color-background-surface);
+}
+.light-theme .player-wallet-page-wrapper .payment-methods-wrapper .active-payment-method .detail img {
+  filter: invert(1);
+}
+.light-theme .player-wallet-page-wrapper .ag-overlay-no-rows-wrapper span {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+@media (min-width: 1200px) {
+  .player-wallet-page-wrapper {
+    margin: 0 auto 40px auto;
+  }
+  .player-wallet-page-wrapper .player-wallet-content-wrapper {
+    flex-direction: row;
+  }
+  .player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu {
+    width: 240px;
+    flex-shrink: 0;
+  }
+  .player-wallet-page-wrapper .player-wallet-content-wrapper .side-menu ul {
+    position: sticky;
+    flex-direction: column;
+    top: -20px;
+  }
+}

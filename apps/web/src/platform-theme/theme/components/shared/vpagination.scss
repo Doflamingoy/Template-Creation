@@ -1,0 +1,28 @@
+/* From theme-manager ufogame components/shared/vpagination.scss, brand-neutral. Generated: do not edit. */
+.v-pagination-container nav ul {
+  color: var(--base-color-text-primary);
+  border: none !important;
+  gap: 2px;
+}
+.v-pagination-container nav ul li {
+  border-radius: var(--base-border-radius) !important;
+  background-color: var(--base-color-background-panel);
+  border: 1px solid var(--base-color-background-chip) !important;
+  font-weight: var(--base-font-weight-bold);
+  border: none;
+}
+.v-pagination-container nav ul li:hover {
+  background-color: var(--base-color-background-surface) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.v-pagination-container nav ul li.active {
+  background-color: var(--base-color-background-layout) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.v-pagination-container nav .message {
+  color: var(--base-color-text-secondary);
+  font-family: var(--base-font-family) !important;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  padding-right: 1.5rem;
+}

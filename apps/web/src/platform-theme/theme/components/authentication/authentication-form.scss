@@ -1,0 +1,167 @@
+/* From theme-manager ufogame components/authentication/authentication-form.scss, brand-neutral. Generated: do not edit. */
+.authentication-form .authentication-form-button, .authentication-form .authentication-form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.authentication-form .authentication-form-button, .authentication-form .authentication-form-submit {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.authentication-form .authentication-form-button:hover, .authentication-form .authentication-form-submit:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.authentication-form .authentication-form-submit {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .authentication-form .authentication-form-submit, .authentication-form body.light-theme .authentication-form-submit {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.authentication-form .authentication-form-submit:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.authentication-form .authentication-form-submit:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+/**
+ * Breakpoints
+ */
+.authentication-form {
+  order: 1;
+}
+.authentication-form .authentication-form-toggle {
+  margin-bottom: var(--base-padding);
+  color: var(--base-color-text-secondary);
+}
+.authentication-form .authentication-form-toggle i {
+  font-size: var(--base-font-size-xs);
+  margin-left: 4px;
+}
+.authentication-form .authentication-form-input .authentication-form-input-label,
+.authentication-form .authentication-form-input .base-input-label {
+  display: none;
+}
+.authentication-form .authentication-form-input .authentication-form-input-select {
+  padding-right: var(--base-padding);
+  border-right: 1px solid var(--base-color-background-surface);
+}
+.authentication-form .authentication-form-input .authentication-form-input-select button {
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  height: auto !important;
+}
+.authentication-form .authentication-form-input.authentication-form-verification .base-input-wrapper {
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+}
+.authentication-form .authentication-form-checkbox {
+  margin-bottom: var(--base-padding);
+}
+.authentication-form .authentication-form-checkbox .base-checkbox-container {
+  margin-bottom: 0 !important;
+}
+.authentication-form .authentication-form-checkbox .authentication-form-input-label {
+  margin-bottom: 0 !important;
+}
+.authentication-form .authentication-form-submit {
+  width: 100%;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size) !important;
+  color: black;
+}
+.authentication-form .authentication-link-secondary {
+  color: var(--base-color-text-secondary);
+  margin-bottom: var(--base-padding);
+  position: relative;
+  width: 100%;
+  text-align: right;
+  transition: all 0.2s ease;
+}
+.authentication-form .authentication-link-secondary:hover {
+  color: var(--base-color-text-primary);
+}
+.authentication-form .authentication-link-secondary:active {
+  color: var(--base-color-text-secondary);
+}
+.authentication-form .authentication-link-secondary.center {
+  text-align: center;
+}
+.authentication-form .authentication-icon-indicator {
+  display: block;
+  font-size: var(--base-font-size-xxl);
+  margin: var(--base-card-padding) auto;
+  text-align: center;
+}
+.authentication-form .authentication-divider {
+  margin: var(--base-padding) 0px;
+  margin-top: var(--base-card-padding);
+  height: 1px;
+  width: 100%;
+  background-color: var(--base-color-background-chip);
+}
+.authentication-form .authentication-form-label {
+  margin-top: var(--base-padding);
+  color: var(--base-color-text-primary);
+}
+.authentication-form .authentication-form-label .authentication-form-switch-label-link {
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-primary);
+}
+.authentication-form .authentication-form-header {
+  text-align: center;
+  margin-bottom: var(--base-padding);
+}
+.authentication-form .authentication-form-header .authentication-form-header-icon {
+  font-size: var(--base-font-size-xxl);
+  color: var(--base-color-text-primary);
+  margin-bottom: var(--base-padding);
+}
+.authentication-form .authentication-form-header .authentication-form-header-title {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  margin-bottom: 4px;
+}
+.authentication-form .authentication-form-header .authentication-form-header-subtitle {
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-secondary);
+}
+.authentication-form .authentication-form-button {
+  background-color: var(--base-color-background-surface);
+  padding: var(--base-button-padding);
+  font-size: var(--base-font-size-sm) !important;
+}
+.authentication-form .authentication-form-button.authentication-form-resend-code {
+  height: 30px !important;
+  min-width: 90px;
+  flex: 1 0 auto;
+}
+.authentication-form.authentication-form-verification .authentication-form-verification-header {
+  height: 0;
+}
+.authentication-form .authentication-form-verification input[type=number]::-webkit-inner-spin-button, .authentication-form .authentication-form-verification input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+@media (min-width: 768px) {
+  .authentication-form.authentication-form-verification .authentication-form-verification-header {
+    height: auto;
+  }
+}

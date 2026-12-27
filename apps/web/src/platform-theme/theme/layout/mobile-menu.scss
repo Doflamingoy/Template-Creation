@@ -1,0 +1,74 @@
+/* From theme-manager ufogame layout/mobile-menu.scss, brand-neutral. Generated: do not edit. */
+#modernSkin #app_mobile_navigation {
+  background-color: var(--base-color-background-layout) !important;
+}
+#mobile-menu-items .hamburger-menu-button-container {
+  padding: 0 !important;
+}
+#mobile-menu-items .hamburger-menu-button-container a {
+  min-width: 25px;
+  height: 25px;
+  background-image: url("images/ui/sidebarToggle.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+#mobile-menu-items .hamburger-menu-button-container a img {
+  display: none;
+}
+#mobile-menu-items .w-social-room-toggler {
+  min-width: 25px;
+  height: 25px;
+}
+#mobile-menu-items .w-social-room-toggler button {
+  min-width: 25px;
+  height: 25px;
+  background-image: url("images/ui/message.svg");
+}
+#mobile-menu-items li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  padding-top: 5px;
+}
+#mobile-menu-items li a {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  flex-grow: 1;
+}
+#mobile-menu-items li img {
+  max-height: 25px;
+  flex-grow: 1;
+}
+#mobile-menu-items li span {
+  font-size: 12px;
+  color: var(--base-color-text-primary);
+  text-transform: capitalize;
+  margin-top: 3px;
+}
+#mobile-menu-items #Search .casino_search-widget .modal-trigger-wrapper {
+  margin: 0;
+  height: 32px;
+}
+#mobile-menu-items #Search .casino_search-widget .modal-trigger-wrapper .search-button-field {
+  width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#mobile-menu-items #Search .casino_search-widget .modal-trigger-wrapper .search-button-field i {
+  font-size: 22px;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+}
+#mobile-menu-items #Search .casino_search-widget .modal-trigger-wrapper .search-button-field button {
+  font-size: 0;
+  padding: 0;
+  background: transparent;
+  z-index: 1;
+}
+.light-theme #mobile-menu-items li span {
+  font-weight: 500;
+}

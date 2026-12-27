@@ -1,0 +1,331 @@
+/* From theme-manager ufogame components/player/transactions/player-transactions.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#player-transaction-wrapper {
+  padding-top: unset !important;
+  background-color: transparent !important;
+  border-radius: var(--base-card-border-radius);
+  font-family: var(--base-font-family) !important;
+}
+#player-transaction-wrapper .data-grid-container .player-transaction-cell-amount {
+  position: absolute;
+  right: 0 !important;
+  margin-right: 1rem;
+}
+#player-transaction-wrapper .data-grid-container .player-transaction-cell-amount img {
+  margin-top: 0 !important;
+}
+#player-transaction-wrapper .data-grid-container.text-success {
+  color: var(--base-color-success) !important;
+}
+#player-transaction-wrapper .data-grid-container .text-warning {
+  color: var(--base-color-warning) !important;
+}
+#player-transaction-wrapper .data-grid-container.text-danger {
+  color: var(--base-color-error) !important;
+}
+#player-transaction-wrapper i.far.fa-copy:hover {
+  color: var(--base-color-primary) !important;
+}
+#player-transaction-wrapper i.fas.fa-eye:hover {
+  color: var(--base-color-primary) !important;
+}
+#player-transaction-wrapper .ag-root-wrapper {
+  --ag-border-color: transparent;
+}
+#player-transaction-wrapper > h1 {
+  padding: 0 0 10px 5px !important;
+  font-size: var(--base-font-size-xl) !important;
+  font-weight: var(--base-font-weight-bolder) !important;
+  color: var(--base-color-text-primary) !important;
+  text-transform: capitalize !important;
+  border-bottom: none !important;
+  margin-bottom: unset !important;
+}
+#player-transaction-wrapper > h1 i {
+  margin: 0 !important;
+}
+#player-transaction-wrapper section > menu ul li:hover {
+  background-color: var(--base-color-background-page);
+}
+#player-transaction-wrapper .player-transaction-side-menu {
+  background-color: var(--base-color-background-surface);
+  border-top-left-radius: var(--base-card-border-radius);
+  border-top-right-radius: var(--base-card-border-radius);
+  padding: 16px 20px 0 20px !important;
+}
+#player-transaction-wrapper .player-transaction-side-menu > section button {
+  height: var(--base-button-height) !important;
+  border-radius: var(--base-button-border-radius);
+  font-size: var(--base-font-size);
+  text-transform: capitalize;
+  color: var(--base-color-text-primary) !important;
+}
+#player-transaction-wrapper .player-transaction-side-menu > section button span,
+#player-transaction-wrapper .player-transaction-side-menu > section button i {
+  font-size: var(--base-font-size);
+  text-transform: capitalize;
+}
+#player-transaction-wrapper .player-transaction-side-menu > section button.active {
+  border: 1px solid var(--base-color-text-primary);
+}
+#player-transaction-wrapper .player-transaction-side-menu > section button.active span,
+#player-transaction-wrapper .player-transaction-side-menu > section button.active i {
+  color: var(--base-color-text-primary) !important;
+}
+#player-transaction-wrapper .player-transaction-side-menu > section menu {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-button-border-radius);
+}
+#player-transaction-wrapper .player-transaction-side-menu > section menu ul.base-select-list-item-wrapper li {
+  color: var(--base-color-text-primary) !important;
+}
+#player-transaction-wrapper .player-transaction-side-menu > section menu ._item-slot span,
+#player-transaction-wrapper .player-transaction-side-menu > section menu ._item-slot i {
+  font-size: var(--base-font-size);
+  text-transform: capitalize;
+}
+#player-transaction-wrapper .player-transaction-content {
+  background-color: var(--base-color-background-surface);
+  border-bottom-left-radius: var(--base-card-border-radius);
+  border-bottom-right-radius: var(--base-card-border-radius);
+  padding: 20px !important;
+}
+#player-transaction-wrapper .player-transaction-content .currency-filter {
+  padding: unset;
+}
+#player-transaction-wrapper .player-transaction-content > section #m-currency-filter button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  text-transform: capitalize;
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary) !important;
+  background-color: var(--base-color-background-layout);
+}
+#player-transaction-wrapper .player-transaction-content > section menu {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-button-border-radius);
+}
+#player-transaction-wrapper .player-transaction-content > section menu .back,
+#player-transaction-wrapper .player-transaction-content > section menu .search {
+  color: var(--base-color-text-primary) !important;
+}
+#player-transaction-wrapper .player-transaction-content > section menu ul li {
+  color: var(--base-color-text-primary) !important;
+  font-size: var(--base-font-size);
+  text-transform: capitalize;
+}
+#player-transaction-wrapper .m-transaction-card-pagination {
+  margin-top: 15px;
+  display: flex;
+}
+.light-theme #player-transaction-wrapper .player-transaction-side-menu {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-side-menu button.active {
+  background-color: var(--base-color-background-surface) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-side-menu button.bordered {
+  background-color: var(--base-color-background-page) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.light-theme #player-transaction-wrapper .player-transaction-content {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter button {
+  background-color: var(--base-color-background-page) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter .base-select-container button,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-reward .base-select-container button,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-bonus-history-filter-container .base-select-container button,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-date .base-select-container button {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter .base-select-container menu,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-reward .base-select-container menu,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-bonus-history-filter-container .base-select-container menu,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-date .base-select-container menu {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-reward .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-bonus-history-filter-container .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:hover,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-date .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:hover {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter .base-select-container menu .search,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-reward .base-select-container menu .search,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-bonus-history-filter-container .base-select-container menu .search,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-date .base-select-container menu .search {
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter .base-select-container menu .search input,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-reward .base-select-container menu .search input,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-bonus-history-filter-container .base-select-container menu .search input,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-date .base-select-container menu .search input {
+  background-color: var(--base-color-background-layout) !important;
+  color: var(--base-color-text-primary) !important;
+  padding: 0 8px !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .currency-filter .xmx-datepicker .xmx-input-wrapper .xmx-input,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-reward .xmx-datepicker .xmx-input-wrapper .xmx-input,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-bonus-history-filter-container .xmx-datepicker .xmx-input-wrapper .xmx-input,
+.light-theme #player-transaction-wrapper .player-transaction-content .player-transaction-others-filter-date .xmx-datepicker .xmx-input-wrapper .xmx-input {
+  background-color: var(--base-color-background-surface) !important;
+  font-size: var(--base-font-size) !important;
+  font-weight: 500 !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .data-grid-container .ag-ltr .ag-header {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #player-transaction-wrapper .player-transaction-content .data-grid-container .ag-paging-panel .ag-paging-page-summary-panel .ag-paging-button.ag-disabled {
+  color: var(--base-color-icon) !important;
+}
+@media (min-width: 768px) {
+  #player-transaction-wrapper {
+    max-width: var(--main-content-width);
+    margin: 0 auto 40px auto !important;
+  }
+  #player-transaction-wrapper .transaction-status.transaction-pending {
+    color: var(--base-color-secondary);
+  }
+  #player-transaction-wrapper .transaction-status.transaction-answered {
+    color: var(--base-color-secondary);
+  }
+  #player-transaction-wrapper .transaction-status.transaction-success {
+    color: var(--base-color-success);
+  }
+  #player-transaction-wrapper .transaction-status.transaction-paid {
+    color: var(--base-color-success);
+  }
+  #player-transaction-wrapper .transaction-status.transaction-confirmed {
+    color: var(--base-color-warning);
+  }
+  #player-transaction-wrapper .transaction-status.transaction-failed {
+    color: var(--base-color-error);
+  }
+  #player-transaction-wrapper .transaction-status.transaction-rejected {
+    color: var(--base-color-error);
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._type section button {
+    height: var(--base-button-height);
+    border-radius: var(--base-button-border-radius);
+    text-transform: capitalize;
+    font-size: var(--base-font-size);
+    color: var(--base-color-text-primary) !important;
+    background-color: var(--base-color-background-layout);
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._type section button ._placeholder-slot {
+    text-transform: capitalize;
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._type section button.active {
+    border: 1px solid var(--base-color-text-primary);
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._type section menu span {
+    text-transform: capitalize;
+    font-size: var(--base-font-size);
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._item section button {
+    height: var(--base-button-height);
+    border-radius: var(--base-button-border-radius);
+    text-transform: capitalize;
+    font-size: var(--base-font-size);
+    color: var(--base-color-text-primary) !important;
+    background-color: var(--base-color-background-layout);
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._item section button ._placeholder-slot {
+    text-transform: capitalize;
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._item section button.active {
+    border: 1px solid var(--base-color-text-primary);
+  }
+  #player-transaction-wrapper .player-transaction-content .currency-filter ._currency ._item section menu ._input input {
+    color: var(--base-color-text-primary) !important;
+    background-color: var(--base-color-background-surface);
+    border-radius: 4px;
+  }
+}
+@media (min-width: 768px) {
+  #player-transaction-wrapper .player-transaction-side-menu {
+    padding: 10px !important;
+  }
+  #player-transaction-wrapper .player-transaction-side-menu button {
+    border-radius: var(--base-button-border-radius);
+  }
+  #player-transaction-wrapper .player-transaction-side-menu button i,
+  #player-transaction-wrapper .player-transaction-side-menu button span {
+    color: var(--base-color-text-primary);
+    text-transform: capitalize !important;
+  }
+  #player-transaction-wrapper .player-transaction-side-menu button.active {
+    margin-left: unset !important;
+    transform: unset !important;
+    background-color: var(--base-color-background-panel) !important;
+  }
+  #player-transaction-wrapper .player-transaction-side-menu button.active i,
+  #player-transaction-wrapper .player-transaction-side-menu button.active span {
+    color: var(--base-color-text-primary) !important;
+  }
+  #player-transaction-wrapper .player-transaction-content {
+    padding: 10px !important;
+  }
+}
+@media (min-width: 1200px) {
+  #player-transaction-wrapper {
+    background-color: unset !important;
+    max-width: var(--main-content-width);
+    margin: 0 auto 40px auto !important;
+  }
+  #player-transaction-wrapper > h1 {
+    padding: unset !important;
+    border-bottom: unset !important;
+    margin-bottom: 10px !important;
+  }
+  #player-transaction-wrapper .player-transaction-side-menu {
+    border-radius: var(--base-card-border-radius);
+    background-color: var(--base-color-background-surface);
+  }
+  #player-transaction-wrapper .player-transaction-side-menu button {
+    margin: unset !important;
+  }
+  #player-transaction-wrapper .player-transaction-side-menu button.active {
+    padding: 8px 12px !important;
+  }
+  #player-transaction-wrapper .player-transaction-content {
+    border-radius: var(--base-card-border-radius);
+    background-color: var(--base-color-background-surface);
+    padding: 10px 20px !important;
+  }
+}
+.m-transaction-card-container {
+  font-family: var(--base-font-family) !important;
+}
+.m-transaction-card-container #m-transaction-card-list {
+  border: none !important;
+  color: var(--base-color-text-primary) !important;
+  font-weight: var(--base-font-weight-bold);
+}
+.m-transaction-card-container #m-transaction-card-list h1 {
+  color: var(--base-color-text-primary);
+}
+.m-transaction-card-container #m-transaction-card-list ._wrapper {
+  font-family: var(--base-font-family);
+  border: none !important;
+  border-radius: var(--base-border-radius);
+  margin-bottom: 8px;
+  border: 1px solid var(--base-color-background-panel) !important;
+  background: var(--base-color-background-surface) !important;
+}
+.m-transaction-card-container #m-transaction-card-list ._wrapper ._first-row span:last-child.Pending {
+  color: var(--base-color-text-primary);
+}
+.m-transaction-card-container #m-transaction-card-list ._wrapper ._first-row span:last-child.Confirmed, .m-transaction-card-container #m-transaction-card-list ._wrapper ._first-row span:last-child.Paid {
+  color: var(--base-color-success);
+}
+.m-transaction-card-container #m-transaction-card-list ._wrapper ._first-row span:last-child.Rejected, .m-transaction-card-container #m-transaction-card-list ._wrapper ._first-row span:last-child.Failed {
+  color: var(--base-color-error);
+}

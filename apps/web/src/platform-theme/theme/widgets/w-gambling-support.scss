@@ -1,0 +1,77 @@
+/* From theme-manager ufogame widgets/w-gambling-support.scss, brand-neutral. Generated: do not edit. */
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button, .article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.article-page .article-page-content .nm-widget {
+  flex: 1 0;
+  margin: 0;
+}
+.article-page .article-page-content .nm-widget .gambling-support-container {
+  padding: 20px 15px;
+  background: var(--base-color-background-surface);
+  border-top: var(--base-card-border);
+  border-radius: var(--base-border-radius);
+  text-align: justify;
+  overflow: hidden;
+  width: 100%;
+  animation: var(--base-animation-scale-fade-in) var(--base-animation-duration) var(--base-animation-ease-in-out);
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper h2 {
+  margin-bottom: 16px;
+  font-weight: var(--base-font-weight-bold);
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper p {
+  text-align: center !important;
+  margin: unset !important;
+  font-weight: var(--base-font-weight-bold);
+}
+.article-page .article-page-content .nm-widget .gambling-support-container .gambling-support-wrapper button {
+  width: 100%;
+  color: #000;
+  margin-top: 16px;
+  font-weight: 800;
+}
+.light-theme .article-page .article-page-content .nm-widget .gambling-support-container {
+  background: var(--base-color-background-layout);
+}

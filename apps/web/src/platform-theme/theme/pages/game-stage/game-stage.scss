@@ -1,0 +1,343 @@
+/* From theme-manager ufogame pages/game-stage/game-stage.scss, brand-neutral. Generated: do not edit. */
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button, #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+/**
+ * Breakpoints
+ */
+#gamestage_floor div .gamestage_breadcrumbs {
+  background-color: var(--base-color-background-surface);
+  width: 100%;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bolder);
+  color: white;
+  height: 40px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0;
+  padding: 15px;
+  border-top-left-radius: var(--base-border-radius);
+  border-top-right-radius: var(--base-border-radius);
+}
+#gamestage_floor div .gamestage_breadcrumbs .gamestage_breadcrumbs-exit:hover {
+  filter: brightness(85%);
+}
+#gamestage_floor div .gamestage_breadcrumbs .gamestage_breadcrumbs-exit i {
+  margin-right: 5px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container {
+  border-radius: 0 !important;
+  background-color: var(--base-color-background-layout);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container::before {
+  border-radius: 0 !important;
+  background-color: rgba(0, 0, 0, 0.7) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-image-bg {
+  border-radius: 0 !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container {
+  text-align: center;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--base-font-size-md);
+  border-radius: var(--base-card-border-radius);
+  backdrop-filter: blur(6px) brightness(0.9);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container span {
+  font-family: var(--base-font-family) !important;
+  font-weight: 500;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .balance-in-currency span {
+  font-weight: var(--base-font-weight-bold);
+  white-space: nowrap;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .balance-in-currency .gamestage-currency {
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-button-border-radius);
+  padding: 5px;
+  transition: 0.2s ease;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .balance-in-currency .gamestage-currency:active {
+  transform: translateY(1px);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .balance-in-currency .gamestage-currency:hover {
+  filter: brightness(0.85);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-border-radius) !important;
+  padding: 16px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #search input {
+  border: 2px solid var(--base-color-background-panel);
+  background-color: transparent;
+  font-family: var(--base-font-family);
+  letter-spacing: 0.05em;
+  padding: 10px 12px;
+  border-radius: 8px;
+  width: 100%;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #search i {
+  color: white;
+  opacity: 0.5;
+  margin-left: 8px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button {
+  display: flex;
+  align-items: center;
+  border-radius: var(--base-button-border-radius);
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  background-color: var(--base-color-background-panel);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button:not(:first-child) {
+  margin-top: 12px !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button:hover {
+  background-color: var(--base-color-background-chip);
+  transform: none !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button img {
+  margin: 0 12px 0 0 !important;
+  width: 20px;
+  height: 20px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button span {
+  font-weight: var(--base-font-weight-bold);
+  font-size: 14px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container {
+  margin: 25px 0 10px !important;
+  display: flex;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button {
+  color: black;
+  border: none !important;
+  border-radius: var(--base-border-radius);
+  font-size: var(--base-font-size);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button .fa-play {
+  margin-right: 8px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:hover {
+  transform: none !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:last-of-type {
+  color: white;
+  border: none;
+  box-shadow: none;
+  background: var(--base-color-background-chip) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:last-of-type .fa-play {
+  display: none;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:last-of-type:hover {
+  box-shadow: none !important;
+  border: none !important;
+  filter: brightness(0.8);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:last-of-type:hover {
+  filter: brightness(1.2);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-play-button-container button:last-of-type {
+  background: #464f50 !important;
+  color: #fff;
+  border: none;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-launch-new-window {
+  margin: 20px 0 0;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-launch-new-window span {
+  white-space: nowrap;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container {
+  background-color: var(--base-color-background-surface);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container {
+  width: 100%;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .stars {
+  margin-right: 0 !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .stars:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .fave {
+  margin-right: unset !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .fave i,
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .fave span {
+  color: var(--base-color-primary) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .fave:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .switch-to-real-play-container {
+  color: var(--base-color-text-primary);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .switch-to-real-play-container .switch input:disabled + .slider-checkbox:before {
+  background-color: var(--base-color-primary) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .switch-to-real-play-container .switch input:hover + .slider-checkbox:before {
+  background-color: var(--base-color-primary) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .left-controls-container .switch-to-real-play-container .switch input:checked + .slider-checkbox {
+  background-color: var(--base-color-primary) !important;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .right-controls-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .right-controls-container button {
+  margin-left: 10px;
+  color: var(--base-color-text-primary);
+}
+#gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .right-controls-container button:hover i {
+  color: var(--base-color-text-secondary) !important;
+}
+#gamestage_floor .casino_search-widget .modal-trigger-wrapper .search-button-field button {
+  background-color: var(--base-color-background-surface) !important;
+  border-radius: var(--base-button-border-radius) !important;
+}
+.light-theme #gamestage_floor div .gamestage_breadcrumbs {
+  color: black;
+  background-color: var(--base-color-background-panel);
+}
+.light-theme #gamestage_floor div .gamestage_breadcrumbs .gamestage_breadcrumbs-exit:hover {
+  color: rgba(0, 0, 0, 0.8);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container {
+  background-color: var(--base-color-background-panel);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container {
+  color: white;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-currency span,
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container .gamestage-currency i {
+  color: black;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-border-radius) !important;
+  padding: 16px;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #search input {
+  border: 2px solid var(--base-color-background-page);
+  background-color: transparent;
+  font-family: var(--base-font-family);
+  letter-spacing: 0.05em;
+  padding: 10px 12px;
+  border-radius: 8px;
+  width: 100%;
+  color: var(--base-color-text-primary);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #search i {
+  color: black;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button {
+  background-color: var(--base-color-background-chip);
+  transition: all 0.2s ease;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button span {
+  color: black;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-container .gamestage-center-info-container #game-currency-dropdown #currencies button:hover {
+  filter: brightness(90%);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .stars {
+  color: black;
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .stars:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .switch-to-real-play-container .switch input:disabled + .slider-checkbox:before {
+  background-color: var(--base-color-primary);
+}
+.light-theme #gamestage_floor div .gamestage-wrapper .gamestage-bottom-controls-container .switch-to-real-play-container .switch .slider-checkbox {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.light-theme #gamestage_floor .casino_search-widget .modal-trigger-wrapper .search-button-field button {
+  background-color: var(--base-color-background-panel) !important;
+}
+@media (min-width: 420px) {
+  #gamestage_floor div .gamestage-wrapper .gamestage-center-info-container .balance-in-currency .gamestage-currency {
+    width: 95px;
+    position: relative;
+  }
+  #gamestage_floor div .gamestage-wrapper .gamestage-center-info-container .balance-in-currency .gamestage-currency i {
+    position: absolute;
+    right: 10px;
+  }
+}
+@media (min-width: 768px) {
+  #gamestage_floor div .gamestage-wrapper .gamestage-center-info-container {
+    padding: 20px;
+  }
+}
+@media only screen and (max-width: 768px) and (orientation: portrait), only screen and (max-height: 768px) and (orientation: landscape) {
+  #gamestage_frame.fullscreen .gamestage-container {
+    height: calc(100% - 40px) !important;
+  }
+  #gamestage_frame:fullscreen .gamestage-container {
+    height: calc(100% - 40px) !important;
+  }
+}

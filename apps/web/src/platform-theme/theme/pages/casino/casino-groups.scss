@@ -1,0 +1,160 @@
+/* From theme-manager ufogame pages/casino/casino-groups.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#modernSkin #provider-game-list-page-casino-group .template-page-header-container {
+  background: var(--base-color-background-page-content) !important;
+  margin: -10px !important;
+  padding: var(--main-content-padding-lg) !important;
+  height: auto !important;
+  align-items: center;
+}
+#modernSkin #provider-game-list-page-casino-group .template-page-header-container .template-page-header {
+  justify-content: center;
+}
+#modernSkin #provider-game-list-page-casino-group .template-page-header-container .template-page-header h5 {
+  font-family: var(--base-font-family);
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size);
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page {
+  margin-top: var(--main-content-padding) !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .before-provider-game-list-casino-group {
+  position: relative;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .before-provider-game-list-casino-group a {
+  display: block;
+  height: var(--base-card-padding);
+  width: var(--base-card-padding);
+  position: absolute;
+  background-color: var(--base-color-background-chip);
+  background-image: url("images/ui/chevronDown.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  top: -36px;
+  transform: rotate(90deg);
+  border-radius: var(--base-button-border-radius);
+  animation: var(--base-animation) var(--base-animation-duration) var(--base-animation-ease-in-out);
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--base-gap);
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section {
+  width: 100% !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section button {
+  width: 100% !important;
+  position: relative;
+  border: 1px solid var(--base-color-background-chip);
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section button i {
+  position: absolute;
+  height: var(--base-card-padding);
+  width: var(--base-card-padding);
+  right: 6px;
+  top: 8px;
+  border-radius: var(--base-button-border-radius);
+  background-color: var(--base-color-background-chip);
+  transition: 0.3s transform;
+  background-image: url("images/ui/chevronDown.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section button i::before {
+  content: none;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-filter-provider section menu {
+  margin-top: 0;
+  top: 24vh !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-filter-provider section menu i {
+  display: none;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-filter-provider section menu ul {
+  max-height: 70vh !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-sort section menu {
+  right: 0%;
+  transform: translateX(0%);
+  top: 72vh !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-sort section menu i {
+  display: none;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-block-switch {
+  grid-column: 1/span 2;
+  gap: var(--base-gap);
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-load-more-container .load-more-counter span {
+  text-transform: capitalize;
+  font-size: var(--base-font-size);
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-load-more-container .load-more-btn {
+  color: var(--base-color-text-primary);
+  border: 2px solid var(--base-color-background-surface);
+  transition: all 0.2s ease-out;
+  background: transparent;
+  text-transform: capitalize;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size) !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-load-more-container .load-more-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+#modernSkin #provider-game-list-page-casino-group .template-list-page section .game-lobby-renderer {
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, var(--game-card-width));
+  justify-content: center;
+  animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-in-out);
+}
+@media (min-width: 768px) {
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-block-switch {
+    grid-column: auto;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 .game-lobby-filter-label,
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 .game-lobby-sort-label {
+    display: none;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section {
+    position: relative !important;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section menu {
+    position: absolute !important;
+    right: 0%;
+    transform: translateX(0%);
+    top: 40px !important;
+    bottom: unset !important;
+    margin-top: 8px !important;
+    min-width: 100% !important;
+  }
+}
+@media (min-width: 1024px) {
+  #modernSkin #provider-game-list-page-casino-group .template-page-header-container {
+    background: transparent !important;
+    max-width: 1220px;
+    margin: auto !important;
+    padding: var(--main-content-padding-lg) 16px 16px 32px !important;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-page-header-container .template-page-header {
+    justify-content: start;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .before-provider-game-list-casino-group a {
+    top: -46px;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .game-lobby-block-switch {
+    justify-content: end;
+    grid-column: 5;
+  }
+  #modernSkin #provider-game-list-page-casino-group .template-list-page .game-lobby-filter .my-2 section ul {
+    padding: 0 !important;
+  }
+}

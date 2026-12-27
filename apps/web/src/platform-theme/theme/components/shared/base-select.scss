@@ -1,0 +1,155 @@
+/* From theme-manager ufogame components/shared/base-select.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+section.base-select-container menu .mobile-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.base-select-container menu .mobile-header button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+section.base-select-container menu .mobile-header button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+section.base-select-container menu .mobile-header button:hover {
+  box-shadow: inset 0 0 0 10em rgba(255, 255, 255, 0.1);
+}
+body.light-theme section.base-select-container menu .mobile-header button:hover, section.base-select-container menu .mobile-header body.light-theme button:hover {
+  box-shadow: inset 0em 0em 0em 10em rgba(0, 0, 0, 0.1);
+}
+section.base-select-container > button {
+  height: var(--base-button-height) !important;
+  padding: var(--base-button-padding) !important;
+  border-radius: var(--base-button-border-radius) !important;
+  font-size: var(--base-font-size);
+  text-transform: capitalize !important;
+  color: var(--base-color-text-primary) !important;
+  background-color: var(--base-color-background-layout) !important;
+}
+section.base-select-container > button .placeholder-slot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+section.base-select-container > button .placeholder-slot img {
+  width: 20px;
+  object-fit: contain;
+}
+section.base-select-container menu {
+  background-color: var(--base-color-background-layout) !important;
+  border-radius: var(--base-button-border-radius);
+}
+section.base-select-container menu .search {
+  padding: var(--base-button-padding) !important;
+  padding-bottom: 0 !important;
+}
+section.base-select-container menu .search input {
+  width: 100% !important;
+  height: var(--base-input-height) !important;
+  background-color: var(--base-color-background-panel) !important;
+  color: var(--base-color-text-primary) !important;
+  border-radius: var(--base-input-border-radius) !important;
+  font-family: var(--base-font-family) !important;
+  font-size: var(--base-input-font-size) !important;
+}
+.light-theme section.base-select-container menu .search input {
+  background-color: var(--base-color-background-layout) !important;
+}
+section.base-select-container menu .mobile-header {
+  text-align: center;
+  height: var(--base-button-height);
+  margin-top: 10px;
+}
+section.base-select-container menu .mobile-header span {
+  flex-grow: 1;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+}
+section.base-select-container menu .mobile-header button {
+  position: absolute;
+  background-color: var(--base-color-background-surface);
+  color: var(--base-color-text-primary) !important;
+  top: 10px;
+  right: 10px;
+  height: var(--base-button-height);
+  width: var(--base-button-height);
+  font-size: var(--base-font-size-md) !important;
+}
+section.base-select-container menu ul {
+  padding: var(--base-button-padding) !important;
+}
+section.base-select-container menu ul > li {
+  border-radius: var(--base-button-border-radius);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: var(--base-button-padding);
+  height: var(--base-button-height) !important;
+  border-radius: var(--base-button-border-radius);
+  color: var(--base-color-text-primary) !important;
+}
+section.base-select-container menu ul > li:hover {
+  background-color: var(--base-color-background-layout) !important;
+}
+section.base-select-container menu ul > li img {
+  height: 20px;
+  width: 20px;
+  object-fit: contain;
+}
+section.base-select-container menu ul > li span {
+  font-size: var(--base-font-size);
+  text-transform: capitalize;
+}
+@media (max-width: 768px) {
+  section.base-select-container {
+    position: inherit !important;
+  }
+  section.base-select-container::before {
+    background-color: rgba(0, 0, 0, 0);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 1000;
+    transition: 0.9s background-color ease;
+    visibility: hidden;
+  }
+  section.base-select-container:has(button.active)::before {
+    content: "";
+    visibility: visible;
+    background-color: rgba(0, 0, 0, 0.6352941176);
+  }
+  section.base-select-container menu {
+    position: fixed !important;
+    top: auto !important;
+    bottom: 0;
+    left: 0;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 70vh !important;
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+  }
+  section.base-select-container menu .mobile-header {
+    display: flex !important;
+    align-items: center;
+  }
+  section.base-select-container menu .base-select-list-item-wrapper {
+    padding: 10px !important;
+    max-height: calc(70vh - 10px - var(--base-button-height) - var(--base-input-height) - var(--base-button-padding)) !important;
+  }
+  section.base-select-container menu .base-select-list-item-wrapper .base-select-list-item.selected {
+    background-color: var(--base-color-background-surface) !important;
+  }
+}
+@media (min-width: 768px) {
+  section.base-select-container menu ul li:hover {
+    background-color: var(--base-color-background-surface) !important;
+  }
+}

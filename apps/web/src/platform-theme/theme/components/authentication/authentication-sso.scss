@@ -1,0 +1,76 @@
+/* From theme-manager ufogame components/authentication/authentication-sso.scss, brand-neutral. Generated: do not edit. */
+.authentication-sso .authentication-sso-providers .authentication-sso-provider-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.authentication-sso .authentication-sso-providers .authentication-sso-provider-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.authentication-sso .authentication-sso-providers .authentication-sso-provider-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+/**
+ * Breakpoints
+ */
+.authentication-sso {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-padding);
+}
+.authentication-sso.authentication-sso-top {
+  margin-bottom: var(--base-card-padding);
+  order: 0;
+}
+.authentication-sso.authentication-sso-top .authentication-sso-title.top {
+  display: none;
+}
+.authentication-sso.authentication-sso-top .authentication-sso-title.bottom {
+  display: flex;
+}
+.authentication-sso.authentication-sso-bottom {
+  margin-top: 40px;
+  order: 2;
+}
+.authentication-sso.authentication-sso-bottom .authentication-sso-title.top {
+  display: flex;
+}
+.authentication-sso.authentication-sso-bottom .authentication-sso-title.bottom {
+  display: none;
+}
+.authentication-sso .authentication-sso-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-secondary);
+}
+.authentication-sso .authentication-sso-title::before, .authentication-sso .authentication-sso-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid var(--base-color-background-surface);
+  margin: 0 0.75em;
+}
+.authentication-sso .authentication-sso-providers {
+  display: flex;
+  gap: var(--base-gap);
+  justify-content: center;
+}
+.authentication-sso .authentication-sso-providers .authentication-sso-provider-button {
+  width: var(--base-button-height);
+  height: var(--base-button-height);
+  border-radius: var(--base-border-radius);
+  border: 1px solid var(--base-color-background-surface);
+}
+.authentication-sso .authentication-sso-providers .authentication-sso-provider-button i {
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-icon);
+}
+@media (min-width: 768px) {
+  .authentication-sso.authentication-sso-bottom {
+    margin-top: auto;
+  }
+}

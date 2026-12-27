@@ -1,0 +1,459 @@
+/* From theme-manager ufogame pages/responsible-gambling/responsible-gambling.scss, brand-neutral. Generated: do not edit. */
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button:hover, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn:hover,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button, .article-page .article-page-content .gambling-limits-wrapper .article-page-content-container body.light-theme button, body.light-theme .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper body.light-theme .add-btn,
+body.light-theme .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper body.light-theme .confirm-btn {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button:not(:disabled):hover, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn:not(:disabled):hover,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button:active, .article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn:active,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+/**
+ * Breakpoints
+ */
+.article-page {
+  position: relative;
+}
+.article-page:has(.page-modal-container.active) {
+  height: 80vh;
+  overflow: hidden;
+}
+.article-page.responsible-gambling-container .article-page-content .dropdown .dropdown-menu .dropdown-item:nth-of-type(3), .article-page.responsible-gambling-container .article-page-content .dropdown .dropdown-menu .dropdown-item:nth-of-type(4) {
+  display: none;
+}
+.article-page.responsible-gambling-container .article-page-content .article-page-content-menu-container .nm-widget ul .nav-item:nth-of-type(3), .article-page.responsible-gambling-container .article-page-content .article-page-content-menu-container .nm-widget ul .nav-item:nth-of-type(4) {
+  display: none;
+}
+.article-page .article-page-content .gambling-limits-wrapper {
+  display: flex;
+  gap: var(--base-gap);
+  flex-direction: column;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container {
+  flex: 2 0;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .article-page-content-heading:not(:first-of-type) {
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container p {
+  margin: 12px 0;
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container ul {
+  margin-left: 16px;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container ul li {
+  margin: 12px 0;
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  list-style-type: disc;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container button {
+  margin-top: 10px;
+  color: #000;
+  font-weight: 800;
+  width: 100%;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--base-border-radius);
+  background-color: var(--base-color-background-panel);
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards:not(:first-of-type) {
+  margin-top: 10px;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-img {
+  max-width: 60px;
+  padding: 0 18px;
+  width: 100%;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-img img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-details {
+  background-color: var(--base-color-background-surface);
+  padding: 10px;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-details h1 {
+  font-size: var(--base-font-size-md) !important;
+  margin-bottom: 6px !important;
+}
+.article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-details p {
+  font-size: var(--base-font-size-sm) !important;
+}
+.article-page .page-modal-container {
+  bottom: 0;
+  top: 60px;
+  background-color: var(--base-color-background-page);
+  align-items: center;
+  display: none;
+  justify-content: center;
+  left: 0;
+  position: fixed;
+  width: 100vw;
+  z-index: 9999 !important;
+  height: 100vh;
+  overflow: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  margin: 0;
+}
+.article-page .page-modal-container.active {
+  display: flex !important;
+  animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-out);
+}
+.article-page .page-modal-container .page-modal-overlay {
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  max-height: 100%;
+  z-index: 3;
+  background-color: var(--base-color-overlay);
+  transition: all 0.2s ease-in-out;
+}
+.article-page .page-modal-container .page-modal-wrapper {
+  border-radius: 0;
+  height: 100%;
+  max-width: 100%;
+  width: 100%;
+  overflow-y: auto;
+  z-index: 4;
+  position: relative;
+  background-color: var(--base-color-background-page);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-header {
+  background-color: var(--base-color-background-layout);
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  padding: 0 var(--base-card-padding);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-header button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--base-color-text-primary);
+  position: absolute;
+  top: 50%;
+  transform: translate(-5px, -50%);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-header button i {
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-header button i:hover {
+  opacity: 0.7;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-header h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-primary);
+  margin: 0;
+  text-align: center;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content {
+  padding: var(--base-card-padding);
+  background-color: var(--base-color-background-page);
+  border-radius: 0 0 var(--base-border-radius) var(--base-border-radius);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper {
+  margin-bottom: 20px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper label,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper label,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper label {
+  display: block;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  margin-bottom: 8px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper label .required,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper label .required,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper label .required {
+  color: var(--base-color-error);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper .form-select,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper .form-select,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper .form-select {
+  width: 100%;
+  height: var(--base-input-height);
+  padding: var(--base-input-padding);
+  appearance: none;
+  background-color: var(--base-input-background-color);
+  border: 1px solid var(--base-color-content-divider);
+  border-radius: var(--base-input-border-radius);
+  color: var(--base-color-text-primary);
+  font-size: var(--base-input-font-size);
+  transition: var(--base-transition);
+  background-image: url("images/ui/chevronDown.svg");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  padding-right: 36px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper .form-select:focus,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper .form-select:focus,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper .form-select:focus {
+  outline: none;
+  border-color: var(--base-color-primary);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper .input-wrapper,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper .input-wrapper,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper .input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper .input-wrapper .form-input,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper .input-wrapper .form-input,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper .input-wrapper .form-input {
+  width: 100%;
+  height: var(--base-input-height);
+  padding: var(--base-input-padding);
+  padding-right: 60px;
+  background-color: var(--base-input-background-color);
+  border: 1px solid var(--base-color-content-divider);
+  border-radius: var(--base-input-border-radius);
+  color: var(--base-color-text-primary);
+  font-size: var(--base-input-font-size);
+  transition: var(--base-transition);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper .input-wrapper .form-input:focus,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper .input-wrapper .form-input:focus,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper .input-wrapper .form-input:focus {
+  outline: none;
+  border-color: var(--base-color-primary);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .type-wrapper .input-wrapper .currency-badge,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .amount-wrapper .input-wrapper .currency-badge,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .period-wrapper .input-wrapper .currency-badge {
+  position: absolute;
+  right: 12px;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  pointer-events: none;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper {
+  display: flex;
+  gap: var(--base-gap);
+  margin-top: 24px;
+  flex-direction: column;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper button {
+  cursor: pointer;
+  transition: var(--base-transition);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn {
+  color: #000;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .add-btn:hover,
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .confirm-btn:hover {
+  opacity: 0.9;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .cancel-btn {
+  background-color: var(--base-color-background-panel);
+  color: var(--base-color-text-primary);
+  height: var(--base-button-height);
+  padding: var(--base-button-padding);
+  border-radius: var(--base-button-border-radius);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-button-font-weight);
+  flex: 1;
+  height: var(--base-button-height);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .btn-wrapper .cancel-btn:hover {
+  background-color: var(--base-color-background-chip);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .break-period-section {
+  margin-bottom: 20px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .break-period-section .section-label {
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight);
+  color: var(--base-color-text-secondary);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .break-period-section .period-display {
+  background-color: rgb(from rgb(0, 0, 0) r g b/0.2);
+  border: 1px solid var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  padding: 12px 16px;
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .info-text-section {
+  margin-bottom: 24px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .info-text-section p {
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size-sm);
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section {
+  margin-bottom: 24px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-heading {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  margin: 0 0 16px 0;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: rgb(from rgb(0, 0, 0) r g b/0.2);
+  padding: var(--base-padding);
+  border-radius: var(--base-border-radius);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .checkbox-wrapper {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .checkbox-wrapper .custom-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #4a4a4a;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .checkbox-wrapper .custom-checkbox:checked {
+  background-color: var(--base-color-primary);
+  border-color: var(--base-color-primary);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .checkbox-wrapper .custom-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  width: 5px;
+  height: 10px;
+  border: solid #000;
+  border-width: 0 2px 2px 0;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .checkbox-wrapper .custom-checkbox:hover {
+  border-color: var(--base-color-primary);
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .checkbox-wrapper .checkbox-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+.article-page .page-modal-container .page-modal-wrapper .page-modal-content .terms-section .terms-list .term-item .term-text {
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size-sm);
+  line-height: 1.5;
+  cursor: pointer;
+  user-select: none;
+  flex: 1;
+}
+@media (min-width: 768px) {
+  .article-page:has(.page-modal-container.active) {
+    height: auto !important;
+  }
+  .article-page .page-modal-container {
+    background-color: rgb(from rgb(0, 0, 0) r g b/0.67);
+    top: 0;
+  }
+  .article-page .page-modal-container .page-modal-wrapper {
+    width: 400px !important;
+    height: auto;
+    border-radius: var(--base-border-radius);
+  }
+  .article-page .page-modal-container .page-modal-wrapper .page-modal-header {
+    border-radius: var(--base-border-radius) var(--base-border-radius) 0 0;
+  }
+}
+@media (min-width: 1024px) {
+  .article-page .article-page-content .gambling-limits-wrapper {
+    flex-direction: row;
+  }
+  .article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-details h1 {
+    font-size: var(--base-font-size-lg) !important;
+  }
+  .article-page .article-page-content .gambling-limits-wrapper .article-page-content-container .self-exclusion-cards .self-exclusion-details p {
+    font-size: var(--base-font-size-md) !important;
+  }
+  body:has(.page-modal-container.active) #app_footer {
+    z-index: -1 !important;
+  }
+  body:has(.page-modal-container.active) #app_left_navigation.menu-nav {
+    z-index: -1 !important;
+  }
+  body:has(.page-modal-container.active) .header-section {
+    z-index: -1 !important;
+  }
+}

@@ -1,0 +1,103 @@
+/* From theme-manager ufogame components/global-settings/global-settings-account-info/global-settings-account-info-connections.scss, brand-neutral. Generated: do not edit. */
+.global-settings-account-connections-container .sso-panel .sso-action .disconnect-btn, .global-settings-account-connections-container .sso-panel .sso-action .connect-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-account-connections-container .sso-panel .sso-action .disconnect-btn, .global-settings-account-connections-container .sso-panel .sso-action .connect-btn {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-account-connections-container .sso-panel .sso-action .disconnect-btn:hover, .global-settings-account-connections-container .sso-panel .sso-action .connect-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-account-connections-container .sso-panel .sso-action .connect-btn {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-account-connections-container .sso-panel .sso-action .connect-btn, .global-settings-account-connections-container .sso-panel .sso-action body.light-theme .connect-btn {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-account-connections-container .sso-panel .sso-action .connect-btn:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-account-connections-container .sso-panel .sso-action .connect-btn:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-account-connections-container .spinner-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.global-settings-account-connections-container .spinner-wrapper i {
+  font-size: var(--base-font-size-xxl);
+}
+.global-settings-account-connections-container .sso-panel {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 16px 0;
+}
+.global-settings-account-connections-container .sso-panel:not(:last-child) {
+  border-bottom: 1px solid var(--global-settings-border-color);
+}
+.global-settings-account-connections-container .sso-panel .sso-icon {
+  width: 40px;
+  flex-shrink: 0;
+  padding: 3px;
+}
+.global-settings-account-connections-container .sso-panel .sso-icon i {
+  font-size: var(--base-font-size-xl);
+  color: var(--base-color-text-secondary);
+}
+.global-settings-account-connections-container .sso-panel .sso-details {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.global-settings-account-connections-container .sso-panel .sso-details span:first-child {
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bolder);
+}
+.global-settings-account-connections-container .sso-panel .sso-details span.status {
+  color: var(--base-color-text-secondary);
+}
+.global-settings-account-connections-container .sso-panel .sso-user-data {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  flex-grow: 1;
+  color: var(--base-color-text-secondary);
+}
+.global-settings-account-connections-container .sso-panel .sso-user-data .check-mark {
+  display: flex;
+  align-items: center;
+  margin-right: 6px;
+  color: var(--base-color-primary);
+  font-size: var(--base-font-size-lg);
+}
+.global-settings-account-connections-container .sso-panel .sso-action button {
+  width: 96px;
+  font-weight: var(--base-font-weight-bolder);
+}
+.global-settings-account-connections-container .sso-panel .sso-action .connect-btn {
+  color: black;
+}
+.global-settings-account-connections-container .sso-panel .sso-action .disconnect-btn {
+  background-color: var(--base-color-background-panel);
+  color: var(--base-color-text-primary);
+}

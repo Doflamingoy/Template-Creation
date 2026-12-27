@@ -1,0 +1,18 @@
+/* From theme-manager ufogame widgets/w-game-slider.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.w-game-slider {
+  padding: 0 0 16px;
+  margin-bottom: 16px;
+}
+.w-game-slider .game-slider-container .game-slider-games {
+  grid-auto-columns: calc((100% - var(--base-gap) * (var(--game-list-items-per-row) - 1)) / var(--game-list-items-per-row)) !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+.w-game-slider .game-slider-container .game-slider-games > * {
+  animation: var(--base-animation) var(--base-animation-duration) var(--base-animation-ease-in-out);
+}

@@ -1,0 +1,24 @@
+/* From theme-manager ufogame components/game-lobby/game-card.scss, brand-neutral. Generated: do not edit. */
+.game-card-container img {
+  object-fit: contain;
+}
+.game-card-container .game-card-players {
+  color: #fff !important;
+}
+.game-card-container .game-card-players i {
+  color: #fff !important;
+}
+.game-card-container .game-card-overlay .game-card-link {
+  background-image: none;
+  background-position: center;
+  background-size: 80px;
+  background-repeat: no-repeat;
+  font-size: 0;
+  width: 100%;
+}
+.game-card-container .game-card-overlay:not(.game-card-restricted):hover {
+  transition: opacity 0.2s ease-in-out;
+}
+.game-card-container .game-card-overlay span {
+  color: #fff !important;
+}

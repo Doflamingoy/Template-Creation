@@ -1,0 +1,106 @@
+/* From theme-manager ufogame components/two-factor-authentication/mfa-grace-banner.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.mfa-grace-banner .mfa-grace-banner-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mfa-grace-banner .mfa-grace-banner-link {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.mfa-grace-banner .mfa-grace-banner-link:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.mfa-grace-banner .mfa-grace-banner-link {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .mfa-grace-banner .mfa-grace-banner-link, .mfa-grace-banner body.light-theme .mfa-grace-banner-link {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.mfa-grace-banner .mfa-grace-banner-link:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.mfa-grace-banner .mfa-grace-banner-link:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.mfa-grace-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  gap: var(--base-gap);
+  padding: 10px 20px;
+  background: var(--base-color-background-surface);
+  border-bottom: 2px solid var(--base-color-primary);
+}
+.mfa-grace-banner .mfa-grace-banner-text {
+  flex: 1;
+  margin: 0;
+  font-size: 12px;
+  color: var(--base-color-text-primary);
+  line-height: 1.4;
+}
+@media (min-width: 768px) {
+  .mfa-grace-banner .mfa-grace-banner-text {
+    font-size: var(--base-font-size-regular);
+  }
+}
+.mfa-grace-banner .mfa-grace-banner-link {
+  flex-shrink: 0;
+  width: 100px;
+  padding: 0 var(--base-button-padding) !important;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size) !important;
+  color: black;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.app-root:has(.mfa-grace-banner) main.content-wrapper > .header-section {
+  top: 60px !important;
+}
+@media (min-width: 768px) {
+  .app-root:has(.mfa-grace-banner) main.content-wrapper > .header-section {
+    top: unset !important;
+  }
+}
+.app-root:has(.mfa-grace-banner) main.content-wrapper::before {
+  top: 60px !important;
+}
+@media (min-width: 768px) {
+  .app-root:has(.mfa-grace-banner) main.content-wrapper::before {
+    top: unset !important;
+  }
+}
+.app-root:has(.mfa-grace-banner) main.content-wrapper > .home-page-content {
+  margin-top: calc(var(--main-header-height) + 55px) !important;
+}
+@media (min-width: 768px) {
+  .app-root:has(.mfa-grace-banner) main.content-wrapper > .home-page-content {
+    margin-top: var(--main-header-height) !important;
+  }
+}
+@media (min-width: 768px) {
+  .app-root:has(.mfa-grace-banner) main.content-wrapper {
+    padding-top: 55px !important;
+  }
+}

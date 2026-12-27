@@ -1,0 +1,122 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-bet-history.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-bet-history-container {
+  border-radius: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface);
+  padding: 8px 20px 20px 20px;
+  gap: 4px;
+}
+.player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item .page-link {
+  color: var(--base-color-text-primary) !important;
+}
+.player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(6), .player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(7) {
+  display: none !important;
+}
+.player-wallet-bet-history-container .m-base-table-content-body tr {
+  background: transparent !important;
+}
+.player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container {
+  border: 1px solid var(--base-color-background-panel);
+  border-radius: var(--base-border-radius);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+.player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  gap: 0px;
+  margin-bottom: 10px;
+}
+.player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row .player-wallet-bet-history-mobile-table-header {
+  width: 80px;
+  font-family: var(--base-font-family);
+  font-size: 13.67px;
+  font-weight: 600;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row .player-wallet-bet-history-mobile-table-item {
+  font-family: var(--base-font-family);
+  font-size: 13.67px;
+  letter-spacing: 0px;
+}
+.player-wallet-bet-history-container .player-wallet-table-cell-amount {
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-bet-history-container .data-grid-container .ag-layout-auto-height .ag-center-cols-clipper .ag-row-position-absolute .ag-cell-normal-height .player-wallet-table-cell-amount {
+  display: flex;
+  gap: 4px;
+  flex-direction: row-reverse;
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-bet-history-container .data-grid-container .ag-layout-auto-height .ag-center-cols-clipper .ag-row-position-absolute .ag-cell-normal-height .player-wallet-table-cell-amount img {
+  width: 16px;
+  height: 16px;
+}
+.player-wallet-bet-history-container .m-base-table-content-body .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row .player-wallet-table-cell-amount {
+  display: flex;
+  gap: 4px;
+  flex-direction: row-reverse;
+  font-weight: var(--base-font-weight-bold);
+}
+.player-wallet-bet-history-container .m-base-table-content-body .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row .player-wallet-table-cell-amount img {
+  width: 16px;
+  height: 16px;
+}
+.player-wallet-bet-history-filter-select .currency-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.player-wallet-bet-history-filter-select .currency-display span.crypto-full-name {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight);
+}
+@media (min-width: 420px) {
+  .player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(6), .player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-pagination-container .VuePagination .VuePagination__pagination .page-item:nth-child(7) {
+    display: block !important;
+  }
+}
+@media (min-width: 768px) {
+  .player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row {
+    display: flex;
+    flex-direction: row !important;
+    gap: 10px !important;
+  }
+  .player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row .player-wallet-bet-history-mobile-table-header {
+    text-align: right !important;
+    width: 50px !important;
+  }
+  .player-wallet-bet-history-container .player-wallet-bet-history-mobile-table-container .player-wallet-bet-history-mobile-table-row .player-wallet-bet-history-mobile-table-header {
+    width: 80px !important;
+  }
+}
+@media (min-width: 1024px) {
+  .player-wallet-bet-history-filter-container {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .player-wallet-bet-history-filter-container .date-range-wrapper,
+  .player-wallet-bet-history-filter-container .player-wallet-bet-history-filter-select {
+    display: flex;
+    width: 32% !important;
+  }
+  .transaction-cell-bill-label {
+    display: block;
+    white-space: nowrap;
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    height: auto;
+  }
+}

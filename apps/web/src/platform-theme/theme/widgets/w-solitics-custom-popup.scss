@@ -1,0 +1,127 @@
+/* From theme-manager ufogame widgets/w-solitics-custom-popup.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.w-solitics-custom-popup {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+}
+.w-solitics-custom-popup button.w-solitics-custom-popup-button {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+  overflow: hidden;
+  gap: 4px;
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  color: black;
+  width: 40px;
+  height: var(--base-button-height);
+  padding: 0;
+  border: none;
+  border-radius: var(--base-button-border-radius);
+  cursor: pointer;
+  transition: all 0.2s linear;
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  line-height: 1;
+}
+.w-solitics-custom-popup button.w-solitics-custom-popup-button:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 500%;
+  animation: animStar 10s linear infinite;
+  background-image: radial-gradient(#000000 2px, transparent 1%);
+  background-size: 50px 50px;
+  opacity: 0.5;
+}
+.w-solitics-custom-popup button.w-solitics-custom-popup-button:after {
+  content: "";
+  position: absolute;
+  top: -10rem;
+  left: -60rem;
+  width: 100rem;
+  height: 100rem;
+  animation: animStarRotate 90s linear infinite;
+  background-image: radial-gradient(#000000 1px, transparent 1%);
+  background-size: 50px 50px;
+}
+.w-solitics-custom-popup button.w-solitics-custom-popup-button:hover, .w-solitics-custom-popup button.w-solitics-custom-popup-button.is-active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+}
+.w-solitics-custom-popup button.w-solitics-custom-popup-button span {
+  display: none;
+  line-height: 1;
+}
+.w-solitics-custom-popup button.w-solitics-custom-popup-button .w-solitics-custom-popup-button-image {
+  display: inline-flex;
+  vertical-align: middle;
+  height: 1.5em;
+  width: 1.5em;
+  background-color: currentColor;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-position: center;
+}
+@media (min-width: 768px) {
+  .w-solitics-custom-popup button.w-solitics-custom-popup-button {
+    width: auto;
+    height: auto;
+    padding: var(--base-button-padding);
+  }
+  .w-solitics-custom-popup button.w-solitics-custom-popup-button span {
+    display: inline;
+  }
+}
+.w-solitics-custom-popup-content {
+  position: fixed;
+  z-index: 99999;
+  top: var(--main-header-height);
+  left: 0;
+  right: 0;
+  width: 100vw;
+  height: calc(100vh - var(--main-header-height));
+  border-radius: 0;
+  overflow: hidden;
+}
+.w-solitics-custom-popup-content-wrapper {
+  height: 100%;
+}
+@media (min-width: 768px) {
+  .w-solitics-custom-popup .w-solitics-custom-popup-content {
+    margin-top: 12px;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    min-width: 300px;
+    min-height: 400px;
+    height: 600px;
+    border-radius: var(--base-button-border-radius);
+  }
+}
+@keyframes animStar {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10rem);
+  }
+}
+@keyframes animStarRotate {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0);
+  }
+}

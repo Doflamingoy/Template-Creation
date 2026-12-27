@@ -1,0 +1,349 @@
+/* From theme-manager ufogame pages/bank/bank-account.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button:hover, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container body.light-theme button, body.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button:not(:disabled):hover, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button:active, #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+#player-bankaccounts-wrapper {
+  padding: 0 !important;
+}
+#player-bankaccounts-wrapper .page-title {
+  padding: 0 0 10px 5px !important;
+  margin-bottom: 0 !important;
+  font-size: var(--base-font-size-xl) !important;
+  font-weight: var(--base-font-weight-bold) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container {
+  padding: 8px 10px 20px;
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-card-border-radius);
+  gap: 20px;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button i,
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button span {
+  color: var(--base-color-text-secondary) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button.active i,
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button.active span {
+  color: var(--base-color-text-primary) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button.active::before {
+  background-color: var(--base-color-background-page) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container button {
+  background-color: var(--base-color-background-layout);
+  color: var(--base-color-text-primary);
+  border-radius: var(--base-button-border-radius);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container button.active {
+  border: 1px solid white;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container menu {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-border-radius);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container menu .base-select-list-item-wrapper .base-select-list-item {
+  text-transform: none !important;
+  color: var(--base-color-text-primary);
+  width: inherit;
+  height: auto;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:hover {
+  background-color: var(--base-color-background-page);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:first-of-type {
+  border-top-left-radius: var(--base-border-radius);
+  border-top-right-radius: var(--base-border-radius);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container menu .base-select-list-item-wrapper .base-select-list-item:last-of-type {
+  border-bottom-left-radius: var(--base-border-radius);
+  border-bottom-right-radius: var(--base-border-radius);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content {
+  padding: 0 !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr:first-child {
+  background-color: var(--base-color-background-layout);
+  border-top-left-radius: var(--base-border-radius);
+  border-top-right-radius: var(--base-border-radius);
+  display: flex;
+  justify-content: space-around;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr:nth-child(even) {
+  background-color: rgba(65, 65, 65, 0.5);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr:nth-child(even):hover {
+  background-color: rgba(65, 65, 65, 0.7);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr:hover {
+  background-color: rgba(65, 65, 65, 0.7);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive::-webkit-scrollbar {
+  height: var(--base-scrollbar-width);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive::-webkit-scrollbar-thumb {
+  background-color: var(--base-color-background-chip);
+  border-radius: var(--base-scrollbar-thumb-border-radius);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .no-data-text {
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container {
+  margin-top: 1rem !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .register-account-btn-container button {
+  color: black;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bolder);
+  width: 100%;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:first-of-type {
+  padding: 10px 15px;
+  background-color: var(--base-color-background-surface);
+  position: relative;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) {
+  background-color: var(--base-color-background-layout) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container {
+  padding: 0;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern .close-icon-overlay {
+  display: none;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form {
+  padding: 30px 15px;
+  min-height: 420px;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .form-title {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  margin: 0;
+  white-space: nowrap;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field {
+  width: 100%;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field label {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field input {
+  border: 1px solid rgba(228, 234, 240, 0.1019607843);
+  background-color: transparent !important;
+  color: var(--base-color-text-primary);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field button.active {
+  border: 1px solid white;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field .bank-account-select menu .search input {
+  background-color: var(--base-color-background-panel) !important;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container {
+  margin: 15px auto 0;
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .wallet-action-container button {
+  padding: 0 20px;
+  color: black;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size);
+}
+#player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body .custom-modal-section .icon-container .close-icon {
+  position: absolute;
+  cursor: pointer;
+  top: var(--icon-position-y);
+  right: var(--icon-position-x);
+  z-index: 5;
+  font-size: 20px;
+  transform: translate(-50%, -50%);
+}
+.light-theme #player-bankaccounts-wrapper .page-title {
+  color: black !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container {
+  background-color: var(--base-color-background-layout);
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button.active::before {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container button {
+  border: 1px solid rgba(65, 65, 65, 0.7);
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr {
+  background-color: var(--base-color-background-page);
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive::-webkit-scrollbar-thumb {
+  background-color: var(--base-color-text-secondary);
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .input-field button,
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .input-field input {
+  border: 1px solid rgba(65, 65, 65, 0.7) !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-body .custom-modal-header .icon-container .close-icon:hover {
+  color: var(--base-color-icon) !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field .bank-account-select menu .search input {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-body .custom-modal-section:nth-of-type(2) .bank-register-modal-container .mgate-bank-account-registration-modern form .col-sm-12 .input-field .bank-account-select menu .search i {
+  color: #000000 !important;
+}
+@media (min-width: 420px) {
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container button {
+    width: auto !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu .base-select-container button ._placeholder-slot {
+    margin-right: var(--base-padding);
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .register-account-btn-container button {
+    width: auto !important;
+  }
+}
+@media only screen and (max-width: 1200px) {
+  #player-bankaccounts-wrapper .player-bankaccounts-side-menu {
+    padding: 5px 0 0 !important;
+  }
+}
+@media (min-width: 768px) {
+  #player-bankaccounts-wrapper {
+    max-width: var(--main-content-width);
+    margin: 0 auto 40px auto !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content {
+    flex-grow: 1;
+    width: unset !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr {
+    margin-bottom: unset !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .table-responsive tr .send-to-details-icon {
+    margin-left: 4px;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .no-data-text {
+    position: unset !important;
+    transform: none !important;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper .custom-modal-container .custom-modal-body {
+    width: 400px !important;
+    min-height: 475px;
+  }
+}
+@media (min-width: 1200px) {
+  #player-bankaccounts-wrapper .flex-item-container {
+    background-color: transparent !important;
+    padding: 0 !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu {
+    background-color: var(--base-color-background-surface) !important;
+    padding: var(--main-content-padding) !important;
+    border-radius: var(--base-card-border-radius) !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button {
+    border-radius: var(--base-border-radius) !important;
+    background: transparent;
+    position: relative;
+    overflow: hidden;
+    color: var(--base-color-text-primary) !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button::before {
+    color: var(--base-color-text-secondary);
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: transparent;
+    border-radius: inherit;
+    z-index: 0;
+    transition: background-color 0.2s ease;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button.active .fa-caret-right {
+    z-index: 2 !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button.active::before {
+    background-color: var(--base-color-background-panel) !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button div {
+    margin-right: 10px;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button div span,
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button div i {
+    position: relative;
+    z-index: 1;
+    font-weight: var(--base-font-weight-bold);
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-side-menu button div i {
+    width: unset !important;
+    margin-right: 12px;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content {
+    background-color: var(--base-color-background-surface) !important;
+    padding: 8px 5px 20px !important;
+    border-radius: var(--base-card-border-radius) !important;
+  }
+  #player-bankaccounts-wrapper .flex-item-container .player-bankaccounts-content .mgate-bank-accounts-modern-wrapper {
+    padding: 10px 20px 20px;
+  }
+}

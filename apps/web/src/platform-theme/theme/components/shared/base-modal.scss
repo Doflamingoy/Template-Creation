@@ -1,0 +1,296 @@
+/* From theme-manager ufogame components/shared/base-modal.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button, .custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.custom-modal-container {
+  height: 100% !important;
+}
+.custom-modal-container .custom-modal-header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  padding: 0 var(--base-card-padding);
+}
+.custom-modal-container .custom-modal-header .icon-container {
+  position: absolute !important;
+  top: 8px;
+  right: 10px !important;
+}
+.custom-modal-container .custom-modal-body {
+  background-color: var(--base-color-background-page) !important;
+}
+.custom-modal-container .custom-modal-body .custom-modal-header {
+  display: flex;
+  align-items: center;
+  background: var(--base-color-background-panel);
+}
+.custom-modal-container .custom-modal-body .custom-modal-header .icon-container {
+  position: relative;
+  top: unset;
+  right: unset;
+  display: flex;
+  align-items: center;
+  width: unset;
+}
+.custom-modal-container .custom-modal-body .custom-modal-header .icon-container span {
+  width: 100%;
+}
+.custom-modal-container .custom-modal-body .custom-modal-header .icon-container span span {
+  color: var(--base-color-text-primary) !important;
+  font-weight: var(--base-font-weight-bold);
+  justify-content: center;
+}
+.custom-modal-container .custom-modal-body .custom-modal-header .icon-container span span i {
+  display: none;
+}
+.custom-modal-container .custom-modal-body .custom-modal-header .icon-container i {
+  position: unset;
+  transform: none;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content {
+  flex-direction: column-reverse !important;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container {
+  background: var(--base-color-background-panel);
+  border-radius: 16px 16px 4px 4px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  position: relative;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .text-white {
+  grid-column: 1/-1;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .text-white.mb-1 {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .mb-3 {
+  text-wrap: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .mb-3 i {
+  position: absolute;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .mb-3 i.fa-link {
+  right: 15px;
+  top: 15px;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .mb-3 i.fa-copy {
+  top: 15px;
+  right: 36px;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .mb-1,
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content > .flex-item-container .mb-2 {
+  display: flex;
+  align-items: center;
+  font-size: var(--base-font-size-sm);
+  text-wrap: nowrap;
+  margin-bottom: 0.5rem;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 {
+  background: var(--base-color-background-panel);
+  border-radius: 4px 4px 16px 16px;
+  padding: 16px 24px;
+  border-bottom: 2px var(--base-color-text-secondary) dashed;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4::before {
+  content: " ";
+  background: radial-gradient(50% 128.57% at 50% -36.61%, #39ad4a 0%, rgba(57, 173, 74, 0.52) 25.67%, rgba(10, 35, 14, 0) 100%);
+  width: calc(100% + 24px);
+  height: 30%;
+  top: 0;
+  left: -12px;
+  position: absolute;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1:first-child {
+  grid-column: 1/-1;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1:first-child .card-container .flex-item-container span {
+  font-size: var(--base-font-size-lg);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1:first-child .card-container .flex-item-container span:last-of-type {
+  flex-direction: row-reverse;
+  color: var(--base-color-primary);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1:not(:first-child) {
+  background: var(--base-color-content-divider);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1:nth-child(2) {
+  border-radius: var(--base-card-border-radius) 0 0 var(--base-card-border-radius);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1:nth-child(3) {
+  border-radius: 0 var(--base-card-border-radius) var(--base-card-border-radius) 0;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1 .card-container {
+  border: none;
+  box-shadow: none;
+  height: fit-content;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1 .card-container .flex-item-container {
+  justify-content: center !important;
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1 .card-container .flex-item-container span {
+  font-size: var(--base-font-size-sm);
+}
+.custom-modal-container .custom-modal-body .custom-modal-content .bet-details-content .w-100.px-4 .row .px-1 .card-container .flex-item-container span:last-of-type {
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+}
+.custom-modal-container .custom-modal-body .custom-modal-action .flex-item-container button {
+  color: #000;
+}
+.custom-modal-container .custom-modal-content {
+  padding: var(--base-card-padding);
+}
+.custom-modal-container .modal-loader {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  background: var(--base-color-background-layout) !important;
+  z-index: 99;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--base-border-radius) !important;
+  overflow: hidden;
+  -moz-animation: turn-on 300ms ease-out;
+  -o-animation: turn-on 300ms ease-out;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder {
+  border: 5px solid var(--base-color-background-chip) !important;
+  width: fit-content;
+  height: fit-content;
+  padding: var(--base-button-padding) !important;
+  border-radius: 50px;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader {
+  height: 35px;
+  width: 160px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 50px;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader .rectContainer {
+  height: 70px;
+  width: fit-content;
+  display: flex;
+  position: absolute;
+  top: -50%;
+  right: 0;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-name: move-right;
+  animation-timing-function: linear;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader .rectContainer .rect {
+  height: 100%;
+  width: 50px;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader .rectContainer .rect.rect1 {
+  background: var(--base-color-primary) !important;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader .rectContainer .rect.rect2 {
+  background: var(--base-color-secondary) !important;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader .rectContainer .rect.rect3 {
+  background: var(--base-color-primary) !important;
+}
+.custom-modal-container .modal-loader .componentLoaderBorder .componentLoader .rectContainer .rect.rect4 {
+  background: var(--base-color-secondary) !important;
+}
+@keyframes move-right {
+  0% {
+    right: 0px;
+  }
+  100% {
+    right: -200px;
+  }
+}
+@keyframes turn-on {
+  0% {
+    height: 2px;
+    width: 1%;
+  }
+  50% {
+    height: 100px;
+  }
+  100% {
+    height: 100%;
+    width: 100%;
+  }
+}
+.custom-modal-container.system-modal .custom-modal-header {
+  background-color: var(--base-color-background-layout);
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  position: relative;
+}
+.custom-modal-container.system-modal .custom-modal-header p {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+@media only screen and (max-width: 576px) {
+  .custom-modal-container .custom-modal-body {
+    width: 100% !important;
+  }
+}
+@media (min-width: 768px) {
+  .custom-modal-container.system-modal .custom-modal-body {
+    width: 400px !important;
+    min-height: 475px;
+  }
+  .custom-modal-container .custom-modal-body {
+    max-height: calc(100% - var(--base-card-padding) * 2) !important;
+    max-width: calc(100% - var(--base-card-padding) * 2) !important;
+    border-radius: var(--base-card-border-radius) !important;
+  }
+}

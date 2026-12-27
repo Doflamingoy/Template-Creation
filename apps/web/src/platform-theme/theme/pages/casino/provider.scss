@@ -1,0 +1,58 @@
+/* From theme-manager ufogame pages/casino/provider.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#game-providers-page .template-page-header-container {
+  display: none !important;
+}
+#game-providers-page .template-list-page .casino_search-widget .modal-trigger-wrapper .search-button-field {
+  width: 100%;
+  border: 1px solid var(--base-color-background-chip);
+  border-radius: var(--base-border-radius) !important;
+}
+#game-providers-page .template-list-page .casino_search-widget .modal-trigger-wrapper .search-button-field i {
+  color: var(--base-color-text-secondary) !important;
+}
+#game-providers-page .template-list-page .casino_search-widget .modal-trigger-wrapper .search-button-field:hover {
+  transform: none;
+}
+#game-providers-page .template-list-page .casino_search-widget .modal-trigger-wrapper button {
+  background: var(--base-color-background-page) !important;
+  border-radius: var(--base-border-radius) !important;
+  color: var(--base-color-text-secondary) !important;
+}
+#game-providers-page .template-list-page .game-providers {
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: var(--base-gap) !important;
+}
+#game-providers-page .template-list-page .game-providers .provider-list-item {
+  height: unset !important;
+  padding: 14px !important;
+  box-shadow: none !important;
+  background-color: var(--base-color-background-surface) !important;
+}
+#game-providers-page .template-list-page .game-providers .provider-list-item img {
+  height: 32px !important;
+}
+#game-providers-page .template-list-page #after-provider-list {
+  display: none;
+}
+.light-theme #game-providers-page .template-list-page .modal-trigger-wrapper button {
+  background: var(--base-color-background-layout) !important;
+}
+.light-theme #game-providers-page .template-list-page .game-providers .provider-list-item {
+  background-color: #fff !important;
+}
+.light-theme #game-providers-page .template-list-page .game-providers .provider-list-item span {
+  color: var(--base-color-text-secondary) !important;
+}
+@media (min-width: 768px) {
+  #game-providers-page .template-list-page .game-providers {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+@media (min-width: 1024px) {
+  #game-providers-page .template-list-page .game-providers {
+    grid-template-columns: repeat(8, 1fr) !important;
+  }
+}

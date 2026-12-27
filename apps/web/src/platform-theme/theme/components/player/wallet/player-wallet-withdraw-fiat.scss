@@ -1,0 +1,212 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-withdraw-fiat.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button, .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button, .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button:hover, .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn, .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container body.light-theme .submit-withdrawal-request-btn {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper ._loader {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper ._loader i {
+  font-size: var(--base-font-size-xxl);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .notes {
+  margin-bottom: 10px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper:has(.data-display) {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-card-border-radius);
+  padding: var(--base-card-padding);
+  margin-top: 20px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .header-container {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--base-color-content-divider);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .header-container .page-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .header-container .banktransfer-confirm-btn {
+  color: var(--base-color-text-primary);
+  background: var(--base-color-background-panel);
+  margin-top: 16px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .header-container .banktransfer-confirm-btn:hover {
+  background: var(--base-color-background-chip);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--base-padding);
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  transition: var(--base-transition);
+  min-height: 70px;
+  overflow: auto;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item span:first-child {
+  font-size: var(--base-font-size-xs);
+  font-weight: var(--base-font-weight);
+  color: var(--base-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item span:last-child {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  word-break: break-all;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item.transactionId span:last-child {
+  font-family: Courier New, monospace;
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-secondary);
+  letter-spacing: 0px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item.amount span:last-child {
+  font-size: var(--base-font-size-xl);
+  color: var(--base-color-primary);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item.status span:last-child {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  background-color: var(--base-color-background-chip);
+  color: var(--base-color-primary);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item.status span:last-child::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: pulse 2s infinite;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field {
+  display: flex;
+  flex-direction: column;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field > label {
+  order: 1;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0px, 1fr));
+  gap: 7px;
+  margin-bottom: 10px;
+  order: 4;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button {
+  background-color: var(--base-color-background-chip);
+  padding: var(--base-button-padding);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
+  filter: brightness(0.98);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field > input {
+  width: 100%;
+  height: var(--base-button-height);
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-button-border-radius);
+  padding: var(--base-card-border-radius);
+  order: 2;
+  margin-bottom: 5px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field > .error-message {
+  color: var(--base-color-error);
+  order: 3;
+  margin-bottom: 10px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container button:first-child {
+  display: none;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-button-font-size);
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn ._loader {
+  padding: 10px;
+}
+.player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .wallet-action-container .submit-withdrawal-request-btn ._loader i {
+  font-size: var(--base-font-size);
+}
+.light-theme .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field > input {
+  background-color: var(--base-color-background-surface);
+}
+.light-theme .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button {
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.25);
+}
+.light-theme .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button:hover, .light-theme .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .input-field .predefined-amounts button:active {
+  background-color: var(--base-color-background-panel) !important;
+}
+@media (min-width: 1024px) {
+  .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item.transactionId {
+    grid-column: 1/-1;
+  }
+  .player-wallet-withdraw-fiat-container .bank-transfer-withdrawal-modern-wrapper .banktransfer-recent-withdrawal-request-wrapper .data-display .data-item.status {
+    grid-column: 2/3;
+    grid-row: 3;
+  }
+}

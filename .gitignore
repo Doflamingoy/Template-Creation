@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+
+# Generated Prisma clients (any schema, current or future)
+apps/api/src/**/generated/

@@ -1,0 +1,133 @@
+/* From theme-manager ufogame components/shared/message-box.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-confirm-cancel, .modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary, .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm, .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-confirm-cancel, .modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary, .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm, .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-confirm-cancel:hover, .modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary:hover, .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm:hover, .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary, .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm, .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary, .modal.message-box-modal .modal-dialog .modal-content .message body.light-theme .btn.btn-system-primary, body.light-theme .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm, .modal .modal-dialog .modal-content .modal-body .message .action body.light-theme .btn.btn-confirm, body.light-theme .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary, .modal .modal-dialog .modal-content .modal-body .modal-footer body.light-theme .btn.btn-system-primary {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary:not(:disabled):hover, .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm:not(:disabled):hover, .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary:active, .modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm:active, .modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message {
+  font-family: var(--base-font-family);
+}
+.modal.message-box-modal .modal-dialog .modal-content .message.success-message {
+  display: flex;
+  align-items: center;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn {
+  margin: 0;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-system-primary {
+  display: inline-flex;
+  padding: var(--base-card-border-radius) 0;
+  color: black;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-confirm-cancel {
+  color: var(--base-color-text-primary);
+  border: 2px solid var(--base-color-background-chip);
+  background-color: transparent;
+}
+.modal.message-box-modal .modal-dialog .modal-content .message .btn.btn-confirm-cancel:hover {
+  color: var(--base-color-text-primary);
+}
+.modal.message-box-modal .modal-dialog .modal-content img {
+  height: 120px;
+  width: auto;
+}
+.modal .modal-dialog {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.modal .modal-dialog .modal-content {
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-card-border-radius);
+  color: var(--base-color-text-primary);
+}
+.modal .modal-dialog .modal-content .modal-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: var(--main-content-padding-lg);
+}
+.modal .modal-dialog .modal-content .modal-body .message {
+  display: flex;
+  flex-direction: column;
+  gap: var(--main-content-padding-lg);
+  min-width: 200px;
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bolder);
+}
+.modal .modal-dialog .modal-content .modal-body .message.error-message .action {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--main-content-padding);
+}
+.modal .modal-dialog .modal-content .modal-body .message .content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--main-content-padding-lg);
+  color: var(--base-color-text-primary);
+}
+.modal .modal-dialog .modal-content .modal-body .message .content .confirm-header {
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-lg);
+}
+.modal .modal-dialog .modal-content .modal-body .message .action .btn {
+  font-weight: var(--base-font-weight-bolder);
+}
+.modal .modal-dialog .modal-content .modal-body .message .action .btn.btn-confirm {
+  width: 100%;
+  padding: var(--base-card-border-radius) 0;
+  color: black;
+}
+.modal .modal-dialog .modal-content .modal-body .modal-footer {
+  width: 100%;
+}
+.modal .modal-dialog .modal-content .modal-body .modal-footer .btn {
+  font-weight: var(--base-font-weight-bolder);
+}
+.modal .modal-dialog .modal-content .modal-body .modal-footer .btn.btn-system-primary {
+  width: 100%;
+  padding: var(--base-card-border-radius) 0;
+  color: black;
+}
+.light-theme .modal .modal-dialog .modal-content img {
+  filter: grayscale(100%) brightness(0) contrast(0.4) opacity(1);
+}

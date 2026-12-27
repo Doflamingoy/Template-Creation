@@ -1,0 +1,60 @@
+/* From theme-manager ufogame components/global-settings/global-settings-account-info/global-settings-account-info-page.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.global-settings-account-info-container .global-settings-no-password-set-modal button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-account-info-container .global-settings-no-password-set-modal button, .global-settings-account-info-container .global-settings-no-password-set-modal body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal .custom-modal-body {
+  min-height: unset !important;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal span {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.global-settings-account-info-container .global-settings-no-password-set-modal button {
+  color: #000000;
+  width: 100%;
+  font-weight: var(--base-font-weight-bolder);
+}
+@media (min-width: 768px) {
+  .global-settings-account-info-container .global-settings-profile-edit-modal .custom-modal-body {
+    max-width: 480px !important;
+  }
+}

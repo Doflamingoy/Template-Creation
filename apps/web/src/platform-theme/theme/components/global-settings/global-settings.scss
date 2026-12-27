@@ -1,0 +1,212 @@
+/* From theme-manager ufogame components/global-settings/global-settings.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+#global-settings-window .global-settings-window-container .window-container aside button.active-btn.navigation-button .content, #global-settings-window .global-settings-window-container .window-container aside button .content {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary) !important;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+#global-settings-window {
+  margin: 0px !important;
+}
+#global-settings-window .global-settings-window-container {
+  background-color: transparent !important;
+  border-radius: 10px;
+  padding: 0px !important;
+  max-width: var(--main-content-width);
+}
+#global-settings-window .global-settings-window-container .window-container {
+  padding: 0px !important;
+  flex-direction: column !important;
+  position: relative;
+  margin-top: 46px;
+  gap: 15px;
+}
+#global-settings-window .global-settings-window-container .window-container > main {
+  display: flex;
+  flex-direction: column;
+  margin: 0 !important;
+}
+#global-settings-window .global-settings-window-container .window-container main {
+  background-color: transparent !important;
+  border-radius: 10px;
+  position: unset !important;
+}
+#global-settings-window .global-settings-window-container .window-container main .navigation-container {
+  padding: 0px !important;
+  margin-bottom: 15px;
+}
+#global-settings-window .global-settings-window-container .window-container main .navigation-container section {
+  padding: 0px !important;
+}
+#global-settings-window .global-settings-window-container .window-container main .navigation-container section menu {
+  background-color: var(--base-color-background-layout);
+}
+#global-settings-window .global-settings-window-container .window-container main .navigation-container section menu ul li {
+  padding: 15px 20px;
+}
+#global-settings-window .global-settings-window-container .window-container main .navigation-container section menu ul li span {
+  font-family: var(--base-font-family);
+  color: var(--base-color-text-primary);
+  letter-spacing: 0px;
+  text-transform: capitalize !important;
+  padding: 0px;
+}
+#global-settings-window .global-settings-window-container .window-container main .navigation-container section button {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  min-height: var(--base-button-height);
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  border: none;
+}
+#global-settings-window .global-settings-window-container .window-container aside {
+  min-height: auto !important;
+  min-width: 240px !important;
+  margin: 0px !important;
+  padding: 10px;
+  background-color: var(--base-color-background-surface) !important;
+  border-radius: 10px;
+}
+#global-settings-window .global-settings-window-container .window-container aside button {
+  min-height: 40px !important;
+  background-color: transparent !important;
+  padding: 0px 14px !important;
+}
+#global-settings-window .global-settings-window-container .window-container aside button.active-btn.navigation-button {
+  margin-left: 0px !important;
+  padding: 0px 16px !important;
+  background-color: var(--base-color-background-panel) !important;
+  border-radius: var(--base-button-border-radius);
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content {
+  --content-text-color: #b3bec1;
+  margin: 0px;
+  color: var(--content-text-color) !important;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+body.light-theme #global-settings-window .global-settings-window-container .window-container aside button .content {
+  --content-text-color: #000000;
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content span.badge-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  width: 22px;
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content span.badge-wrapper i {
+  font-size: var(--base-font-size-lg) !important;
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content span.badge-wrapper i:first-child {
+  color: var(--base-color-success);
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content span.badge-wrapper i:last-child {
+  position: absolute;
+  color: #000000;
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content span.badge-wrapper i:last-child.fa-check {
+  font-size: 9px !important;
+}
+#global-settings-window .global-settings-window-container .window-container aside button .content span.badge-wrapper i.is-unverified {
+  color: var(--base-color-warning);
+}
+#global-settings-window .global-settings-window-container .window-container aside:not(:has(div)) {
+  padding: 0px;
+  background: transparent !important;
+}
+#global-settings-window .global-settings-window-container .window-container .divider {
+  display: none;
+}
+#global-settings-window .global-settings-window-container .window-container .title {
+  font-weight: var(--base-font-weight-bold);
+  font-size: var(--base-font-size-xl) !important;
+  color: var(--base-color-text-primary) !important;
+  margin: 0px !important;
+  padding: 0px 0px 10px 5px !important;
+  position: absolute;
+  top: -36px;
+  left: 0;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .navigation-container section button {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-account-info-container .global-settings-form-section-container {
+  background: var(--base-color-background-layout) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-account-info-container .global-settings-form-section-container .input-wrapper > div .data-display input {
+  background: var(--base-input-background-color) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-form-section-container {
+  background: var(--base-color-background-layout) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-form-section-container .custom-modal-container .custom-modal-body .custom-modal-header .icon-container .close-icon:hover {
+  color: var(--base-color-icon) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-form-section-container .global-settings-security-container .global-settings-cards-content-wrapper .global-settings-security-card-container {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-form-section-container .global-settings-security-session .data-grid-container .ag-ltr .ag-header {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-form-section-container .global-settings-security-session .data-grid-container .ag-paging-panel .ag-paging-page-summary-panel .ag-paging-button.ag-disabled {
+  color: var(--base-color-icon) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-preferences-container .global-settings-form-section-container .global-settings-preferences .global-settings-preferences-item .global-settings-preferences-action-wrapper .switch-skin-mode-wrapper .switch .skin-mode-slider {
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-preferences-container .global-settings-form-section-container .global-settings-preferences .global-settings-preferences-item .global-settings-preferences-action-wrapper .switch-skin-mode-wrapper .switch .skin-mode-slider::before {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container main .global-settings-preferences-container .global-settings-form-section-container .global-settings-preferences .global-settings-modal .custom-modal-body .custom-modal-header .close-icon:hover {
+  color: var(--base-color-icon) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container aside {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container aside button span {
+  color: var(--base-color-text-secondary) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container aside button.active-btn {
+  background-color: var(--base-color-background-surface) !important;
+}
+.light-theme #global-settings-window .global-settings-window-container .window-container aside button.active-btn span {
+  color: var(--base-color-text-primary) !important;
+}
+@media (min-width: 1024px) {
+  #global-settings-window .global-settings-window-container {
+    margin: 0 0 5px !important;
+  }
+  #global-settings-window .global-settings-window-container .window-container {
+    flex-direction: row !important;
+    gap: unset !important;
+  }
+  #global-settings-window .global-settings-window-container .window-container > main {
+    margin-left: 15px !important;
+  }
+  #global-settings-window .global-settings-window-container .window-container main {
+    position: relative !important;
+  }
+  #global-settings-window .global-settings-window-container .window-container .title {
+    position: absolute;
+    top: -38px;
+    left: -260px;
+  }
+}
+@media (min-width: 1200px) {
+  #global-settings-window .global-settings-window-container {
+    padding: 0 0 30px !important;
+  }
+}

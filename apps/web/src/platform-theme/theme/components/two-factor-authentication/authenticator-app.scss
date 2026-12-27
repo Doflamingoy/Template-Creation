@@ -1,0 +1,125 @@
+/* From theme-manager ufogame components/two-factor-authentication/authenticator-app.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button, .global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action body.light-theme .global-settings-security-card-action-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button {
+  font-weight: 700;
+  font-family: var(--base-font-family);
+  letter-spacing: 0px;
+  font-size: var(--base-font-size);
+  color: #000000;
+  border: 1px solid rgba(228, 234, 240, 0.1019607843);
+}
+.global-settings-security-card-container.mfa-management-totp-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 160px;
+}
+.global-settings-security-card-container.mfa-management-totp-card .mfa-management-totp-card-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex: 1;
+}
+.global-settings-security-card-container.mfa-management-totp-card .global-settings-security-card-action-button:disabled {
+  opacity: 0.4 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(0.3) !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-content {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0 !important;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-content .global-settings-security-authenticator-app-disable-heading {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-primary);
+  text-align: center;
+  margin: 0 0 4px;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-content .global-settings-security-authenticator-app-disable-description {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  color: var(--base-color-secondary);
+  text-align: center;
+  margin: 12px 0;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-content .global-settings-security-authenticator-app-disable-label {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  padding: var(--base-card-padding);
+  padding-top: 0;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button {
+  width: 100%;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit) {
+  background: transparent;
+  border: 1px solid var(--global-settings-border-color, rgba(228, 234, 240, 0.1019607843));
+  color: var(--base-color-text-primary);
+  box-shadow: none;
+}
+body.light-theme .global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit) {
+  border-color: rgba(0, 0, 0, 0.15);
+}
+.global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit):hover {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  box-shadow: none !important;
+}
+body.light-theme .global-settings-security-card-container .global-settings-security-authenticator-app-disable-modal .custom-modal-action .global-settings-security-card-action-button:not(.mfa-management-password-confirm-submit):hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}

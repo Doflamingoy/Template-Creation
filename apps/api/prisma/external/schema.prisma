@@ -1,0 +1,15 @@
+// Prisma schema for the EXTERNAL PostgreSQL database (separate from the app's own DB).
+// Prisma 7 connects via a driver adapter rather than a `url` in the datasource block:
+// the connection string comes from EXTERNAL_DATABASE_URL at runtime (see
+// ExternalDbService) and, for the CLI, from prisma.config.ts.
+// Since we don't own this database's schema, use `prisma db pull` to introspect it
+// rather than `prisma migrate`.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../src/external-db/generated/client"
+}
+
+datasource externalDb {
+  provider = "postgresql"
+}

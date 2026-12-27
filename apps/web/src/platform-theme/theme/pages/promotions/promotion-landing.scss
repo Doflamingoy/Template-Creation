@@ -1,0 +1,730 @@
+/* From theme-manager ufogame pages/promotions/promotion-landing.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a:last-child, .logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in, .promo-wrapper .promo-banner .promo-banner-button-wrapper a:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a:last-child, .logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in, .promo-wrapper .promo-banner .promo-banner-button-wrapper a:first-child {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a:hover:last-child, .logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in:hover, .promo-wrapper .promo-banner .promo-banner-button-wrapper a:hover:first-child {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in, .promo-wrapper .promo-banner .promo-banner-button-wrapper a:first-child {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in, .logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper body.light-theme .logged-in, body.light-theme .promo-wrapper .promo-banner .promo-banner-button-wrapper a:first-child, .promo-wrapper .promo-banner .promo-banner-button-wrapper body.light-theme a:first-child {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in:not(:disabled):hover, .promo-wrapper .promo-banner .promo-banner-button-wrapper a:not(:disabled):hover:first-child {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in:active, .promo-wrapper .promo-banner .promo-banner-button-wrapper a:active:first-child {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .non-logged-in {
+  display: none;
+}
+.logged-in .promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in {
+  color: #000;
+}
+.promo-wrapper {
+  max-width: var(--main-content-width);
+  margin: auto;
+  animation: var(--base-animation) var(--base-animation-duration-fast) var(--base-animation-ease-in-out);
+}
+.promo-wrapper .promo-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+  border-radius: var(--base-card-border-radius);
+  background: linear-gradient(268deg, #28292a 70.44%, #394431 100%);
+  background-image: none;
+  background-position: center;
+  background-repeat: no-repeat;
+  align-items: center;
+  overflow: hidden;
+  height: 100%;
+}
+.promo-wrapper .promo-banner .promo-banner-rotator {
+  width: 100%;
+  height: 100%;
+}
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-indicators li {
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+}
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-control-prev,
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-control-next {
+  width: 8%;
+}
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-control-prev .carousel-control-next-icon,
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-control-prev .carousel-control-prev-icon,
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-control-next .carousel-control-next-icon,
+.promo-wrapper .promo-banner .promo-banner-rotator .carousel-control-next .carousel-control-prev-icon {
+  width: 16px;
+  height: 16px;
+}
+.promo-wrapper .promo-banner h5 {
+  text-shadow: var(--base-text-shadow);
+  font-size: var(--base-font-size-xxl);
+  font-weight: 600;
+}
+.promo-wrapper .promo-banner .promo-banner-text-wrapper {
+  padding: 12px 0;
+  border-radius: var(--base-card-border-radius);
+  background: rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(6px);
+  width: 320px;
+}
+.promo-wrapper .promo-banner .promo-banner-text-wrapper h4 {
+  font-size: var(--base-font-size-md);
+  line-height: 28px;
+  font-weight: var(--base-font-weight-bold);
+}
+.promo-wrapper .promo-banner .promo-banner-text-wrapper h3 {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  line-height: 32px;
+}
+.promo-wrapper .promo-banner .promo-banner-text-wrapper h3 span {
+  color: var(--base-color-primary);
+}
+.promo-wrapper .promo-banner .promo-banner-text-wrapper p {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  line-height: 28px;
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--base-gap);
+  width: 100%;
+  max-width: 320px !important;
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--base-button-height);
+  border-radius: var(--base-border-radius);
+  font-weight: var(--base-font-weight-bold);
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper .logged-in {
+  display: none;
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a:first-child {
+  color: #000;
+  font-weight: var(--base-font-weight-bolder) !important;
+  font-size: var(--base-font-size);
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a:last-child {
+  transition: all 0.2s linear;
+  font-weight: var(--base-font-weight-bolder) !important;
+  font-size: var(--base-font-size);
+  border-radius: var(--base-border-radius);
+  background: var(--base-color-background-chip) !important;
+  box-shadow: 0 -2px 0 0 #5a6769 inset;
+}
+.promo-wrapper .promo-banner .promo-banner-button-wrapper a:last-child:hover {
+  background-color: var(--base-color-background-chip) !important;
+  filter: brightness(0.9);
+}
+.promo-wrapper .promo-categories-wrapper {
+  margin: 8px 0;
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  height: var(--base-button-height);
+  background: rgb(50, 55, 56);
+  border-radius: var(--base-border-radius);
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories button {
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-secondary);
+  transition: all 0.3s ease-out;
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories button:first-of-type {
+  border-radius: var(--base-border-radius) 0 0 var(--base-border-radius);
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories button:last-of-type {
+  border-radius: 0 var(--base-border-radius) var(--base-border-radius) 0;
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories button:hover {
+  background: rgb(70, 75, 76);
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories .active {
+  background: rgba(206, 206, 206, 0.3);
+  color: var(--base-color-text-6primary);
+}
+.promo-wrapper .promo-categories-wrapper .promo-categories .active:hover {
+  background: rgba(206, 206, 206, 0.3);
+}
+@media (min-width: 768px) {
+  .promo-wrapper .promo-categories-wrapper {
+    width: 286px;
+  }
+}
+.promo-wrapper .promoCatContent {
+  display: none;
+}
+.promo-wrapper .promoCatContent.active {
+  display: block;
+  min-height: 512px;
+  margin-bottom: 32px;
+}
+.promo-wrapper .home-page-promo-banner-container {
+  max-width: var(--main-content-width);
+  margin: 30px auto;
+  padding: 32px;
+  border-radius: var(--base-card-border-radius);
+  background-image: none;
+  background-color: rgba(23, 26, 26, 0.9);
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+  margin-bottom: 32px;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 22.31px;
+  line-height: 32px;
+  letter-spacing: 0;
+  vertical-align: middle;
+  text-shadow: 2px 2px 5px black;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text .text-percentage {
+  color: var(--base-color-primary);
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text .text-label {
+  color: #fff;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos .payment-logo {
+  height: 24px;
+  width: auto;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.promo-wrapper .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto .crypto-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+.promo-wrapper .promo-filter-wrapper {
+  margin: 8px 0;
+}
+.promo-wrapper .promo-filter-wrapper .promo-filter {
+  display: flex;
+  height: var(--base-button-height);
+  gap: var(--base-gap);
+}
+.promo-wrapper .promo-filter-wrapper .promo-filter button {
+  border-radius: var(--base-border-radius);
+  padding: var(--base-button-padding);
+  min-width: 4rem;
+  background: rgb(50, 55, 56);
+  font-weight: var(--base-font-weight-bolder);
+  color: var(--base-color-text-secondary);
+  transition: all 0.3s ease-out;
+}
+.promo-wrapper .promo-filter-wrapper .promo-filter button:hover {
+  background: rgb(70, 75, 76);
+}
+.promo-wrapper .promo-filter-wrapper .promo-filter .active {
+  background: rgba(206, 206, 206, 0.3);
+  color: var(--base-color-text-primary);
+}
+.promo-wrapper .promo-filter-wrapper .promo-filter .active:hover {
+  background: rgba(206, 206, 206, 0.3);
+}
+.promo-wrapper .promoTabContent {
+  display: none;
+}
+.promo-wrapper .promoTabContent.active {
+  display: block;
+  min-height: 512px;
+}
+.promo-wrapper .promo-list-card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+}
+.promo-wrapper .promo-list-card-wrapper a {
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-card-border-radius);
+}
+.promo-wrapper .promo-list-card-wrapper a:hover {
+  text-decoration: none;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card {
+  padding: var(--main-content-padding-lg);
+  position: relative;
+  height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  pointer-events: none;
+  border-radius: var(--base-card-border-radius) var(--base-card-border-radius) 0 0;
+  background: var(--base-color-promotion-card);
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card::before {
+  background-size: cover;
+  background-repeat: repeat;
+  content: " ";
+  width: calc(100% + 6px);
+  height: calc(100% + 12px);
+  position: absolute;
+  left: -3px;
+  top: -3px;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card.welcome-bonus-casino::before {
+  background-image: none;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card.welcome-bonus-sports::before {
+  background-image: none;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card.recharge::before {
+  background-image: none;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card.sign-up-bonus::before {
+  background-image: none;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card.archived-daily-bonus::before {
+  background-image: none;
+  opacity: 0.7;
+  mix-blend-mode: soft-light;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-thumbnail {
+  right: 0px;
+  top: 0;
+  height: 100%;
+  max-width: 175px;
+  position: absolute;
+  object-fit: contain;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-title {
+  z-index: 1;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-title h3 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  z-index: 1;
+  height: 100%;
+  justify-content: space-between;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-details h3 {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  width: 70%;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-details p {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+  width: 50%;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--base-padding) 16px;
+  pointer-events: none;
+  background-color: #323238;
+  border-radius: 0 0 var(--base-card-border-radius) var(--base-card-border-radius);
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-list-end-date {
+  display: flex;
+  flex-direction: column;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-list-end-date h3 {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bolder);
+  padding-bottom: var(--main-content-padding-sm);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-list-end-date p {
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-secondary);
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-status {
+  background: #148714;
+  filter: brightness(0.9);
+  padding: var(--main-content-padding-lg);
+  border-radius: var(--base-border-radius);
+  color: #fff;
+  font-weight: var(--base-font-weight-bolder);
+  border-bottom: 2px solid #004700;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+  width: 40%;
+  text-align: center;
+}
+.promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .ended {
+  background: var(--base-color-background-chip);
+  border-bottom: 2px solid transparent;
+  color: var(--base-color-text-secondary);
+  box-shadow: none;
+  filter: none;
+}
+@media (min-width: 768px) {
+  .promo-wrapper .promo-list-card-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1200px) {
+  .promo-wrapper .promo-list-card-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.promo-wrapper .page-modal-container {
+  bottom: 0;
+  top: 60px;
+  background-color: var(--base-color-background-page);
+  align-items: center;
+  display: none;
+  justify-content: center;
+  left: 0;
+  position: fixed;
+  width: 100vw;
+  z-index: 9999 !important;
+  height: calc(100vh - 86px);
+  overflow: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  margin: 0;
+}
+.promo-wrapper .page-modal-container.active {
+  display: flex !important;
+  animation: var(--base-animation) var(--base-animation-duration-slow) var(--base-animation-ease-out);
+}
+.promo-wrapper .page-modal-container .page-modal-overlay {
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  max-height: 100%;
+  z-index: 3;
+  background-color: var(--base-color-overlay);
+  transition: all 0.2s ease-in-out;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper {
+  border-radius: 0;
+  height: 100%;
+  max-width: 100%;
+  width: 100%;
+  overflow-y: auto;
+  z-index: 4;
+  position: relative;
+  background-color: var(--base-color-background-page);
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-header {
+  background-color: var(--base-color-background-layout);
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  padding: 0 var(--base-card-padding);
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-header button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--base-color-text-primary);
+  position: absolute;
+  top: 50%;
+  transform: translate(-5px, -50%);
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-header button background i {
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-header h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: var(--base-font-weight-bolder);
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-primary);
+  margin: 0;
+  text-align: center;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content {
+  padding: 16px;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content h1 {
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  margin: 4px 0;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content p {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size-sm);
+  margin: 4px 0;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper {
+  padding: 8px;
+  margin: 8px 0;
+  position: relative;
+  border: 1px solid var(--base-color-primary);
+  border-radius: var(--base-border-radius);
+  border-style: solid solid none solid;
+  overflow: hidden;
+  background: linear-gradient(90deg, #34343b, #485750), radial-gradient(85.75% 170.25% at 0% 100%, var(--base-color-primary-dark), var(--base-color-primary-dark)) !important;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper h1 {
+  font-size: var(--base-font-size-sm);
+  margin: 0;
+  color: #fff !important;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper h3 {
+  color: var(--base-color-primary);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  margin: 0;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8156862745) !important;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper img {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 72px;
+  height: 72px;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content ul li {
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size-sm);
+  margin: 4px 0;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content ul li:nth-child(odd) {
+  padding-left: 8px;
+}
+.promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content ul li:nth-child(even) {
+  padding-left: 16px;
+}
+@media (min-width: 420px) {
+  .promo-wrapper .home-page-promo-banner-container {
+    background-position: 16%;
+  }
+}
+@media (min-width: 768px) {
+  .page-modal-container {
+    background-color: rgb(from rgb(0, 0, 0) r g b/0.67) !important;
+    top: 0 !important;
+    height: 100% !important;
+  }
+  .page-modal-container .page-modal-wrapper {
+    border-radius: var(--base-border-radius) !important;
+    width: 400px !important;
+    max-height: calc(100dvh - 200px);
+    border-radius: var(--base-border-radius);
+  }
+  .home-page-promo-banner-container {
+    background-position: 8% !important;
+    margin: 0 0 16px !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+    width: 85% !important;
+    margin-left: 28% !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods,
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto {
+    justify-content: center !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods {
+    width: 80% !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos {
+    gap: 1.5rem !important;
+  }
+}
+@media (min-width: 1024px) {
+  .promo-banner {
+    align-items: flex-start !important;
+  }
+  .promo-banner h5 {
+    min-width: 320px;
+  }
+  .promo-banner .promo-banner-rotator .carousel .carousel-control-prev,
+  .promo-banner .promo-banner-rotator .carousel .carousel-control-next {
+    width: 5%;
+  }
+  .promo-banner .promo-banner-rotator .carousel .carousel-control-prev .carousel-control-next-icon,
+  .promo-banner .promo-banner-rotator .carousel .carousel-control-prev .carousel-control-prev-icon,
+  .promo-banner .promo-banner-rotator .carousel .carousel-control-next .carousel-control-next-icon,
+  .promo-banner .promo-banner-rotator .carousel .carousel-control-next .carousel-control-prev-icon {
+    width: 20px;
+    height: 20px;
+  }
+  .page-modal-container .page-modal-wrapper {
+    scrollbar-width: none !important;
+  }
+  .home-page-promo-banner-container {
+    background-position: 2% !important;
+    padding: 32px 0px !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+    margin-left: 30% !important;
+  }
+}
+@media (min-width: 1200px) {
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    flex-direction: row !important;
+    min-width: 80% !important;
+    margin-left: 190px !important;
+    gap: 3% !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text {
+    justify-content: center !important;
+    white-space: nowrap !important;
+    flex: 2.5 1 0 !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods {
+    justify-content: center !important;
+    flex: 3.5 1 0 !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos {
+    gap: 12px !important;
+  }
+  .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto {
+    flex: 3.3 1 0;
+    margin-left: 10px;
+    padding-right: 70px;
+  }
+}
+.light-theme .promo-wrapper .promo-banner h3,
+.light-theme .promo-wrapper .promo-banner h4,
+.light-theme .promo-wrapper .promo-banner h5,
+.light-theme .promo-wrapper .promo-banner p {
+  color: #ffffff;
+}
+.light-theme .promo-wrapper .promo-banner .promo-banner-button-wrapper a:last-child {
+  background: #464f50 !important;
+  color: #ffffff;
+}
+.light-theme .promo-wrapper .promo-banner .promo-banner-button-wrapper a:last-child:hover {
+  filter: brightness(1.1);
+}
+.light-theme .promo-wrapper .promo-categories-wrapper .promo-categories {
+  background-color: rgba(220, 220, 220, 0.8509803922);
+}
+.light-theme .promo-wrapper .promo-categories-wrapper .promo-categories button:hover {
+  background-color: #bcbcbc;
+}
+.light-theme .promo-wrapper .promo-categories-wrapper .promo-categories button.active {
+  background: var(--base-color-background-panel);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a {
+  background: var(--base-color-background-surface);
+  filter: brightness(0.95);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-details h3 {
+  color: var(--base-color-text-primary-inverse);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a .promo-list-card .promo-list-details p {
+  color: var(--base-color-text-secondary-inverse);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a .promo-list-card-status {
+  background-color: rgba(220, 220, 220, 0.8509803922);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-list-end-date p {
+  color: var(--base-color-text-secondary);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-status {
+  filter: brightness(1.05);
+  border-bottom: 2px solid rgba(0, 71, 0, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+.light-theme .promo-wrapper .promo-list-card-wrapper a .promo-list-card-status .promo-status.ended {
+  background: var(--base-color-background-panel);
+  box-shadow: none;
+  border-bottom: none;
+  filter: none;
+}
+.light-theme .promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper h1 {
+  color: var(--base-color-text-primary-inverse);
+}
+.light-theme .promo-wrapper .page-modal-container .page-modal-wrapper .page-modal-content .deposit-bonus-wrapper p {
+  color: var(--base-color-text-secondary-inverse);
+}
+.light-theme .promo-wrapper .promo-filter-wrapper .promo-filter button {
+  background-color: rgba(220, 220, 220, 0.8509803922);
+  color: var(--base-color-text-secondary);
+}
+.light-theme .promo-wrapper .promo-filter-wrapper .promo-filter button:hover {
+  background-color: #bcbcbc;
+}
+.light-theme .promo-wrapper .promo-filter-wrapper .promo-filter button.active {
+  background-color: var(--base-color-background-panel);
+  color: var(--base-color-text-primary);
+}

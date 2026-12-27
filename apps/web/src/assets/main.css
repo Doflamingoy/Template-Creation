@@ -1,0 +1,64 @@
+@import './base.css';
+
+#app {
+  min-height: 100vh;
+}
+
+/* Editor palette, shared by every screen (editor, landing). Add `dark` for dark mode. */
+.ed-theme {
+  --ed-surface: #fff;
+  --ed-sidebar: #f7f8fa;
+  --ed-canvas: #f4f5f7;
+  --ed-hover: #f1f3f6;
+  --ed-border: #e6e8ec;
+  --ed-border-strong: #d3d7de;
+  --ed-text: #1f2430;
+  --ed-text-soft: #5b6270;
+  --ed-muted: #8a909c;
+  --ed-primary: #2f6bf0;
+  --ed-primary-strong: #1f4fc4;
+  --ed-primary-soft: #eef3fe;
+  --ed-primary-border: #9db8f5;
+  --ed-danger: #dc2626;
+  --ed-warn-bg: #fdecd6;
+  --ed-warn-text: #e0701b;
+  --ed-ok: #16a34a;
+  --ed-ok-bg: #dcfce7;
+  --ed-primary-hover: #1f4fc4;
+  --ed-shadow: 0 8px 24px rgb(15 23 42 / 14%);
+
+  color-scheme: light;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+}
+
+/* The site preview inside the editor keeps its own theme either way. */
+.ed-theme.dark {
+  /* Navy editor chrome. */
+  --ed-surface: #111a2e;
+  --ed-canvas: #0b1324;
+  --ed-sidebar: #0d1527;
+  --ed-hover: #1a2540;
+  --ed-border: #1e2b47;
+  --ed-border-strong: #2b3a5c;
+  --ed-text: #e6ebf5;
+  --ed-text-soft: #9aa7c2;
+  --ed-muted: #6f7d9c;
+  --ed-primary: #4f7cff;
+  --ed-primary-strong: #a9c0ff;
+  --ed-primary-soft: #1a2b55;
+  --ed-primary-border: #34509a;
+  --ed-danger: #f87171;
+  --ed-warn-bg: #3b2913;
+  --ed-warn-text: #f6a65c;
+  --ed-ok: #4ade80;
+  --ed-ok-bg: #12301e;
+  --ed-primary-hover: #3a68ee;
+  --ed-shadow: 0 8px 28px rgb(0 0 0 / 50%);
+
+  color-scheme: dark;
+}

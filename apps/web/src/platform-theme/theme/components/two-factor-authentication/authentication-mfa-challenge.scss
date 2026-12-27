@@ -1,0 +1,139 @@
+/* From theme-manager ufogame components/two-factor-authentication/authentication-mfa-challenge.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.mfa-challenge-form {
+  gap: var(--base-padding);
+}
+.mfa-challenge-form .authentication-link-secondary {
+  text-align: left;
+  font-size: var(--base-font-size-sm);
+  margin-bottom: 0;
+}
+.mfa-challenge-form .mfa-challenge-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+}
+.mfa-challenge-form .mfa-challenge-description {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+  margin: 0;
+}
+.mfa-challenge-form .mfa-challenge-error-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px var(--base-padding);
+  margin: var(--base-padding) 0;
+  background: var(--base-color-background-surface);
+  border: 1px solid var(--base-color-background-chip);
+  border-left: 3px solid var(--base-color-error, #e53935);
+  border-radius: var(--base-border-radius);
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-primary);
+}
+.mfa-challenge-form .mfa-challenge-error-banner .mfa-challenge-error-banner-icon {
+  flex-shrink: 0;
+  color: var(--base-color-error, #e53935);
+  margin-top: 2px;
+}
+.mfa-challenge-form .mfa-challenge-terminal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--base-padding);
+  padding: var(--base-card-padding) 0;
+  text-align: center;
+}
+.mfa-challenge-form .mfa-challenge-terminal .mfa-challenge-terminal-message {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+  margin: 0;
+}
+.mfa-challenge-form .mfa-challenge-passkey-section,
+.mfa-challenge-form .mfa-challenge-totp-section,
+.mfa-challenge-form .mfa-challenge-backup-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--base-padding);
+  background: var(--base-color-background-surface);
+  border: 1px solid var(--base-color-background-chip);
+  border-radius: var(--base-border-radius);
+}
+.mfa-challenge-form .mfa-challenge-passkey-description,
+.mfa-challenge-form .mfa-challenge-totp-description {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+  margin: 0;
+}
+.mfa-challenge-form .mfa-challenge-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--base-font-size-xs);
+  color: var(--base-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 2px 0;
+}
+.mfa-challenge-form .mfa-challenge-divider::before, .mfa-challenge-form .mfa-challenge-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--base-color-background-chip);
+}
+.mfa-challenge-form .pin-form-inputs {
+  display: flex;
+  gap: var(--base-gap);
+  justify-content: center;
+  padding: 4px 0;
+}
+.mfa-challenge-form .pin-form-input {
+  width: 42px;
+  height: 48px;
+  text-align: center;
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  border: 1px solid var(--base-color-background-chip);
+  border-radius: 4px;
+  background: var(--base-color-background-layout);
+  color: var(--base-color-text-primary);
+  font-family: inherit;
+  transition: border-color 0.15s ease;
+}
+.mfa-challenge-form .pin-form-input:focus {
+  outline: none;
+  border-color: var(--base-color-primary);
+}
+.mfa-challenge-form .pin-form-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: var(--base-color-background-surface);
+  color: var(--base-color-text-secondary);
+}
+.mfa-challenge-form .authentication-form-submit-secondary,
+.mfa-challenge-form .authentication-link-secondary {
+  text-align: center !important;
+  font-size: var(--base-font-size);
+  color: var(--base-color-text-secondary);
+}
+.mfa-challenge-form .authentication-form-submit-secondary:hover,
+.mfa-challenge-form .authentication-link-secondary:hover {
+  color: var(--base-color-primary);
+}
+.mfa-challenge-form .mfa-challenge-backup-count {
+  font-size: var(--base-font-size-xs);
+  color: var(--base-color-text-secondary);
+  padding: 3px 8px;
+  background: var(--base-color-background-layout);
+  border: 1px solid var(--base-color-background-chip);
+  border-radius: 10px;
+  align-self: flex-start;
+}
+.mfa-challenge-form .mfa-challenge-backup-input .base-input-label {
+  display: none;
+}

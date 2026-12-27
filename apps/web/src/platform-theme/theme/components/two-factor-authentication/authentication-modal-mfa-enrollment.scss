@@ -1,0 +1,140 @@
+/* From theme-manager ufogame components/two-factor-authentication/authentication-modal-mfa-enrollment.scss, brand-neutral. Generated: do not edit. */
+.authentication-form.mfa-enrollment-form .mfa-enrollment-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.authentication-form.mfa-enrollment-form .authentication-modal-header-title {
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+  line-height: 1.3;
+  margin: 0;
+  text-align: center;
+  color: var(--base-color-text-primary);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-description {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-degraded {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  padding: var(--base-padding);
+  background-color: var(--base-color-background-surface);
+  border: 1px solid var(--base-color-content-divider);
+  border-radius: var(--base-border-radius);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-degraded p {
+  font-size: var(--base-font-size-sm);
+  line-height: 1.5;
+  margin: 0;
+  color: var(--base-color-text-primary);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-expired {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  margin: var(--base-padding) 0;
+  padding: var(--base-padding);
+  background-color: var(--base-color-background-surface);
+  border: 1px solid var(--base-color-content-divider);
+  border-radius: var(--base-border-radius);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-expired p {
+  font-size: var(--base-font-size-sm);
+  line-height: 1.5;
+  margin: 0;
+  color: var(--base-color-text-primary);
+}
+.authentication-form.mfa-enrollment-form .authentication-form-submit,
+.authentication-form.mfa-enrollment-form .mfa-enrollment-totp-button,
+.authentication-form.mfa-enrollment-form .mfa-enrollment-passkey-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%) !important;
+  border-top: 2px solid var(--base-color-primary) !important;
+  border-bottom: 2px solid var(--base-color-primary-light) !important;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  color: #000 !important;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease-out;
+}
+body.light-theme .authentication-form.mfa-enrollment-form .authentication-form-submit,
+body.light-theme .authentication-form.mfa-enrollment-form .mfa-enrollment-totp-button,
+body.light-theme .authentication-form.mfa-enrollment-form .mfa-enrollment-passkey-button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light) !important;
+}
+.authentication-form.mfa-enrollment-form .authentication-form-submit:not(:disabled):hover,
+.authentication-form.mfa-enrollment-form .mfa-enrollment-totp-button:not(:disabled):hover,
+.authentication-form.mfa-enrollment-form .mfa-enrollment-passkey-button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  border: 1px solid transparent !important;
+  transition: all 0.3s ease-out;
+}
+.authentication-form.mfa-enrollment-form .authentication-form-submit:active,
+.authentication-form.mfa-enrollment-form .mfa-enrollment-totp-button:active,
+.authentication-form.mfa-enrollment-form .mfa-enrollment-passkey-button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-countdown {
+  font-size: var(--base-font-size);
+  color: var(--base-color-primary);
+  text-align: center;
+  padding: 0;
+  margin: var(--base-padding);
+  display: block;
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--base-gap);
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+  margin: var(--base-gap) 0;
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-divider::before {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--base-color-content-divider);
+}
+.authentication-form.mfa-enrollment-form .mfa-enrollment-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--base-color-content-divider);
+}
+.authentication-form.mfa-enrollment-form .sc-auth-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-gap);
+  padding: var(--base-card-padding);
+  background: var(--base-color-background-surface);
+}

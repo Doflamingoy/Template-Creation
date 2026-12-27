@@ -1,0 +1,427 @@
+/* From theme-manager ufogame components/telegram-mini-app-auth.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.telegram-mini-app-auth-failure-btn.btn-system-primary, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary:hover, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary:hover,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .telegram-mini-app-auth-failure-btn.btn-system-primary, body.light-theme .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary, .tma-binding-modal-authorize.message-box-modal .action body.light-theme .btn.btn-system-primary,
+body.light-theme .tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary,
+.tma-register-or-login-modal.message-box-modal .action body.light-theme .btn.btn-system-primary {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary:not(:disabled):hover, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary:not(:disabled):hover,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary:active, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary:active,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.telegram-mini-app-auth-gate--blocking {
+  padding: var(--base-card-padding);
+  background: radial-gradient(140% 90% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.18) 0%, transparent 60%), rgb(from #000 r g b/0.8);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  animation: fadeIn var(--base-animation-duration-fast) var(--base-animation-ease-out);
+}
+.telegram-mini-app-auth-maintenance,
+.telegram-mini-app-auth-unavailable {
+  gap: 16px;
+  padding: 32px 24px;
+  border: 1px solid rgb(from var(--base-color-primary) r g b/0.18);
+  border-radius: var(--base-card-border-radius);
+  background: radial-gradient(130% 110% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.22) 0%, transparent 55%), var(--base-color-background-page-content);
+  box-shadow: 0 24px 60px rgb(from #000 r g b/0.55), 0 0 0 1px rgb(from var(--base-color-primary) r g b/0.08), inset 0 1px 0 rgb(from #fff r g b/0.05);
+  text-align: center;
+  animation: scaleFadeIn var(--base-animation-duration) var(--base-animation-ease-out);
+}
+.telegram-mini-app-auth-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 4px;
+  border-radius: 50%;
+  background: radial-gradient(50% 50% at 50% 50%, rgb(from var(--base-color-primary) r g b/0.28) 0%, transparent 70%), rgb(from var(--base-color-primary) r g b/0.06);
+  color: var(--base-color-primary);
+  font-size: 36px;
+  line-height: 1;
+  box-shadow: 0 0 0 1px rgb(from var(--base-color-primary) r g b/0.3), 0 0 30px rgb(from var(--base-color-primary) r g b/0.28);
+  text-shadow: 0 0 18px rgb(from var(--base-color-primary) r g b/0.65);
+}
+.telegram-mini-app-auth-title {
+  margin: 0;
+  color: var(--base-color-text-primary);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bolder);
+  line-height: 1.25;
+  letter-spacing: 0.2px;
+}
+.telegram-mini-app-auth-subtitle {
+  margin: 0;
+  color: var(--base-color-text-secondary);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  line-height: 1.45;
+}
+.telegram-mini-app-auth-message {
+  margin-top: 8px;
+  padding: 14px 16px;
+  border: 1px solid rgb(from var(--base-color-primary) r g b/0.12);
+  border-radius: var(--base-border-radius);
+  background: rgb(from #fff r g b/0.03);
+  text-align: left;
+}
+.telegram-mini-app-auth-message-title {
+  margin: 0 0 4px;
+  color: var(--base-color-text-primary);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  line-height: 1.35;
+}
+.telegram-mini-app-auth-message-body {
+  margin: 0;
+  color: var(--base-color-text-secondary);
+  font-size: var(--base-font-size-sm);
+  line-height: 1.5;
+}
+.light-theme .telegram-mini-app-auth-gate--blocking {
+  background: radial-gradient(140% 90% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.14) 0%, transparent 60%), rgb(from #000 r g b/0.55);
+}
+.light-theme .telegram-mini-app-auth-maintenance,
+.light-theme .telegram-mini-app-auth-unavailable {
+  border-color: rgb(from var(--base-color-primary) r g b/0.35);
+  background: radial-gradient(130% 110% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.12) 0%, transparent 55%), var(--base-color-background-layout);
+  box-shadow: 0 24px 60px rgb(from #000 r g b/0.18);
+}
+.light-theme .telegram-mini-app-auth-icon {
+  background: radial-gradient(50% 50% at 50% 50%, rgb(from var(--base-color-primary) r g b/0.22) 0%, transparent 70%), rgb(from var(--base-color-primary) r g b/0.08);
+  color: var(--base-color-text-brand);
+}
+.light-theme .telegram-mini-app-auth-message {
+  border-color: var(--base-color-border);
+  background: rgb(from #000 r g b/0.03);
+}
+@media (min-width: 768px) {
+  .telegram-mini-app-auth-maintenance,
+  .telegram-mini-app-auth-unavailable {
+    padding: 40px 32px;
+    gap: 18px;
+  }
+  .telegram-mini-app-auth-icon {
+    width: 88px;
+    height: 88px;
+    font-size: 42px;
+  }
+  .telegram-mini-app-auth-title {
+    font-size: var(--base-font-size-xxl);
+  }
+}
+.telegram-mini-app-auth-failure-modal {
+  z-index: 100000;
+}
+.telegram-mini-app-auth-failure-modal .custom-modal-body {
+  border: 1px solid rgb(from var(--base-color-primary) r g b/0.2);
+  border-radius: var(--base-card-border-radius);
+  background: radial-gradient(130% 110% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.2) 0%, transparent 55%), var(--base-color-background-page-content) !important;
+  box-shadow: 0 24px 60px rgb(from #000 r g b/0.55), 0 0 0 1px rgb(from var(--base-color-primary) r g b/0.08), inset 0 1px 0 rgb(from #fff r g b/0.05);
+  animation: scaleFadeIn var(--base-animation-duration) var(--base-animation-ease-out);
+}
+.telegram-mini-app-auth-failure-modal .custom-modal-content {
+  padding: 28px 24px 8px;
+}
+.telegram-mini-app-auth-failure-modal .custom-modal-action {
+  padding: 8px 24px 24px;
+}
+.telegram-mini-app-auth-failure-content {
+  gap: 14px;
+}
+.telegram-mini-app-auth-failure-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 4px;
+  border-radius: 50%;
+  background: radial-gradient(50% 50% at 50% 50%, rgb(from var(--base-color-primary) r g b/0.3) 0%, transparent 70%), rgb(from var(--base-color-primary) r g b/0.08);
+  color: var(--base-color-primary);
+  font-size: 32px;
+  line-height: 1;
+  box-shadow: 0 0 0 1px rgb(from var(--base-color-primary) r g b/0.32), 0 0 28px rgb(from var(--base-color-primary) r g b/0.3);
+  text-shadow: 0 0 16px rgb(from var(--base-color-primary) r g b/0.65);
+}
+.telegram-mini-app-auth-failure-body {
+  margin: 0;
+  color: var(--base-color-text-primary);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  line-height: 1.45;
+  text-align: center;
+}
+.telegram-mini-app-auth-failure-code {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: var(--base-border-radius);
+  background: rgb(from #fff r g b/0.04);
+  color: var(--base-color-text-secondary);
+  font-family: "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: var(--base-font-size-xs);
+  line-height: 1.4;
+  text-align: center;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+.telegram-mini-app-auth-failure-footer {
+  gap: 10px;
+}
+.telegram-mini-app-auth-failure-btn {
+  width: 100%;
+  height: var(--base-button-height);
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary {
+  width: 100%;
+  padding: var(--base-card-border-radius) 0;
+  background: linear-gradient(33.25deg, #004a0c -48.91%, #1f6b27 3.39%, var(--base-color-primary-dark) 55.69%) !important;
+  border-top-color: var(--base-color-primary-dark) !important;
+  border-bottom-color: #14a52a !important;
+  box-shadow: 0 0 12px 0 rgba(10, 138, 22, 0.35) !important;
+  color: #fff !important;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-primary:not(:disabled):hover {
+  background: linear-gradient(33.25deg, #00640f -48.91%, #2a8534 3.39%, #0fa31e 55.69%) !important;
+  box-shadow: 0 2px 16px 2px rgba(15, 163, 30, 0.4) !important;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-secondary {
+  background: transparent !important;
+  border: 1px solid rgb(from #fff r g b/0.14) !important;
+  box-shadow: none !important;
+  color: var(--base-color-text-primary) !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.telegram-mini-app-auth-failure-btn.btn-system-secondary:hover {
+  background: rgb(from #fff r g b/0.06) !important;
+  border-color: rgb(from #fff r g b/0.22) !important;
+}
+.light-theme .telegram-mini-app-auth-failure-modal .custom-modal-body {
+  border-color: rgb(from var(--base-color-primary) r g b/0.35);
+  background: radial-gradient(130% 110% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.12) 0%, transparent 55%), var(--base-color-background-layout) !important;
+  box-shadow: 0 24px 60px rgb(from #000 r g b/0.18);
+}
+.light-theme .telegram-mini-app-auth-failure-icon {
+  background: radial-gradient(50% 50% at 50% 50%, rgb(from var(--base-color-primary) r g b/0.22) 0%, transparent 70%), rgb(from var(--base-color-primary) r g b/0.1);
+  color: var(--base-color-text-brand);
+}
+.light-theme .telegram-mini-app-auth-failure-code {
+  background: rgb(from #000 r g b/0.04);
+}
+.light-theme .telegram-mini-app-auth-failure-btn.btn-system-secondary {
+  border-color: var(--base-color-border) !important;
+  color: var(--base-color-text-primary) !important;
+}
+.light-theme .telegram-mini-app-auth-failure-btn.btn-system-secondary:hover {
+  background: rgb(from #000 r g b/0.04) !important;
+}
+.tma-binding-modal-authorize-overlay,
+.tma-register-or-login-modal-overlay {
+  background: radial-gradient(140% 90% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.2) 0%, transparent 60%), rgb(from #000 r g b/0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  animation: fadeIn var(--base-animation-duration-fast) var(--base-animation-ease-out);
+}
+.tma-binding-modal-authorize.message-box-modal,
+.tma-register-or-login-modal.message-box-modal {
+  width: 100%;
+  max-width: 360px;
+}
+.tma-binding-modal-authorize.message-box-modal .modal-dialog,
+.tma-register-or-login-modal.message-box-modal .modal-dialog {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+}
+.tma-binding-modal-authorize.message-box-modal .modal-content,
+.tma-register-or-login-modal.message-box-modal .modal-content {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 28px 24px 24px !important;
+  border: 1px solid rgb(from var(--base-color-primary) r g b/0.2) !important;
+  border-radius: var(--base-card-border-radius) !important;
+  background: radial-gradient(130% 110% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.2) 0%, transparent 55%), var(--base-color-background-page-content) !important;
+  box-shadow: 0 24px 60px rgb(from #000 r g b/0.55), 0 0 0 1px rgb(from var(--base-color-primary) r g b/0.08), inset 0 1px 0 rgb(from #fff r g b/0.05);
+  animation: scaleFadeIn var(--base-animation-duration) var(--base-animation-ease-out);
+}
+.tma-binding-modal-authorize.message-box-modal .modal-content .message,
+.tma-register-or-login-modal.message-box-modal .modal-content .message {
+  padding: 0 !important;
+}
+.tma-binding-modal-authorize.message-box-modal .modal-content .message.error-message,
+.tma-register-or-login-modal.message-box-modal .modal-content .message.error-message {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  text-align: center;
+}
+.tma-binding-modal-authorize.message-box-modal .modal-content .message.error-message::before,
+.tma-register-or-login-modal.message-box-modal .modal-content .message.error-message::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 4px;
+  border-radius: 50%;
+  background: radial-gradient(50% 50% at 50% 50%, rgb(from var(--base-color-primary) r g b/0.28) 0%, transparent 70%), rgb(from var(--base-color-primary) r g b/0.08) url("images/ui/inline-1.svg") no-repeat center/28px 28px;
+  box-shadow: 0 0 0 1px rgb(from var(--base-color-primary) r g b/0.3), 0 0 26px rgb(from var(--base-color-primary) r g b/0.28);
+}
+.tma-binding-modal-authorize.message-box-modal .content,
+.tma-register-or-login-modal.message-box-modal .content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  text-align: center;
+}
+.tma-binding-modal-authorize.message-box-modal .content .confirm-header,
+.tma-register-or-login-modal.message-box-modal .content .confirm-header {
+  margin: 0 !important;
+  padding: 0;
+  color: var(--base-color-text-primary);
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bolder);
+  line-height: 1.35;
+  text-align: center;
+}
+.tma-binding-modal-authorize.message-box-modal .action,
+.tma-register-or-login-modal.message-box-modal .action {
+  display: flex !important;
+  gap: 10px;
+  width: 100%;
+  align-items: stretch !important;
+}
+.tma-binding-modal-authorize.message-box-modal .action .btn,
+.tma-register-or-login-modal.message-box-modal .action .btn {
+  align-self: stretch !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  min-height: var(--base-button-height) !important;
+  height: auto !important;
+  padding: 10px 16px !important;
+  margin: 0 !important;
+  float: none !important;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  font-size: 13px !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.04em;
+  text-transform: none !important;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary {
+  background: linear-gradient(33.25deg, #004a0c -48.91%, #1f6b27 3.39%, var(--base-color-primary-dark) 55.69%) !important;
+  border-top: 2px solid var(--base-color-primary-dark) !important;
+  border-bottom: 2px solid #14a52a !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  box-shadow: 0 0 12px 0 rgba(10, 138, 22, 0.35) !important;
+  color: #fff !important;
+}
+.tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-primary:not(:disabled):hover,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-primary:not(:disabled):hover {
+  background: linear-gradient(33.25deg, #00640f -48.91%, #2a8534 3.39%, #0fa31e 55.69%) !important;
+  box-shadow: 0 2px 16px 2px rgba(15, 163, 30, 0.4) !important;
+}
+.tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-secondary, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-confirm-cancel,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-secondary,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-confirm-cancel {
+  background: transparent !important;
+  border: 2px solid rgb(from #fff r g b/0.14) !important;
+  box-shadow: none !important;
+  color: var(--base-color-text-primary) !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-secondary:hover, .tma-binding-modal-authorize.message-box-modal .action .btn.btn-confirm-cancel:hover,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-system-secondary:hover,
+.tma-register-or-login-modal.message-box-modal .action .btn.btn-confirm-cancel:hover {
+  background: rgb(from #fff r g b/0.06) !important;
+  border-color: rgb(from #fff r g b/0.22) !important;
+}
+.tma-binding-modal-authorize.message-box-modal .action {
+  flex-direction: row;
+}
+.tma-binding-modal-authorize.message-box-modal .action .btn {
+  flex: 1 1 0 !important;
+  width: auto !important;
+}
+.tma-register-or-login-modal.message-box-modal .action {
+  flex-direction: column !important;
+}
+.tma-register-or-login-modal.message-box-modal .action .btn {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+}
+.light-theme .tma-binding-modal-authorize-overlay,
+.light-theme .tma-register-or-login-modal-overlay {
+  background: radial-gradient(140% 90% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.14) 0%, transparent 60%), rgb(from #000 r g b/0.5);
+}
+.light-theme .tma-binding-modal-authorize.message-box-modal .modal-content,
+.light-theme .tma-register-or-login-modal.message-box-modal .modal-content {
+  border-color: rgb(from var(--base-color-primary) r g b/0.35) !important;
+  background: radial-gradient(130% 110% at 50% 0%, rgb(from var(--base-color-primary) r g b/0.12) 0%, transparent 55%), var(--base-color-background-layout) !important;
+  box-shadow: 0 24px 60px rgb(from #000 r g b/0.18);
+}
+.light-theme .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-secondary, .light-theme .tma-binding-modal-authorize.message-box-modal .action .btn.btn-confirm-cancel,
+.light-theme .tma-register-or-login-modal.message-box-modal .action .btn.btn-system-secondary,
+.light-theme .tma-register-or-login-modal.message-box-modal .action .btn.btn-confirm-cancel {
+  border-color: var(--base-color-border) !important;
+}
+.light-theme .tma-binding-modal-authorize.message-box-modal .action .btn.btn-system-secondary:hover, .light-theme .tma-binding-modal-authorize.message-box-modal .action .btn.btn-confirm-cancel:hover,
+.light-theme .tma-register-or-login-modal.message-box-modal .action .btn.btn-system-secondary:hover,
+.light-theme .tma-register-or-login-modal.message-box-modal .action .btn.btn-confirm-cancel:hover {
+  background: rgb(from #000 r g b/0.04) !important;
+}

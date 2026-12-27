@@ -1,0 +1,65 @@
+/* From theme-manager ufogame widgets/w-game-provider.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+section.game_provider_horizontal_list-widget {
+  max-width: 100% !important;
+}
+section.game_provider_horizontal_list-widget .game-provider-wrapper .game-provider-header {
+  display: none;
+}
+section.game_provider_horizontal_list-widget .game-provider-wrapper .game-provider-slider-container {
+  display: none;
+}
+@media (min-width: 1024px) {
+  section.game_provider_horizontal_list-widget .game-provider-wrapper .game-provider-slider-container {
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+  }
+  section.game_provider_horizontal_list-widget .game-provider-wrapper .game-provider-slider-container #slideLeft {
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    width: 30px;
+    height: 100%;
+  }
+  section.game_provider_horizontal_list-widget .game-provider-wrapper .game-provider-slider-container #slideRight {
+    position: absolute;
+    right: 0;
+    z-index: 1;
+    width: 30px;
+    height: 100%;
+  }
+}
+section.game_provider_horizontal_list-widget .game-provider-wrapper span .game-provider-list {
+  display: grid;
+  grid-auto-flow: column;
+  scroll-behavior: smooth;
+  overflow-x: scroll;
+  -ms-overflow-style: none;
+  width: 100%;
+  gap: 0 16px !important;
+}
+section.game_provider_horizontal_list-widget .game-provider-wrapper span .game-provider-list .game-provider-list-item {
+  background: transparent;
+  height: 60px;
+  overflow: hidden;
+  position: relative;
+}
+section.game_provider_horizontal_list-widget .game-provider-wrapper span .game-provider-list .game-provider-list-item img {
+  object-fit: contain;
+  height: 100%;
+  width: 100%;
+  filter: grayscale(100%) invert(50%);
+}
+@media (min-width: 1024px) {
+  section.game_provider_horizontal_list-widget .game-provider-wrapper span .game-provider-list {
+    grid-auto-columns: calc((100% - 120px) / 9);
+    gap: 16px !important;
+    overflow: hidden;
+    width: calc(100% - 60px);
+    margin: auto;
+  }
+}

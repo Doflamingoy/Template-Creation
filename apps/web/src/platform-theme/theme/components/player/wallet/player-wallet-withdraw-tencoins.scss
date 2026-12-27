@@ -1,0 +1,261 @@
+/* From theme-manager ufogame components/player/wallet/player-wallet-withdraw-tencoins.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.tencoin-withdrawal-container .tencoin-withdrawal-form .payment-amount-suggested button, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:first-of-type, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:last-of-type {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .payment-amount-suggested button, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:first-of-type, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:last-of-type {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .payment-amount-suggested button:hover, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:hover:first-of-type, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:hover:last-of-type {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:last-of-type {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:last-of-type, .tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action body.light-theme button:last-of-type {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:not(:disabled):hover:last-of-type {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:active:last-of-type {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.tencoin-withdrawal-container > h1 {
+  display: none;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form > h2 {
+  display: none;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .payment-amount-suggested {
+  margin-top: 30px;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .payment-amount-suggested p {
+  font-size: var(--base-font-size-sm);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .payment-amount-suggested button {
+  display: inline-block;
+  width: 28.5714285714%;
+  margin: 4px;
+  background-color: var(--base-color-background-chip);
+  padding: var(--base-button-padding);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-payment p {
+  font-size: var(--base-font-size-sm);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-payment button div label {
+  margin: 0;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .base-input-container {
+  padding: var(--main-content-padding-sm) 0;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .base-input-container label {
+  font-size: var(--base-font-size-sm);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .base-input-container .base-input-wrapper {
+  margin: 0;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action {
+  margin: 8px 0;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:first-of-type {
+  width: 100%;
+  border: 2px solid var(--base-color-background-chip);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form .tencoin-withdrawal-action button:last-of-type {
+  width: 100%;
+  font-weight: var(--base-font-weight-bolder);
+  color: #000;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent {
+  background-color: var(--base-color-background-layout);
+  border-radius: var(--base-card-border-radius);
+  padding: var(--base-card-padding);
+  margin-top: 20px;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .tencoin-withdrawal-recent-header {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .tencoin-withdrawal-recent-header h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  font-size: var(--base-font-size-lg);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .tencoin-withdrawal-recent-header h2 i {
+  margin-left: unset !important;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .tencoin-withdrawal-recent-header button {
+  color: var(--base-color-text-primary) !important;
+  background: var(--base-color-background-chip) !important;
+  margin-top: 16px;
+  position: unset !important;
+  padding: 6px 12px !important;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile {
+  padding: 0;
+  margin: 0;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show {
+  margin: 0;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--base-padding);
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  transition: var(--base-transition);
+  min-height: 70px;
+  overflow: auto;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li p:first-child {
+  font-size: var(--base-font-size-xs);
+  font-weight: var(--base-font-weight);
+  color: var(--base-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li p:last-child {
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  word-break: break-all;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li:first-child p:last-child {
+  font-family: Courier New, monospace;
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-secondary);
+  letter-spacing: 0px;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li:nth-child(3) p:last-child {
+  font-size: var(--base-font-size-xl);
+  color: var(--base-color-primary);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li:last-child p:last-child {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: var(--base-font-size-sm);
+  font-weight: var(--base-font-weight-bold);
+  background-color: var(--base-color-background-chip);
+  color: var(--base-color-primary);
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show ul li:last-child p:last-child:before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: pulse 2s infinite;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.cancel-section {
+  display: none;
+}
+.tencoin-withdrawal-container .tencoin-withdrawal-form.disabled {
+  display: none;
+}
+@media (min-width: 768px) {
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent .withdraw-mobile .row.show {
+    width: 100%;
+  }
+}
+@media (min-width: 1024px) {
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table thead {
+    display: none;
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+    padding: var(--base-padding);
+    background-color: var(--base-color-background-surface);
+    border-radius: var(--base-border-radius);
+    transition: var(--base-transition);
+    min-height: 70px;
+    overflow: auto;
+    font-size: var(--base-font-size-md);
+    font-weight: var(--base-font-weight-bold);
+    color: var(--base-color-text-primary);
+    word-break: break-all;
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:before {
+    content: "TransactionId";
+    font-size: var(--base-font-size-xs);
+    font-weight: var(--base-font-weight);
+    color: var(--base-color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td .text {
+    width: 100%;
+    font-family: Courier New, monospace;
+    font-size: var(--base-font-size-md);
+    color: var(--base-color-text-secondary);
+    letter-spacing: 0px;
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:first-child {
+    grid-column: 1/-1;
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:nth-child(2):before {
+    content: "Date";
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:nth-child(4):before {
+    content: "Method";
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:nth-child(5):before {
+    content: "Comment";
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:nth-child(6) {
+    color: var(--base-color-primary);
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td:nth-child(6):before {
+    content: "Status";
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td.money {
+    font-size: var(--base-font-size-xl);
+    color: var(--base-color-primary);
+  }
+  .tencoin-withdrawal-container .tencoin-withdrawal-recent table tbody tr td.money:before {
+    content: "AMOUNT";
+  }
+}

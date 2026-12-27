@@ -1,0 +1,1032 @@
+/* From theme-manager ufogame pages/sports/sevenplay-sports.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:hover:last-of-type {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type, .w-7play-sports-container .multi-game-currency-switcher figure .buttons body.light-theme button:last-of-type {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:not(:disabled):hover:last-of-type {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:active:last-of-type {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+._selected_1tdje_18,
+._error_11sfs_21,
+._success_5gqa0_102 {
+  color: #000000 !important;
+}
+.w-7play-sports-container {
+  width: calc(100% + 32px) !important;
+  left: -16px;
+  top: -16px;
+  height: calc(100dvh - 120px) !important;
+}
+.w-7play-sports-container .loader-wrapper {
+  height: calc(100dvh - 140px);
+}
+.w-7play-sports-container .loader-wrapper .loader {
+  content: none;
+  animation: none;
+  border: none;
+  display: block;
+  height: 332px;
+  width: 460px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.w-7play-sports-container .w-7play-sports-widget-content {
+  height: 100% !important;
+  min-height: 100% !important;
+}
+.w-7play-sports-container .w-7play-sports-widget-content .mobile1 ._mobile_1yjow_11 {
+  padding-bottom: 0;
+}
+.w-7play-sports-container .w-7play-sports-widget-content [class*=_liveScoreboard] [class*=_header] {
+  background-color: var(--base-color-background-surface);
+}
+.w-7play-sports-container .w-7play-sports-widget-content [class*=_liveScoreboard] [class*=_header] span:not([class*=_icon]) {
+  color: #fff;
+}
+.w-7play-sports-container .w-7play-sports-widget-content [class*=_liveScoreboard] [class*=_header] [class*=_icon]::before {
+  color: #fff;
+}
+.w-7play-sports-container .w-7play-sports-widget-content [class*=_oddItem_1640p]:hover {
+  filter: brightness(1.2);
+}
+.w-7play-sports-container .multi-game-currency-switcher {
+  background: transparent !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure {
+  max-width: 755px;
+  text-align: center;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--base-font-size-md);
+  border-radius: var(--base-card-border-radius);
+  backdrop-filter: blur(6px) brightness(0.9);
+  z-index: 2;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure p {
+  font-family: var(--base-font-family) !important;
+  font-weight: 500;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure h1 span {
+  font-weight: var(--base-font-weight-bold);
+  white-space: nowrap;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure h1 button {
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-button-border-radius) !important;
+  padding: 7px 5px !important;
+  transition: 0.2s ease;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure h1 button span,
+.w-7play-sports-container .multi-game-currency-switcher figure h1 button i {
+  color: var(--base-font-text-primary) !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure h1 button:active {
+  transform: translateY(1px);
+}
+.w-7play-sports-container .multi-game-currency-switcher figure h1 button:hover {
+  filter: brightness(0.85);
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons {
+  margin: 25px 0 10px !important;
+  display: flex;
+  flex-direction: row-reverse;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button {
+  color: white;
+  border: none !important;
+  border-radius: var(--base-border-radius) !important;
+  font-size: var(--base-font-size);
+  font-weight: var(--base-font-weight-bold);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: none;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:first-of-type {
+  background: var(--base-color-background-chip) !important;
+}
+.light-theme .w-7play-sports-container .multi-game-currency-switcher figure .buttons button:first-of-type {
+  filter: brightness(0.7);
+  color: var(--base-color-text-primary);
+  border: none;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:hover {
+  transform: none !important;
+  filter: brightness(0.8);
+}
+.light-theme .w-7play-sports-container .multi-game-currency-switcher figure .buttons button:hover {
+  filter: brightness(0.8);
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type {
+  color: black;
+  border: none !important;
+  border-radius: var(--base-border-radius) !important;
+  font-size: var(--base-font-size);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type .fa-play {
+  margin-right: 8px;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .buttons button:last-of-type:hover {
+  transform: none !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher {
+  background-color: var(--base-color-background-layout) !important;
+  border-radius: var(--base-border-radius) !important;
+  padding: 16px !important;
+  width: 380px;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .search {
+  border: 2px solid var(--base-color-background-panel);
+  background-color: transparent;
+  border-radius: 8px;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .search input {
+  font-family: var(--base-font-family);
+  letter-spacing: 0.05em;
+  padding: 10px 12px;
+  width: 100%;
+  font-size: 16px !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .search i {
+  color: white;
+  opacity: 0.5;
+  margin-left: 8px;
+  display: none;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li {
+  display: flex;
+  align-items: center;
+  border-radius: var(--base-button-border-radius) !important;
+  padding: 10px 16px !important;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  background-color: var(--base-color-background-panel) !important;
+}
+.light-theme .w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li {
+  background-color: var(--base-color-background-chip) !important;
+  transition: all 0.2s ease;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li:not(:first-child) {
+  margin-top: 12px !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li:not(:last-of-type) {
+  margin-bottom: unset !important;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li:hover {
+  background-color: var(--base-color-background-chip) !important;
+  transform: none !important;
+}
+.light-theme .w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li:hover {
+  filter: brightness(90%);
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li img {
+  margin: 0 12px 0 0 !important;
+  width: 20px;
+  height: 20px;
+}
+.w-7play-sports-container .multi-game-currency-switcher figure .switcher .currencies li span {
+  font-weight: var(--base-font-weight-bold) !important;
+  font-size: 14px !important;
+}
+@media (min-width: 768px) {
+  .w-7play-sports-container {
+    width: calc(100% + 80px) !important;
+    left: -40px;
+    top: -40px;
+    height: calc(100dvh - 60px) !important;
+    margin-bottom: -40px;
+    position: relative;
+    overflow: auto;
+  }
+  .w-7play-sports-container .w-7play-sports-widget-content .mobile1 ._mobile_1yjow_11 {
+    padding-bottom: 0;
+  }
+  .w-7play-sports-container .multi-game-currency-switcher figure {
+    padding: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .w-7play-sports-container .w-7play-sports-widget-content .mobile1 ._mobile_1yjow_11 {
+    padding-bottom: 0;
+  }
+}
+.light-theme .w-7play-sports-container #sport-main-container {
+  background-color: #f0f2f8;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_page_1el9k] {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] {
+  background-color: #ffffff !important;
+  border-right: 1px solid #e0e3f0;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_nav_3b5hq] a {
+  color: #4a4f6e !important;
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_nav_3b5hq] a svg path {
+  fill: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_nav_3b5hq] a[class*=_active_3b5hq] {
+  color: #1a1d2e !important;
+  background-color: rgba(0, 0, 0, 0.06) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_nav_3b5hq] a[class*=_active_3b5hq] svg path {
+  fill: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_nav_3b5hq] a:hover {
+  background-color: rgba(0, 0, 0, 0.06) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sportItem_biq71_1] {
+  color: #4a4f6e !important;
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sportItem_biq71_1][class*=_active_biq71] {
+  color: #1a1d2e !important;
+  background-color: rgba(0, 0, 0, 0.06) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sportItem_biq71_1]:hover {
+  background-color: rgba(0, 0, 0, 0.06) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] ._sportItem_biq71_1 ._icon_biq71_46::before {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_separator_] {
+  background-color: #e0e3f0 !important;
+  opacity: 1 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_header_1gu6q] {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_header_1gu6q]:hover {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_header_1gu6q] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_header_1gu6q] [class*=_arrow_1gu6q] path {
+  fill: #9497ad !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_tournamentsContainer_1gu6q] > div {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_tournament_1gu6q] {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_tournament_1gu6q]:hover {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_tournament_1gu6q] [class*=_name_1gu6q] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_tournament_1gu6q] [class*=_icon_1gu6q] {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] {
+  background-color: #ffffff !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_header_vn63y] {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_header_vn63y]:hover {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_header_vn63y] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_prematchTournamentsContainer_vn63y] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_prematchTournamentsContainer_vn63y] [class*=_tournamentItem_hys0z] {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_prematchTournamentsContainer_vn63y] [class*=_tournamentItem_hys0z]:hover {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_prematchRegionsContainer_1gw6q] [class*=_region_vn63y] [class*=_prematchTournamentsContainer_vn63y] [class*=_tournamentItem_hys0z] * {
+  color: #1a1d2e !important;
+  background-color: transparent !important;
+  fill: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q] {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q]:hover {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q] [class*=_icon_1gw6q] {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q] [class*=_icon_1gw6q] svg path {
+  fill: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q] [class*=_name_1gw6q] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q] [class*=_gamesCount_1gw6q] {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_sideBar_3b5hq] [class*=_sport_1gw6q] [class*=_header_1gw6q] [class*=_arrow_1gw6q] path {
+  fill: #9497ad !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_center_1el9k] {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_69qgg] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_69qgg] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_body_69qgg] {
+  background-color: #f0f2f8 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_body_69qgg] > div {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_day_69qgg] {
+  background-color: #ffffff !important;
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_games_69qgg] {
+  background-color: #ffffff !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_ypha7] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_ypha7] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_buttons_ypha7] a:not([class*=_active_ypha7]) {
+  background-color: #e8eaf2 !important;
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_xngt3] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] {
+  background-color: #ffffff !important;
+  border-color: #d0d5e8 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_qrhtk],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_12pgq],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_qrhtk],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_12pgq] {
+  border-bottom: 1px solid #e0e3f0;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_qrhtk] [class*=_regionTournamnet_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_qrhtk] [class*=_regionTournamnet_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_12pgq] [class*=_regionTournamnet_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_12pgq] [class*=_regionTournamnet_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_qrhtk] [class*=_regionTournamnet_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_qrhtk] [class*=_regionTournamnet_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_12pgq] [class*=_regionTournamnet_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_12pgq] [class*=_regionTournamnet_12pgq] span {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_qrhtk] [class*=_svg_qrhtk] [class*=_icon_qrhtk]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_qrhtk] [class*=_svg_12pgq] [class*=_icon_12pgq]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_12pgq] [class*=_svg_qrhtk] [class*=_icon_qrhtk]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_12pgq] [class*=_svg_12pgq] [class*=_icon_12pgq]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_qrhtk] [class*=_svg_qrhtk] [class*=_icon_qrhtk]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_qrhtk] [class*=_svg_12pgq] [class*=_icon_12pgq]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_12pgq] [class*=_svg_qrhtk] [class*=_icon_qrhtk]::before,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_12pgq] [class*=_svg_12pgq] [class*=_icon_12pgq]::before {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_qrhtk] [class*=_favoriteItem_12pgq] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_header_12pgq] [class*=_favoriteItem_12pgq] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_qrhtk] [class*=_favoriteItem_12pgq] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_header_12pgq] [class*=_favoriteItem_12pgq] svg path {
+  fill: #9497ad !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_leftSide_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_rightSide_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_leftSide_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_rightSide_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_leftSide_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_rightSide_qrhtk] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_leftSide_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_rightSide_12pgq] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_center_qrhtk] [class*=_startTime_qrhtk],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_center_qrhtk] [class*=_startTime_qrhtk] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_center_qrhtk] [class*=_startDate_qrhtk],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_center_qrhtk] [class*=_startDate_qrhtk] {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_time_12pgq] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_time_12pgq] span {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_qrhtk] [class*=_teamScores_12pgq],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_item_12pgq] [class*=_teamScores_12pgq] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_oddItem_1votw] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_oddItem_1votw]:hover {
+  background-color: #eef0f8 !important;
+  z-index: 0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_oddItem_1votw]:hover::before {
+  background-color: #eef0f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_oddItem_1votw] [class*=_name_1votw] {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_oddItem_1votw] [class*=_value_1votw] {
+  color: #1a1d2e !important;
+  font-weight: 600;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_oddItem_1votw] [class*=_lock_1votw] path {
+  fill: #9497ad !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketRow_1s0yv] div:not(:first-child)::before {
+  background-color: #c4c7d4 !important;
+  opacity: 1 !important;
+  z-index: 2 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] {
+  background-color: #f0f2f8 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] button,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] select,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] input {
+  background-color: #ffffff !important;
+  color: #1a1d2e !important;
+  border-color: #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] button *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] select *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] input * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] button svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] select svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_5cku3] input svg {
+  filter: invert(1) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e0e3f0;
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] svg {
+  filter: invert(1) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] img {
+  filter: invert(1) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] * {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] ._sportItem_biq71_1 ._icon_biq71_46::before {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] ._sportItem_biq71_1._active_biq71_27 ._icon_biq71_46::before {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] [class*=_active_],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] [class*=_selected_] {
+  color: #1a1d2e !important;
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  border-color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] [class*=_active_] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveSportsContainer_5cku3] [class*=_selected_] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveTournamentsContainer_1pav7] {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1xzxb] {
+  background-color: #ffffff !important;
+  border: 1px solid #e0e3f0 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1xzxb] [class*=_name_1xzxb] {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1xzxb] [class*=_games_1xzxb] {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1xzxb] * {
+  color: #1a1d2e !important;
+  border-color: #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1xzxb] > div:not(:first-child) {
+  background-color: #ffffff !important;
+  border-top: 1px solid #e0e3f0;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1xzxb] > div:not(:first-child):hover {
+  background-color: #f5f7fc !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_home_xngt3] {
+  background-color: #f0f2f8 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_oubea] {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_nsj9f] [class*=_selected_nsj9f],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_filter_xngt3] [class*=_selected_nsj9f] {
+  background-color: #ffffff !important;
+  color: #1a1d2e !important;
+  border-color: #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_nsj9f] [class*=_selected_nsj9f] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_filter_xngt3] [class*=_selected_nsj9f] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_nsj9f] [class*=_container_of4i5],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_filter_xngt3] [class*=_container_of4i5] {
+  background-color: #ffffff !important;
+  border-color: #e0e3f0 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_nsj9f] [class*=_container_of4i5] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_filter_xngt3] [class*=_container_of4i5] * {
+  color: #1a1d2e !important;
+  background-color: #ffffff !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_nsj9f] [class*=_container_of4i5] *:hover,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_filter_xngt3] [class*=_container_of4i5] *:hover {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_empty_1gg4u] {
+  background-color: #eef0f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_wci68],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_markets_wci68],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_asgmq],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_markets_asgmq] {
+  background-color: #ffffff !important;
+  color: #1a1d2e !important;
+  border-color: #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_verticalContainer_1ha2n] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1gg4u] {
+  background-color: transparent !important;
+  border-color: #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1gg4u] [class*=_type_1gg4u] {
+  color: #6b7094 !important;
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1gg4u] [class*=_odds_1gg4u] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1tdje] {
+  background-color: #eef0f8 !important;
+  border-color: #e0e3f0 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1tdje]:hover {
+  filter: brightness(0.92);
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_container_1tdje] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_p36yv] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_header_p36yv] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrow_5cku3],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrow_5cku3],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrow_oubea],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrow_oubea],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrowContainer_oubea],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrowContainer_oubea] {
+  background-color: #ffffff !important;
+  color: #1a1d2e !important;
+  border-color: #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrow_5cku3] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrow_5cku3] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrow_oubea] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrow_oubea] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrowContainer_oubea] *,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrowContainer_oubea] * {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrow_5cku3] svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrow_5cku3] svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrow_oubea] svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrow_oubea] svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_rightArrowContainer_oubea] svg,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_leftArrowContainer_oubea] svg {
+  filter: invert(1) !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] {
+  background-color: #ffffff !important;
+  border-left: 1px solid #e0e3f0;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] section[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] header[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] aside[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] ul[class] {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_1a7wn] {
+  background-color: #eef1f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] span[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] p[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] a[class] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] svg circle,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] svg rect {
+  fill: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_icon_1a7wn]::before {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_name_1a7wn] > span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_search_1a7wn] input {
+  background-color: transparent !important;
+  color: #1a1d2e !important;
+  border-color: #d0d5e8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_search_1a7wn] input::placeholder {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_search_1a7wn] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_search_1a7wn] svg circle,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_search_1a7wn] svg rect {
+  fill: #4a4f6e !important;
+  stroke: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_dropdown_1a7wn],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] button[class*=_dropdown_1a7wn] {
+  background-color: #e2e6f2 !important;
+  border-color: #d0d5e8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_lockIcon_1a7wn],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] button[class*=_lockIcon_1a7wn] {
+  background-color: #e2e6f2 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_tab_w84pw],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] button[class*=_tab_w84pw] {
+  background-color: #e2e6f2 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_buttons_w84pw] {
+  background-color: #dde1f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_button_mw2ok] {
+  color: #4a4f6e !important;
+  background-color: #dde1f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_button_mw2ok] span {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_button_mw2ok][class*=_selected_mw2ok] {
+  color: #1a1d2e !important;
+  background-color: #ffffff !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_button_mw2ok][class*=_selected_mw2ok] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_button_mw2ok][class*=_disabled_mw2ok] {
+  opacity: 0.45;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_buttons_11sfs],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_buttons_8vdc1] {
+  background-color: #e2e6f2 !important;
+  border-color: #d0d5e8 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_buttons_11sfs] > div,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_buttons_8vdc1] > div {
+  border-left-color: #9497ad !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_betSlipItem_11sfs] {
+  background-color: #f0f2f9 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_betSlipItem_11sfs] span[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_betSlipItem_11sfs] p[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_betSlipItem_11sfs] div[class] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_footer_11sfs] {
+  background-color: #e2e6f2 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_footer_11sfs] span[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_footer_11sfs] p[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_footer_11sfs] div[class] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_footer_11sfs] div[class*=_return_11sfs] span:not([class]) {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_inputContainer_11sfs],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_inputContainer_8vdc1] {
+  border: 1px solid #d0d5e8 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_inputContainer_11sfs] div,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_inputContainer_11sfs] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_inputContainer_8vdc1] div,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_inputContainer_8vdc1] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_inputContainer_11sfs] input,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_inputContainer_8vdc1] input,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] [class*=_betSlipItem_11sfs] input {
+  background-color: #ffffff !important;
+  color: #1a1d2e !important;
+  border-color: #d0d5e8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_stakeReturn_8vdc1] {
+  background-color: #e2e6f2 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_stakeReturn_8vdc1] span[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_stakeReturn_8vdc1] p[class],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_stakeReturn_8vdc1] div[class] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_stakeReturn_8vdc1] p {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_placeBet_],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] button[class*=_placeBet_],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] a[class*=_placeBet_],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] div[class*=_login],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] button[class*=_login],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_right_1el9k] a[class*=_login] {
+  background-color: #00e676 !important;
+  color: #000000 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_empty_14d51] {
+  background-color: #eef0f8 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_empty_14d51] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_empty_14d51] p,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_empty_14d51] div {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_select_1w7tn] {
+  background-color: #e2e6f2 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_select_1w7tn] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_select_1w7tn] div {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_breadcrumbs] {
+  background-color: #e2e6f2 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_breadcrumbs] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_breadcrumbs] a {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_vueo0],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_qdre9] {
+  background-color: #e2e6f2 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_vueo0] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_vueo0] svg circle,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_vueo0] svg rect,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_qdre9] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_qdre9] svg circle,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_arrow_qdre9] svg rect {
+  fill: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_header],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_body],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_header],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_body] {
+  background-color: #ffffff !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_header] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_header] p,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_header] div,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_body] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_body] p,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_body] div,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_header] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_header] p,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_header] div,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_body] span,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_body] p,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_body] div {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_desktopPrematchGame] [class*=_header],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard] [class*=_header] {
+  background-color: #e2e6f2 !important;
+  border-bottom: 1px solid #e0e3f0 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_1m9gl] [class*=_selected_1m9gl] {
+  color: #1a1d2e !important;
+  border-bottom-color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_1m9gl] [class*=_selected_1m9gl] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_1m9gl] [class]:not([class*=_selected_1m9gl]) {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_1m9gl] [class]:not([class*=_selected_1m9gl]) span {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_searchIcon_1m9gl] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_searchIcon_1m9gl] svg circle,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_searchIcon_1m9gl] svg rect,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_collapseButton_1m9gl] svg path,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_collapseButton_1m9gl] svg circle,
+.light-theme .w-7play-sports-container #sport-main-container [class*=_collapseButton_1m9gl] svg rect {
+  fill: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_4lund] [class*=_selected_4lund] {
+  color: #1a1d2e !important;
+  border-bottom-color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_4lund] [class*=_selected_4lund] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_4lund] [class]:not([class*=_selected_4lund]) {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketTypes_4lund] [class]:not([class*=_selected_4lund]) span {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] {
+  background-color: #ffffff !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_underLiveScoreboard_ltpa1] {
+  background-color: #f0f2f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_header_ltpa1] span {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_header_ltpa1] [class*=_icon_ltpa1]::before {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_status_ltpa1] [class*=_favoriteIcon_ltpa1] path {
+  fill: #9497ad !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_status_ltpa1] span {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_teamNames_ltpa1] div {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_title_ltpa1] {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_title_ltpa1][class*=_selected_ltpa1] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_score_ltpa1] [class*=_scoreInside_ltpa1] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_score_ltpa1][class*=_selected_ltpa1] {
+  background-color: #eef0f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_score_ltpa1][class*=_selected_ltpa1] [class*=_scoreInside_ltpa1] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_ltpa1] [class*=_mainScore_ltpa1] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_header_1k4lv] [class*=_icon_1k4lv]::before {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_teamNames_1k4lv] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_teamNames_1k4lv] [class*=_homeName_1k4lv],
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_teamNames_1k4lv] [class*=_awayName_1k4lv] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_teamNames_1k4lv] [class*=_score_1k4lv] {
+  background-color: #eef1f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_teamNames_1k4lv] [class*=_score_1k4lv] [class*=_mainScore_1k4lv] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_teamNames_1k4lv] [class*=_score_1k4lv] [class*=_halfTime_1k4lv] {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_statistics_1k4lv] {
+  background-color: transparent !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_statistics_1k4lv] > div {
+  background-color: #eef1f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_statistics_1k4lv] > div > div {
+  background-color: transparent;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_liveScoreboard_1k4lv] [class*=_statistics_1k4lv] span {
+  color: #6b7094 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_marketsContainer_1x878] {
+  background-color: #ffffff !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_name_1x878][class*=_opened_1x878] {
+  border-bottom: 1px solid #c4c7d4 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_name_1x878] {
+  background-color: #e2e6f2 !important;
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_name_1x878] span {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_name_1x878] svg path {
+  fill: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_oddItem_1640p] {
+  background-color: #eef1f8 !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_oddItem_1640p]:hover {
+  filter: brightness(0.92);
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_name_1640p] {
+  color: #4a4f6e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_value_1640p] {
+  color: #1a1d2e !important;
+}
+.light-theme .w-7play-sports-container #sport-main-container [class*=_marketGroup_1x878] [class*=_value_1640p] span {
+  color: #1a1d2e !important;
+}

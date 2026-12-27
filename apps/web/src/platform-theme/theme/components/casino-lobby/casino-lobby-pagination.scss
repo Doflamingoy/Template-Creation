@@ -1,0 +1,70 @@
+/* From theme-manager ufogame components/casino-lobby/casino-lobby-pagination.scss, brand-neutral. Generated: do not edit. */
+.casino-lobby-pagination, .casino-lobby-pagination .pagination button, .casino-lobby-pagination .pagination .pagination-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/**
+ * Breakpoints
+ */
+.casino-lobby-pagination {
+  position: sticky;
+  bottom: 0;
+  background-color: rgb(from var(--base-color-background-page) r g b/0.96);
+  padding: 12px;
+  width: 100%;
+}
+.casino-lobby-pagination .pagination {
+  display: flex;
+  gap: 4px;
+}
+.casino-lobby-pagination .pagination button {
+  padding: var(--base-padding);
+  background-color: var(--base-color-background-surface);
+  width: 32px;
+}
+.casino-lobby-pagination .pagination button i {
+  color: var(--base-color-icon);
+  font-size: var(--base-font-size-sm);
+}
+.casino-lobby-pagination .pagination button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+.casino-lobby-pagination .pagination button:not([disabled]):hover {
+  background-color: rgb(from var(--base-color-background-surface) r g b/0.6);
+}
+.casino-lobby-pagination .pagination .pagination-prev {
+  border-top-left-radius: var(--base-button-border-radius);
+  border-bottom-left-radius: var(--base-button-border-radius);
+}
+.casino-lobby-pagination .pagination .pagination-next {
+  border-top-right-radius: var(--base-button-border-radius);
+  border-bottom-right-radius: var(--base-button-border-radius);
+}
+.casino-lobby-pagination .pagination .pagination-page {
+  padding: 4px;
+  gap: 4px;
+  background-color: var(--base-color-background-surface);
+  font-weight: var(--base-font-weight-bold);
+}
+.casino-lobby-pagination .pagination .pagination-page .pagination-page-current {
+  border-radius: var(--base-button-border-radius);
+  background: var(--base-color-background-chip);
+  text-align: center;
+  width: var(--base-button-height);
+  height: 30px;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.casino-lobby-pagination .pagination .pagination-page .pagination-page-current::-webkit-outer-spin-button, .casino-lobby-pagination .pagination .pagination-page .pagination-page-current::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.casino-lobby-pagination .pagination .pagination-page .pagination-page-label {
+  color: var(--base-color-icon);
+}
+.casino-lobby-pagination .pagination .pagination-page .pagination-page-total {
+  color: var(--base-color-text-primary);
+  padding: 4px;
+}

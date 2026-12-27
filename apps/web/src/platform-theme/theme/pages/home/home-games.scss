@@ -1,0 +1,578 @@
+/* From theme-manager ufogame pages/home/home-games.scss, brand-neutral. Generated: do not edit. */
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content button, .home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content button.active, .home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content button:hover, .home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content button.active, .home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container button {
+  background: linear-gradient(312.98deg, #7722e6 -68.1%, #2e3092 5.76%, #352d97 25.65%, #4a28a4 56.9%, #6c1ebb 93.83%, #6f1ebd 96.67%, #7224be 108.04%, #7d35c3 122.24%, #9051cc 136.44%);
+}
+.home-page-container .home-page-games-container {
+  margin-bottom: 16px;
+}
+.home-page-container .w-bti-sports-odds-display {
+  width: 100%;
+  position: relative;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container {
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+  margin: 10px 0;
+  padding: var(----main-content-padding);
+  position: relative;
+  flex-direction: column;
+  background: transparent;
+  /* empty state */
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container h2 {
+  font-weight: 800;
+  font-size: 13.13px;
+  line-height: 24px;
+  letter-spacing: 0;
+  vertical-align: middle;
+  color: white;
+  margin-bottom: 12px;
+  text-transform: lowercase;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container h2:first-letter, .home-page-container .w-bti-sports-odds-display .bti-sports-event-container h2:first-line {
+  text-transform: capitalize;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .left-button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .right-button {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  width: 56px;
+  pointer-events: auto;
+  z-index: 10;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .left-button button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .right-button button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  outline: none;
+  color: #cdd7ff;
+  font-size: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--base-color-background-surface);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: auto;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .left-button button:hover,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .right-button button:hover {
+  transform: scale(1.05);
+  color: #95cdff;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container {
+  position: relative;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container:hover .right-button button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container:hover .left-button button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container:hover .left-button button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container:hover .right-button button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .left-button:hover button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .right-button:hover button {
+  opacity: 1;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .left-button {
+  left: 0;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .right-button {
+  right: 0;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container {
+  width: 100%;
+  display: flex;
+  padding-inline: 8px;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content {
+  gap: 8px;
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  /* Hide scrollbar in IE/older Edge */
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content::-webkit-scrollbar {
+  display: none;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content button {
+  text-wrap: nowrap;
+  font-weight: 600;
+  padding: 0 14px;
+  color: #e6e9ff;
+  background: var(--base-color-background-surface, #323238);
+  border: 2px solid rgba(228, 234, 240, 0.0980392157);
+  transition: all 0.15s ease;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .sport-list-content button:hover {
+  background: #2a2f3f;
+  color: #bfd8ff;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container {
+  width: 100%;
+  display: flex;
+  margin-block: 18px 10px;
+  align-items: center;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content {
+  gap: 16px;
+  width: 100%;
+  display: flex;
+  padding: 2px 8px 2px 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content::-webkit-scrollbar {
+  display: none;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card {
+  min-width: 520px;
+  padding: var(--main-content-padding-lg);
+  cursor: pointer;
+  border-radius: var(--base-button-border-radius);
+  background: var(--base-color-background-surface);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-title-container {
+  display: flex;
+  margin-bottom: 14px;
+  align-items: center;
+  justify-content: space-between;
+  /* Live pill + time */
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-title-container .event-league-name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #b4bcd3;
+  letter-spacing: 0.2px;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-title-container > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-title-container > div span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  color: #0e2616;
+  border-radius: var(--base-button-border-radius);
+  background: #2af06b;
+  text-transform: uppercase;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-title-container > div span::before {
+  content: "▶";
+  font-size: 10px;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-title-container > div .event-date {
+  display: none;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-participants-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 0;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-participants-container p {
+  margin: 0;
+  color: #f4f6ff;
+  font-weight: 700;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-participants-container p:first-child {
+  font-size: 18px;
+  letter-spacing: 0.2px;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-participants-container p:last-child {
+  min-width: 48px;
+  text-align: right;
+  font-size: 32px;
+  font-weight: 900;
+  color: #ffffff;
+  opacity: 0.95;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container {
+  gap: 8px;
+  width: 100%;
+  margin-top: 14px;
+  overflow: visible;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container button {
+  display: inline-flex;
+  gap: 4px;
+  width: 80px;
+  color: #fff;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0%;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container button:hover {
+  transform: translateY(-1px);
+  scale: 1.02;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .event-content .event-content-card .event-odds-container button span:last-child {
+  color: var(--base-color-primary-light);
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .no-current-match {
+  width: 100%;
+  min-height: 280px;
+  font-size: 16px;
+  color: #c5cce0;
+  border-radius: var(--base-button-border-radius);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: var(--base-color-background-surface);
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .event-container-carousel-navigation {
+  gap: 8px;
+  margin-top: 8px;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .event-container-carousel-navigation i {
+  font-size: 6px;
+  color: #3a3f52;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .event-container-carousel-navigation i.carousel-navigation-active-color {
+  color: #9fb7ff;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .left-button button i::before,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .left-button button i::before {
+  content: url("images/ui/chevronRight.svg");
+  transform: rotate(180deg);
+  display: inline-block;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container .right-button button i::before,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container .right-button button i::before {
+  content: url("images/ui/chevronRight.svg");
+  display: inline-block;
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container:hover .right-button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container:hover .right-button {
+  background: linear-gradient(270deg, rgba(38, 35, 38, 0.6) 0%, rgba(10, 12, 18, 0) 100%);
+}
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .events-content-container:hover .left-button,
+.home-page-container .w-bti-sports-odds-display .bti-sports-event-container .sports-list-container:hover .left-button {
+  background: linear-gradient(90deg, rgba(38, 35, 38, 0.6) 0%, rgba(10, 12, 18, 0) 100%);
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-header {
+  margin-bottom: 20px;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-header .header-container i {
+  display: none;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-header .header-container h5 {
+  font-weight: 800;
+  font-size: 13.67px;
+  line-height: 24px;
+  letter-spacing: 0;
+  vertical-align: middle;
+  color: var(--base-color-text-primary);
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft,
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideRight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 8px;
+  border: none;
+  border-radius: var(--base-button-border-radius);
+  background-color: var(--base-color-background-surface);
+  opacity: 0.7;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+  cursor: not-allowed;
+}
+body.light-theme .home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft,
+body.light-theme .home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideRight {
+  background-color: var(--base-color-background-chip);
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft.shown,
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideRight.shown {
+  background-color: var(--base-color-background-surface);
+  opacity: 1;
+  cursor: pointer;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft i,
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideRight i {
+  display: none;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft::before,
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideRight::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background-image: url("images/ui/chevronRight.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft:not(.shown)::before,
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideRight:not(.shown)::before {
+  opacity: 0.5;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-slider-container #slideLeft::before {
+  transform: rotate(180deg);
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer.horizontal {
+  gap: 12px !important;
+  grid-auto-columns: unset !important;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card.see-all-card {
+  position: absolute;
+  right: 74px;
+  bottom: calc(100% + 14px);
+  z-index: 1;
+  min-width: fit-content;
+  height: fit-content;
+  padding: 0;
+  background: transparent;
+  border-radius: var(--base-button-border-radius);
+  box-shadow: none;
+  cursor: pointer;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card.see-all-card a {
+  width: auto;
+  height: auto;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card.see-all-card a .see-all-container {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 32px;
+  padding: 8px;
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  cursor: pointer;
+}
+body.light-theme .home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card.see-all-card a .see-all-container {
+  background-color: var(--base-color-background-chip);
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card.see-all-card a .see-all-container .carousel-control-next-icon {
+  width: 12px !important;
+  height: 12px !important;
+  background-image: url("images/ui/chevronRight.svg");
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card.see-all-card a .see-all-container .see-all-label {
+  font-weight: bold;
+  font-size: 12px !important;
+  text-transform: capitalize;
+  margin-top: 0;
+  color: var(--base-color-text-primary);
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card a {
+  border-radius: var(--base-card-border-radius);
+  height: 193px;
+  padding-top: 0;
+  width: 135px;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer .game-lobby-renderer-card a img {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--base-card-border-radius);
+  object-fit: fill;
+}
+.home-page-container .home-page-games-container .game-lobby-wrapper.bob-game-originals .game-lobby-renderer.horizontal {
+  display: flex;
+  gap: 12px;
+}
+.home-page-container .home-page-promo-banner-container {
+  max-width: var(--main-content-width);
+  margin: 30px auto;
+  padding: 32px;
+  border-radius: var(--base-card-border-radius);
+  background-image: none;
+  background-color: rgba(23, 26, 26, 0.7);
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 22.31px;
+  line-height: 32px;
+  letter-spacing: 0;
+  vertical-align: middle;
+  text-shadow: 2px 2px 5px black;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text .text-percentage {
+  color: var(--base-color-primary);
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text .text-label {
+  color: var(--base-color-text-primary);
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos .payment-logo {
+  height: 24px;
+  width: auto;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto .crypto-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+.light-theme .home-page-container .w-bti-sports-odds-display .bti-sports-event-container h2 {
+  color: var(--base-color-text-primary) !important;
+  font-weight: var(--base-font-weight-bold);
+}
+.light-theme .home-page-container .home-page-promo-banner-container {
+  background-color: var(--base-color-background-layout) !important;
+}
+.light-theme .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text .text-percentage {
+  color: var(--base-color-text-brand) !important;
+}
+.light-theme .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos img {
+  filter: brightness(0.8) contrast(1.2) saturate(1.2);
+}
+.light-theme .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto .crypto-icon img {
+  filter: brightness(0.9) contrast(1.2) saturate(1.2);
+}
+/* Mobile View */
+@media (min-width: 420px) {
+  .home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-header .header-container h5 {
+    font-size: 14.25px;
+  }
+  .home-page-container .home-page-promo-banner-container {
+    background-position: 16%;
+  }
+}
+/* Tablet View */
+@media (min-width: 768px) {
+  .home-page-container .home-page-games-container {
+    padding: 0 0 16px;
+    margin-bottom: 0;
+  }
+  .home-page-container .home-page-promo-banner-container {
+    background-position: 8%;
+    margin: 0 0 16px;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+    width: 85%;
+    margin-left: 28%;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods,
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto {
+    justify-content: center;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods {
+    width: 80%;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos {
+    gap: 1.5rem;
+  }
+}
+/* Laptop View */
+@media (min-width: 1024px) {
+  .home-page-container .home-page-promo-banner-container {
+    background-position: 2%;
+    padding: 32px 0px;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+    margin-left: 30%;
+  }
+}
+/* Desktop View */
+@media (min-width: 1200px) {
+  .home-page-container .home-page-games-container .game-lobby-wrapper.bob-game-originals .game-lobby-renderer.horizontal {
+    gap: 24px;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    min-width: 80%;
+    margin-left: 190px;
+    gap: 3%;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-text {
+    justify-content: center;
+    white-space: nowrap;
+    flex: 2.5 1 0;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods {
+    justify-content: center;
+    flex: 3.5 1 0;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-payment-methods .payment-logos {
+    gap: 12px;
+  }
+  .home-page-container .home-page-promo-banner-container .home-page-promo-banner-wrapper .home-page-promo-banner-crypto {
+    flex: 3.3 1 0;
+    margin-left: 10px;
+    padding-right: 70px;
+  }
+}
+/* Ovverride the specific modernSkin rule for mobile because the important rule is causing issues */
+@media only screen and (max-width: 375px) {
+  #modernSkin .content-wrapper .home-page-container .home-page-games-container .game-lobby-wrapper .game-lobby-renderer.horizontal {
+    grid-auto-columns: unset !important;
+  }
+  #modernSkin .content-wrapper .home-page-container .nm-widget .game-lobby-header .header-container h5 {
+    font-size: 13.67px !important;
+  }
+}

@@ -1,0 +1,15 @@
+/* From theme-manager ufogame components/shared/base-checkbox.scss, brand-neutral. Generated: do not edit. */
+.base-checkbox-container {
+  align-items: center;
+  height: unset !important;
+}
+.base-checkbox-container .base-checkbox-icon {
+  background-color: transparent !important;
+  border-width: 1.5px !important;
+  border-color: var(--base-color-background-chip) !important;
+  border-radius: 6px !important;
+  top: unset !important;
+}
+.base-checkbox-container .base-checkbox-input:checked ~ .base-checkbox-icon {
+  background-color: var(--base-color-primary) !important;
+}

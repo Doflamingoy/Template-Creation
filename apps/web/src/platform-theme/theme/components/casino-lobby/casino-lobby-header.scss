@@ -1,0 +1,39 @@
+/* From theme-manager ufogame components/casino-lobby/casino-lobby-header.scss, brand-neutral. Generated: do not edit. */
+.casino-lobby-header .casino-lobby-header-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.casino-lobby-header .casino-lobby-header-navigation {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.casino-lobby-header .casino-lobby-header-navigation:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.casino-lobby-header .casino-lobby-header-navigation:hover {
+  box-shadow: inset 0 0 0 10em rgba(255, 255, 255, 0.1);
+}
+body.light-theme .casino-lobby-header .casino-lobby-header-navigation:hover, .casino-lobby-header body.light-theme .casino-lobby-header-navigation:hover {
+  box-shadow: inset 0em 0em 0em 10em rgba(0, 0, 0, 0.1);
+}
+.casino-lobby-header {
+  display: flex;
+  gap: var(--base-gap);
+  align-items: center;
+  margin-top: var(--base-padding);
+  margin-bottom: var(--base-padding);
+}
+.casino-lobby-header .casino-lobby-header-navigation {
+  background-color: var(--base-color-background-surface);
+  right: var(--main-content-padding-lg);
+  width: var(--base-button-height);
+  height: var(--base-button-height);
+  font-size: var(--base-font-size-md) !important;
+}
+.casino-lobby-header .casino-lobby-header-title {
+  font-size: var(--base-font-size-xl);
+  font-weight: var(--base-font-weight-bold);
+}

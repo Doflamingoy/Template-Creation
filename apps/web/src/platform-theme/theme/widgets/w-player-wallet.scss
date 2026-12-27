@@ -1,0 +1,437 @@
+/* From theme-manager ufogame widgets/w-player-wallet.scss, brand-neutral. Generated: do not edit. */
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button:hover, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next:hover, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button {
+  background: linear-gradient(33.25deg, var(--base-color-primary-dark) -48.91%, var(--base-color-primary-light) 3.39%, var(--base-color-primary) 55.69%);
+  border-top: 2px solid var(--base-color-primary);
+  border-bottom: 2px var(--base-color-primary-light) solid;
+  box-shadow: 0px 0px 12px 0px rgb(from var(--base-color-primary-light) r g b / 0.3);
+  transition: all 0.3s ease-out;
+  font-family: var(--base-font-family);
+  font-weight: var(--base-font-weight-bold);
+  color: #000;
+}
+body.light-theme .logged-in .main-wrapper #app_header .header-container #player-wallet > button, .logged-in .main-wrapper #app_header .header-container body.light-theme #player-wallet > button, body.light-theme .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container body.light-theme .btn-next, body.light-theme .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container body.light-theme button {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid var(--base-color-primary-light);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button:not(:disabled):hover, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next:not(:disabled):hover, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button:not(:disabled):hover {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  filter: saturate(1.1) brightness(1);
+  transition: all 0.3s ease-out;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button:active, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next:active, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button:active {
+  box-shadow: 0 2px 16px 2px color-mix(in srgb, var(--base-color-primary) 40%, transparent);
+  transform: translateY(1px);
+  transition: all 0.1s linear !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button {
+  display: flex !important;
+  max-width: 80px;
+  margin: 3px 2px;
+  padding: 2px 6px;
+  width: 40px;
+  height: calc(100% - 4px) !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet > button span {
+  display: none !important;
+  font-size: var(--base-font-size-sm);
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body {
+  background-color: var(--base-color-background-layout) !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header {
+  position: relative;
+  background: transparent;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .icon-container {
+  background: var(--base-color-background-panel);
+  border-radius: 6px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .icon-container i {
+  font-size: 16px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .player-wallet-modal-header ._title {
+  display: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .player-wallet-modal-header button {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  pointer-events: none;
+  color: var(--base-color-text-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .player-wallet-modal-header button i {
+  display: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .player-wallet-modal-header button span {
+  font-size: 0;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-header .player-wallet-modal-header button span::after {
+  content: "Deposit";
+  text-transform: capitalize;
+  font-size: 14px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content {
+  padding: 0 12px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body {
+  border-top: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body > ul {
+  display: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body .curreny-tabs {
+  display: flex;
+  margin: 0;
+  gap: 0;
+  background-color: var(--base-color-background-surface) !important;
+  border-radius: var(--base-card-border-radius);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body .curreny-tabs button {
+  flex: 1;
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--base-color-secondary);
+  border-bottom: 2px transparent solid;
+  text-transform: capitalize;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body .curreny-tabs button.active, .logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body .curreny-tabs button:hover {
+  background-color: var(--base-color-background-panel) !important;
+  color: var(--base-color-text-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form {
+  padding: 8px 0;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper > h1 {
+  display: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .notes {
+  grid-column: 1/-1;
+  margin: 0;
+  background-color: rgba(36, 238, 137, 0.1019607843);
+  padding: 10px;
+  border-radius: var(--base-card-border-radius);
+  flex-direction: row;
+  align-items: baseline;
+  order: 4;
+  filter: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .notes i {
+  padding: 3px;
+  margin-right: 5px;
+  color: var(--base-color-primary);
+  font-size: 14px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .notes p {
+  color: var(--base-color-text-secondary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .base-select-container {
+  margin: 0 !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .base-select-container button {
+  width: 100% !important;
+  max-width: 100%;
+  border: 1px solid var(--base-color-border);
+  background: var(--base-color-background-surface) !important;
+  box-shadow: none;
+  text-wrap: nowrap;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .base-select-container button .placeholder-slot .input-label,
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .base-select-container button .placeholder-slot span {
+  font-size: 12px;
+  display: block !important;
+  color: var(--base-color-text-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .base-select-container button .placeholder-slot div span {
+  display: block !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper .base-select-container button i {
+  display: block !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper > div {
+  grid-column: 1/-1;
+  display: flex;
+  flex-direction: column-reverse;
+  position: relative;
+  padding-bottom: 32px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper > div .input-with-icon label {
+  text-transform: capitalize;
+  color: var(--base-color-text-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper > div .input-with-icon .input-with-icon-container {
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid var(--base-color-border) !important;
+  border-radius: var(--base-card-border-radius);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper > div .input-with-icon .input-with-icon-container .input-with-icon-icon i {
+  font-size: 16px !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form .player-wallet-modal-deposit-crypto-wrapper > div .text-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px 0;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) > h1 {
+  text-transform: capitalize;
+  color: var(--base-color-text-primary);
+  display: flex;
+  align-items: center;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .base-select-container {
+  margin: 0 !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .base-select-container button {
+  min-width: 100% !important;
+  border: 1px solid var(--base-color-border);
+  background: var(--base-color-background-surface) !important;
+  box-shadow: none;
+  text-wrap: nowrap;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .base-select-container button span {
+  color: var(--base-color-text-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .payment-method {
+  grid-column: 1/-1;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .payment-method > h2 {
+  text-transform: capitalize;
+  color: var(--base-color-text-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .payment-method ._methods {
+  padding: 8px;
+  background-color: var(--base-color-background-surface);
+  border-radius: var(--base-button-border-radius);
+  width: 100%;
+  max-width: 100%;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .payment-method ._methods button {
+  height: auto !important;
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-button-border-radius);
+  padding: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--base-color-text-primary);
+  width: 100%;
+  cursor: pointer;
+  max-width: 150px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .payment-method ._methods button .method-logo {
+  background-color: var(--base-color-background-surface);
+  margin-right: 0;
+  width: 100%;
+  max-width: 120px;
+  padding: 16px 4px;
+  border-radius: var(--base-button-border-radius);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .payment-method ._methods button .method-logo img {
+  filter: var(--filter-invert);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper {
+  grid-column: 1/-1;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field > label {
+  text-transform: capitalize;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  order: 4;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button {
+  flex: 1 1 calc(33.333% - 8px);
+  min-width: 0;
+  white-space: nowrap;
+  justify-content: center;
+  padding: 8px 4px;
+  background-color: var(--base-color-background-chip);
+  padding: var(--base-button-padding);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
+  filter: brightness(0.98);
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.25);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field .predefined-amounts button:hover {
+  background-color: var(--base-color-background-panel);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field .error-message {
+  text-transform: capitalize;
+  color: var(--base-color-error);
+  order: 3;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .input-field input {
+  order: 2;
+  width: 100%;
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  padding: var(--base-card-border-radius);
+  background-color: var(--base-color-background-surface) !important;
+  border: 1px solid var(--base-color-border) !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container {
+  display: flex;
+  justify-content: end;
+  margin: 8px 0;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container button:not(.btn-next) {
+  display: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .bank-transfer-deposit-modern-wrapper .wallet-action-container .btn-next {
+  display: flex !important;
+  color: #000;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper {
+  padding: 8px;
+  border-radius: var(--base-button-border-radius);
+  background-color: var(--base-color-background-surface);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container {
+  background-color: transparent;
+  box-shadow: none;
+  position: relative;
+  margin-bottom: 12px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container .page-title {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  align-items: baseline;
+  width: 100%;
+  justify-content: space-between;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container .page-title span {
+  text-transform: capitalize;
+  font-weight: var(--base-font-weight-bold);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button {
+  position: absolute;
+  bottom: 0;
+  width: auto !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button span {
+  font-size: unset !important;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .header-container button span:after {
+  content: none;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .data-item {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--base-color-background-panel);
+  border-radius: var(--base-button-border-radius);
+  padding: 8px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .data-item:first-child span:last-child {
+  font-family: "Courier New", monospace;
+  font-size: var(--base-font-size-md);
+  color: var(--base-color-text-secondary);
+  letter-spacing: 0px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .data-item:nth-child(3) span:last-child {
+  font-size: var(--base-font-size-xl);
+  color: var(--base-color-primary);
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .data-item:nth-child(5) span:last-child {
+  font-family: "Courier New", monospace;
+  font-size: var(--base-font-size-sm);
+  letter-spacing: 0px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .data-item span:first-child {
+  font-size: var(--base-font-size-xs);
+  font-weight: var(--base-font-weight);
+  color: var(--base-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .data-item span:last-child {
+  text-transform: capitalize;
+  font-size: var(--base-font-size-md);
+  font-weight: var(--base-font-weight-bold);
+  color: var(--base-color-text-primary);
+  word-break: break-all;
+}
+.logged-in .main-wrapper #app_header .header-container #player-wallet .custom-modal-container .custom-modal-body .custom-modal-content .player-wallet-modal-body form fieldset:not(.player-wallet-modal-deposit-crypto-wrapper) .banktransfer-recent-deposit-request-wrapper .data-display .transactionId {
+  grid-column: 1/-1;
+}
+@media (min-width: 768px) {
+  *[lang=vi] .logged-in .main-wrapper #app_header .header-container #player-wallet button span::after {
+    content: "Tiền gửi";
+  }
+  *[lang=ja] .logged-in .main-wrapper #app_header .header-container #player-wallet button span::after {
+    content: "預金";
+  }
+  *[lang=id] .logged-in .main-wrapper #app_header .header-container #player-wallet button span::after {
+    content: "Setoran";
+  }
+  *[lang=bn] .logged-in .main-wrapper #app_header .header-container #player-wallet button span::after {
+    content: "জমা";
+  }
+  *[lang=ko] .logged-in .main-wrapper #app_header .header-container #player-wallet button span::after {
+    content: "입금";
+  }
+  .logged-in .main-wrapper #app_header .header-container #player-wallet button {
+    width: auto !important;
+    max-width: 100%;
+  }
+  .logged-in .main-wrapper #app_header .header-container #player-wallet button > span {
+    display: block !important;
+    font-size: 0;
+  }
+  .logged-in .main-wrapper #app_header .header-container #player-wallet button > span::after {
+    content: "Deposit";
+    font-size: 14px;
+  }
+  .logged-in .main-wrapper #app_header .header-container #player-wallet button i {
+    display: none !important;
+  }
+}

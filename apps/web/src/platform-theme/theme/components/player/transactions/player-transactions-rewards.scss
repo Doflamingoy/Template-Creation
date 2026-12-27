@@ -1,0 +1,55 @@
+/* From theme-manager ufogame components/player/transactions/player-transactions-rewards.scss, brand-neutral. Generated: do not edit. */
+/**
+ * Breakpoints
+ */
+.player-transaction-others-filter-container {
+  padding: 0 !important;
+}
+.player-transaction-bonus-history-filter-container .bordered {
+  border-radius: var(--base-button-border-radius);
+  margin-bottom: var(--base-button-padding);
+}
+@media (min-width: 768px) {
+  .player-transaction-others-filter-container {
+    padding: 0 !important;
+  }
+  .player-transaction-others-filter-container .player-transaction-others-filter-reward,
+  .player-transaction-others-filter-container .player-transaction-others-filter-date {
+    padding-bottom: 0 !important;
+  }
+  .player-transaction-bonus-history-filter-container {
+    display: flex;
+    flex-direction: space-between;
+    gap: 10px;
+    margin-top: 8px !important;
+  }
+  .player-transaction-bonus-history-filter-container .base-select-container {
+    width: 100% !important;
+  }
+  .player-transaction-bonus-history-filter-container .currency-filter {
+    width: 100% !important;
+  }
+}
+@media (min-width: 1200px) {
+  .player-transaction-others-filter-container .player-transaction-others-filter-reward,
+  .player-transaction-others-filter-container .player-transaction-others-filter-date {
+    width: 28% !important;
+    color: var(--base-color-text-primary);
+  }
+  .player-transaction-bonus-history-filter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 8px !important;
+  }
+  .player-transaction-bonus-history-filter-container > * {
+    flex: 1;
+    min-width: 28% !important;
+    max-width: 28%;
+  }
+  .player-transaction-bonus-history-filter-container ._currency {
+    width: 100% !important;
+  }
+}

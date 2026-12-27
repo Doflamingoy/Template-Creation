@@ -1,0 +1,193 @@
+/* From theme-manager ufogame components/game-lobby/game-attributes.scss, brand-neutral. Generated: do not edit. */
+.game-attributes .game-attributes-header .game-attributes-header-controls .game-attributes-expand-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.game-attributes .game-attributes-header .game-attributes-header-controls .game-attributes-expand-btn {
+  height: var(--base-button-height);
+  border-radius: var(--base-button-border-radius);
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.game-attributes .game-attributes-header .game-attributes-header-controls .game-attributes-expand-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+/**
+ * Breakpoints
+ */
+.game-attributes {
+  background: var(--base-color-background-panel);
+  margin: var(--base-padding) 0;
+  padding: 20px;
+  border-radius: var(--base-border-radius);
+}
+.game-attributes.collapsed .game-attributes-header .game-attributes-header-controls .game-attributes-expand-btn i {
+  display: inline-block;
+  transform: rotate(180deg);
+}
+.game-attributes.collapsed .game-attributes-body {
+  height: auto;
+  overflow: visible;
+}
+.game-attributes .game-attributes-tags {
+  display: none;
+}
+.game-attributes .game-attributes-tags .game-attributes-tag {
+  background-color: var(--base-color-background-chip);
+  border: var(--base-border-radius);
+  color: var(--base-color-primary);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: var(--base-font-size-xs);
+  font-weight: var(--base-font-weight-bold);
+}
+.game-attributes .game-attributes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.game-attributes .game-attributes-header .game-attributes-header-title {
+  flex: 1 0;
+  font-weight: var(--base-font-weight-bold);
+}
+.game-attributes .game-attributes-header .game-attributes-header-title .game-attributes-header-title-game {
+  font-size: var(--base-font-size-xl);
+}
+.game-attributes .game-attributes-header .game-attributes-header-title .game-attributes-header-title-provider {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-secondary);
+}
+.game-attributes .game-attributes-header .game-attributes-header-title .game-attributes-header-title-provider .provider-name {
+  color: var(--base-color-primary);
+  cursor: pointer;
+}
+.game-attributes .game-attributes-header .game-attributes-header-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--base-padding);
+}
+.game-attributes .game-attributes-header .game-attributes-header-controls .game-attributes-tags {
+  display: none;
+}
+.game-attributes .game-attributes-header .game-attributes-header-controls .game-attributes-expand-btn {
+  flex: 1 0 var(--base-button-height);
+  height: var(--base-button-height);
+  width: var(--base-button-height);
+  background-color: var(--base-color-background-surface);
+}
+.game-attributes .game-attributes-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-padding);
+  height: 0;
+  transform-origin: top;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+.game-attributes .game-attributes-body .game-attributes-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--base-padding);
+  margin-top: var(--base-padding);
+}
+.game-attributes .game-attributes-body .game-attributes-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(6, auto);
+  margin-top: var(--base-padding);
+  gap: 8px;
+}
+.game-attributes .game-attributes-body .game-attributes-stats .game-attributes-stats-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  padding: 8px;
+  font-weight: var(--base-font-weight-bold);
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: var(--base-border-radius);
+}
+.game-attributes .game-attributes-body .game-attributes-stats .game-attributes-stats-content .game-attributes-stats-title {
+  font-size: var(--base-font-size-sm);
+  color: var(--base-color-text-secondary);
+}
+.game-attributes .game-attributes-body .game-attributes-stats .game-attributes-stats-content .game-attributes-stats-value.amount {
+  color: var(--base-color-primary);
+}
+.game-attributes .game-attributes-body .game-attributes-tabs {
+  display: flex;
+  justify-content: center;
+  background: var(--base-color-background-surface);
+  border-radius: var(--base-border-radius);
+  margin-bottom: var(--base-padding);
+  padding: var(--base-padding);
+  flex-wrap: wrap;
+}
+.game-attributes .game-attributes-body .game-attributes-tabs .game-attributes-tab {
+  flex: 1 0 50%;
+  padding: var(--base-padding);
+  border: none;
+  cursor: pointer;
+  border-radius: var(--base-border-radius);
+  color: var(--base-color-text-secondary);
+  font-weight: var(--base-font-weight-bold);
+}
+.game-attributes .game-attributes-body .game-attributes-tabs .game-attributes-tab.active {
+  background: var(--base-color-background-panel);
+  color: var(--base-color-text-primary);
+  font-weight: var(--base-font-weight-bolder);
+}
+.game-attributes .game-attributes-body .game-attributes-tab-content {
+  width: 100%;
+}
+.game-attributes .game-attributes-body .game-attributes-tab-content .game-attributes-tab-item {
+  transition: var(--base-transition);
+  width: 100%;
+}
+.game-attributes .game-attributes-body .game-attributes-tab-content .game-attributes-no-data {
+  text-align: center;
+  padding: var(--base-padding);
+  color: var(--base-color-text-secondary);
+}
+.light-theme .game-attributes .game-attributes-header .game-attributes-header-title .game-attributes-header-title-provider span {
+  color: var(--base-color-text-secondary);
+}
+.light-theme .game-attributes .game-attributes-header .game-attributes-header-title .game-attributes-header-title-provider .provider-name {
+  color: var(--base-color-text-brand);
+}
+.light-theme .game-attributes .game-attributes-tags .game-attributes-tag {
+  color: var(--base-color-text-brand);
+}
+.light-theme .game-attributes .game-attributes-body .game-attributes-stats .game-attributes-stats-content .game-attributes-stats-value.amount {
+  filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, 0.2));
+}
+@media (min-width: 768px) {
+  .game-attributes .game-attributes-body .game-attributes-stats {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, auto);
+  }
+  .game-attributes .game-attributes-body .game-attributes-tabs {
+    justify-content: start;
+  }
+  .game-attributes .game-attributes-body .game-attributes-tabs .game-attributes-tab {
+    flex: 0 0 auto;
+  }
+}
+@media (min-width: 1024px) {
+  .game-attributes .game-attributes-header .game-attributes-header-controls .game-attributes-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--base-padding);
+    justify-content: end;
+  }
+  .game-attributes .game-attributes-body .game-attributes-tags {
+    display: none;
+  }
+  .game-attributes .game-attributes-body .game-attributes-stats {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(2, auto);
+  }
+}
