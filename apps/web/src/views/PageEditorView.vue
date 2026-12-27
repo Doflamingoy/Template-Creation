@@ -141,12 +141,26 @@ async function publish() {
 // Opening a saved site. The shared link (/site?ref=…) is always view only. The editor
 // link (/editor?…&ref=…) opens the editor for whoever saved it, and view only for anyone else.
 const viewOnlyLink = route.name === 'site'
-const viewer = ref(false)
-const opening = ref(typeof route.query.ref === 'string' && !!route.query.ref)
+/** The live demo (/demo?template=…): the untouched template, view only, no saved site. */
+const isDemo = route.name === 'demo'
+const viewer = ref(isDemo)
+const opening = ref(!isDemo && typeof route.query.ref === 'string' && !!route.query.ref)
 /** A view-only link whose code matches no saved site. */
 const notFound = ref(viewOnlyLink && !opening.value)
 
+if (isDemo) {
+  draft.editing = false
+  document.title = 'Live demo · Template Creation'
+}
+
+// A full page load, not a router push: the editor starts from a fresh draft.
+const customizeHref = router.resolve({
+  name: 'page-editor',
+  query: { template: typeof route.query.template === 'string' ? route.query.template : 'left-nav' },
+}).href
+
 onMounted(async () => {
+  if (isDemo) return
   const code = route.query.ref
   if (typeof code !== 'string' || !code) return
   const saved = await loadSite(code)
@@ -233,7 +247,12 @@ function toggleFullscreen() {
   <div v-else-if="notFound" class="opening ed-theme dark">
     This link doesn’t open a saved site. Check the link, or ask for a new one.
   </div>
-  <SitePreview v-else-if="viewer" standalone />
+  <template v-else-if="viewer">
+    <SitePreview standalone />
+    <a v-if="isDemo" class="demo-cta" :href="customizeHref">
+      <AppIcon name="palette" :size="16" /> Customize template
+    </a>
+  </template>
 
   <div v-else class="editor ed-theme" :class="{ dark }">
     <AppSidebar v-model:collapsed="navCollapsed" class="app-nav" @open-pages="pagesOpen = true" />
@@ -528,6 +547,42 @@ function toggleFullscreen() {
 </template>
 
 <style scoped>
+.demo-cta {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #2563eb;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 40%);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Clear of the template’s bottom menu on phones and small tablets. */
+@media (max-width: 1023px) {
+  .demo-cta {
+    right: 12px;
+    bottom: 76px;
+  }
+}
+
+.demo-cta:hover {
+  background: #1d4ed8;
+}
+
+.demo-cta:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
 .opening {
   display: grid;
   height: 100vh;

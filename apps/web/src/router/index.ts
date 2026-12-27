@@ -19,6 +19,12 @@ const router = createRouter({
       name: 'site',
       component: () => import('../views/PageEditorView.vue'),
     },
+    // Live demo: the template with its sample content, view only.
+    {
+      path: '/demo',
+      name: 'demo',
+      component: () => import('../views/PageEditorView.vue'),
+    },
     // Login and register are hidden for now. To bring them back, restore these
     // routes (LoginView.vue / RegisterView.vue are still in src/views).
     // { path: '/login', name: 'login', component: () => import('../views/LoginView.vue') },

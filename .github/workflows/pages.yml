@@ -1,0 +1,59 @@
+name: Publish Live Demo
+
+# Publishes the web app to GitHub Pages. Needs Settings > Pages > Source: GitHub Actions.
+# There is no API there: saving a site keeps it in the visitor's own browser.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apps/web/**'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.15.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --filter web
+      - run: pnpm --filter web type-check
+      - name: Build for the repository's subfolder
+        run: pnpm --filter web build-only --base "/${GITHUB_REPOSITORY#*/}/"
+      # Pages has no rewrites: give each route its own file, and 404.html for the rest.
+      - name: Add route files
+        working-directory: apps/web/dist
+        run: for page in demo editor site 404; do cp index.html "$page.html"; done
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

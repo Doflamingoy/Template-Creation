@@ -6,7 +6,7 @@ import type { AuthLook } from '@/lib/authModal'
 import type { CardLook, CtaLook, InstallLook, PageGround } from '@/lib/pageDraft'
 
 /** Theme images are served from here; Publish copies them into the zip's images/ folder. */
-export const THEME_PREFIX = '/themes/'
+export const THEME_PREFIX = `${import.meta.env.BASE_URL}themes/`
 
 export interface ThemeArt {
   logo: string

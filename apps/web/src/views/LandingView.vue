@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useRouter } from 'vue-router'
+import { RouterLink, useRouter } from 'vue-router'
 import AppIcon, { type IconName } from '@/components/AppIcon.vue'
 import { useTheme } from '@/lib/theme'
 
@@ -63,7 +63,7 @@ function customize(template: Template) {
       <!-- ======== Intro ======== -->
       <section class="intro">
         <p class="eyebrow">Templates</p>
-        <h1>Shape of You</h1>
+        <h1>Template Creation</h1>
         <p class="lead">
           Select a template, explore the live demo, and personalize the color scheme to suit your
           preferences.
@@ -155,9 +155,20 @@ function customize(template: Template) {
             <ul class="tags">
               <li v-for="tag in t.tags" :key="tag">{{ tag }}</li>
             </ul>
-            <button type="button" class="btn primary" @click="customize(t)">
-              Customize template
-            </button>
+            <div class="actions">
+              <button type="button" class="btn primary" @click="customize(t)">
+                Customize template
+              </button>
+              <!-- New tab: the demo never touches unsaved work in this one. -->
+              <RouterLink
+                class="btn"
+                :to="{ name: 'demo', query: { template: t.id } }"
+                target="_blank"
+                rel="noopener"
+              >
+                <AppIcon name="eye" :size="16" /> Live demo
+              </RouterLink>
+            </div>
           </div>
         </article>
       </section>
@@ -188,6 +199,16 @@ function customize(template: Template) {
   font-weight: 500;
   white-space: nowrap;
   cursor: pointer;
+}
+
+a.btn {
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .btn:hover {
